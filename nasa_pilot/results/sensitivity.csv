@@ -1,0 +1,9 @@
+model,condition,n,primary,unquote,ten_percent,article_only,collisions
+q05,brief,48,7,7,1,2,1
+q05,explicit,48,8,8,0,4,0
+q15,brief,48,9,9,5,2,0
+q15,explicit,48,19,19,6,11,0
+s17,brief,48,4,4,1,0,0
+s17,explicit,48,2,6,1,0,0
+copy,control,48,0,0,0,0,0
+rule,control,48,37,37,27,0,0

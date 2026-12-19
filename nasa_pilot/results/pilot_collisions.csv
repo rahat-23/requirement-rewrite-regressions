@@ -1,0 +1,2 @@
+model,condition,left,right,distance,output_left,output_right
+q05,brief,cTIME2316,cTIME2317,3,"Upon receipt of a Request, the cFE shall update timekeeping based on the requested time and provide a corresponding Tone Data message.","Upon receipt of a Request, the cFE shall update timekeeping based on the requested Time and provide a corresponding Tone Data message."

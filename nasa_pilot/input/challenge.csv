@@ -1,0 +1,94 @@
+id,module,source
+cES1001,cES,"Upon receipt of a Command, the cFE shall generate a NO-OP event message."
+cES1002,cES,"Upon receipt of a valid Command, the cFE shall increment a valid Command counter."
+cES1005.3,cES,"If the Command specified Application is undefined then the cFE shall reject the Command, increment the invalid command counter and generate an event message."
+cES1006,cES,"Upon receipt of a Command, the cFE shall delete the Command specified Application including all child tasks."
+cES1006.1,cES,"If the specified Application is undefined then the cFE shall reject the Command, increment the invalid command counter and generate an event message."
+cES1007,cES,"Upon receipt of a Command, the cFE shall Restart the Command specified Application."
+cES1007.3,cES,"If the cFE Application Restart fails due to a non-parameter error, then the cFE shall delete the Application and generate an event message."
+cES1008.3,cES,"If the cFE Application Reload fails due to a non-parameter error, then the cFE shall delete the Application and generate an event message."
+cES1009,cES,"Upon receipt of a Command, the cFE shall perform a Power On Reset of the Core Flight Executive."
+cES1010,cES,"Upon receipt of a Command, the cFE shall perform a Processor Reset of the Core Flight Executive."
+cES1015,cES,"Upon receipt of a Command, the cFE shall clear the Executive Services System Log."
+cES1016,cES,"Upon receipt of a Command, the cFE shall copy the information contained in the Executive Services System Log into a Command specified file."
+cES1018,cES,"Upon receipt of a Command, the cFE shall clear the Executive Services Exception and Reset Log."
+cES1023,cES,"Upon receipt of a Command, the cFE shall copy the information contained in the Logic Analyzer Capture Log into a Command Specified file."
+cES1305,cES,Upon receipt of a Request the cFE shall provide information for the requested task.
+cES1306,cES,"Upon receipt of a Request, the cFE shall provide the cFE Application ID which corresponds to the specified cFE Application Name."
+cES1307,cES,"Upon receipt of a Request, the cFE shall provide the cFE Application Name which corresponds to the specified cFE Application ID."
+cES1309,cES,"Upon receipt of a Request, the cFE shall delete the specified Application including all child tasks."
+cES1310,cES,Upon receipt of a Request the cFE shall Restart the specified Application.
+cES1317,cES,"Upon receipt of a Request, the cFE shall perform a Power On Reset of the Core Flight Executive."
+cES1318,cES,"Upon receipt of a Request, the cFE shall perform a Processor Reset of the Core Flight Executive."
+cES1330,cES,Upon receipt of a Request the cFE shall provide the requested memory pool statistics.
+cES1331,cES,Upon receipt of a Request the cFE shall provide the requested memory buffer information.
+cES1336,cES,Upon receipt of a Request the cFE shall provide information for the requested application.
+cES1339,cES,Upon receipt of a Request the cFE shall delete the requested generic counter.
+cES1340,cES,Upon receipt of a Request the cFE shall increment the requested generic counter.
+cES1341,cES,Upon receipt of a Request the cFE shall set the requested counter to the requested value.
+cES1342,cES,Upon receipt of a Request the cFE shall provide the counter value for the requested generic counter.
+cES1343,cES,Upon receipt of a Request the cFE shall provide the generic counter ID for the requested generic counter name.
+cES1344,cES,Upon receipt of a Request the cFE shall provide information for the requested library.
+cES1346,cES,Upon receipt of a Request the cFE shall provide the generic counter name.
+cES1501,cES,"Upon a Power-On Reset, the cFE shall clear the Executive Services System Log."
+cES1502,cES,"Upon a Power-On Reset, the cFE shall clear the Executive Services Exception and Reset Log."
+cES1503,cES,"Upon a Power-On Reset, the cFE shall clear the Volatile File system."
+cES1504,cES,"Upon a Power-On Reset, the cFE shall clear the contents of the Critical Data Store."
+cES1505,cES,"Upon a Power-on Reset, the cFE shall create all operating system objects required by the cFE."
+cES1508,cES,"Upon a Power-on Reset, the cFE shall process all entries in the cFE Startup File located in the non-volatile file system."
+cES1508.1,cES,The cFE shall create and start cFE Applications according to the entry in the cFE Startup File.
+cES1508.2,cES,The cFE shall create and initialize cFE Shared Libraries according to the entry in the cFE Startup File.
+cES1511,cES,"Upon a Processor Reset, the cFE shall preserve the Executive Services System Log."
+cES1512,cES,"Upon a Processor Reset, the cFE shall preserve the Executive Services Exception and Reset Log."
+cES1513,cES,"Upon a Processor Reset, the cFE shall preserve the Volatile File system."
+cES1514,cES,"Upon a Processor Reset, the cFE shall preserve the contents of the Critical Data Store."
+cES1515,cES,"Upon a Processor Reset, the cFE shall create all operating system objects required by the cFE."
+cES1517,cES,"Upon a Processor Reset, the cFE shall check and mount the volatile file system."
+cES1518,cES,"Upon a Processor Reset, the cFE shall process all entries in the cFE Startup File located in the volatile file system."
+cES1518.2,cES,The cFE shall create and initialize Shared Libraries according to the entry in the cFE Startup File.
+cES1600,cES,Upon receipt of a Request the cFE shall provide the file header contents of the requested file.
+cES1601,cES,Upon receipt of a Request the cFE shall initialize the header of the requested file.
+cES1603,cES,Upon receipt of a Request the cFE shall set the requested timestamp on the requested file.
+cSB4003,cSB,"Upon receipt of a Command, the cFE shall save the SB routing information to the Command specified file."
+cSB4007,cSB,"Upon receipt of a Command, the cFE shall save the Pipe information to the Command-specified file."
+cSB4008,cSB,"Upon receipt of a Command, the cFE shall save the message map information to the Command-specified file."
+cSB4311,cSB,"Upon receipt of a Request, the cFE shall provide the message ID of the requested message."
+cSB4317,cSB,"Upon receipt of a Request, the cFE shall provide the user data length of the requested message."
+cSB4318,cSB,"Upon receipt of a Request, the cFE shall set the requested message with the requested user data length."
+cSB4319,cSB,"Upon receipt of a Request, the cFE shall provide the total message length of the requested message."
+cSB4320,cSB,"Upon receipt of a Request, the cFE shall set the requested message with the requested total message length."
+cSB4321,cSB,"Upon receipt of a Request, the cFE shall provide the time from the requested message."
+cSB4322,cSB,"Upon receipt of a Request, the cFE shall set the requested message with the requested time."
+cSB4323,cSB,"Upon receipt of a Request, the cFE shall set the requested message with the current time."
+cSB4325,cSB,"Upon receipt of a Request, the cFE shall set the requested message with the requested command code."
+cSB4328,cSB,"Upon receipt of a Request, the cFE shall provide the checksum validation result of the requested message."
+cSB4329,cSB,"Upon receipt of a Request, the cFE shall set the requested pipe with the requested options."
+cSB4330,cSB,"Upon receipt of a Request, the cFE shall provide the pipe options of the requested pipe."
+cSB4336,cSB,"Upon receipt of a Request, the cFE shall provide the integer conversion of the requested message ID."
+cSB4337,cSB,"Upon receipt of a Request, the cFE shall provide the message ID conversion of the provided integer."
+cSB4338,cSB,"Upon receipt of a Request, the cFE shall provide the pipe name given the requested pipe ID."
+cSB4339,cSB,"Upon receipt of a Request, the cFE shall provide the pipe ID for the requested pipe name."
+cSB4344,cSB,"Upon receipt of a Request, the cFE shall provide the message packet type."
+cSB4345,cSB,"Upon receipt of a Request, the cFE shall provide the validation status of the message ID."
+cSB4346,cSB,"Upon receipt of a Request, the cFE shall set the message packet type."
+cSB4347,cSB,"Upon receipt of a Request, the cFE shall provide the requested message header field."
+cSB4348,cSB,"Upon receipt of a Request, the cFE shall set the requested message header field."
+cSB4349,cSB,"Upon receipt of a Request, the cFE shall provide the message sequence count."
+cSB4350,cSB,"Upon receipt of a Request, the cFE shall set the message sequence count."
+cSB4500,cSB,Upon a Power-on Reset the cFE shall initialize the Routing Information and clear all error counters.
+cSB4501,cSB,Upon a Processor Reset the cFE shall initialize the Routing Information and clear all error counters.
+cTBL6007,cTBL,Upon receipt of Command the cFE shall generate a NO-OP event message.
+cTBL6009,cTBL,"Upon receipt of valid command, the cFE shall increment the valid command counter."
+cTIME2013,cTIME,Upon receipt of Command the cFE shall add the Command specified value to SCTF.
+cTIME2014,cTIME,Upon receipt of Command the cFE shall subtract the Command specified value from SCTF.
+cTIME2016,cTIME,"Upon receipt of a Message, the cFE shall update timekeeping if a paired Tone Signal has been received."
+cTIME2017,cTIME,"Upon receipt of a Message, the cFE shall update timekeeping if paired Tone Data has been received."
+cTIME2020,cTIME,"Upon receipt of a Command, the cFE shall adjust timekeeping by adding the provided delta time."
+cTIME2021,cTIME,"Upon receipt of a Command, the cFE shall adjust timekeeping by subtracting the provided delta time."
+cTIME2304,cTIME,"Upon receipt of a Request, the cFE shall provide the MET seconds."
+cTIME2305,cTIME,"Upon receipt of a Request, the cFE shall provide the MET sub-seconds."
+cTIME2308,cTIME,"Upon receipt of a Request, the cFE shall provide the Clock State."
+cTIME2310,cTIME,"Upon receipt of a Request, the cFE shall provide the result of subtracting the two requested time values."
+cTIME2311,cTIME,"Upon receipt of a Request, the cFE shall provide the result of comparing the two requested time values."
+cTIME2312,cTIME,"Upon receipt of a Request, the cFE shall provide the micro-second conversion of the requested sub-seconds value."
+cTIME2313,cTIME,"Upon receipt of a Request, the cFE shall provide the sub-second conversion of the requested micro-second value."

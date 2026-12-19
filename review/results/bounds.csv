@@ -1,0 +1,6 @@
+group,n,same_both,referred,minimum,maximum_intact,maximum_separate
+pass,38,19,21,3,17,17
+flagged,45,10,35,0,2,3
+prefix,37,20,17,0,17,17
+model,83,29,56,3,19,20
+all,120,49,73,3,36,37

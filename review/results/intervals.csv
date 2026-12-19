@@ -1,0 +1,6 @@
+statistic,n,low,high
+difference_A,50000,0.1769992,0.575
+difference_B,50000,0.025,0.2051282
+difference_author,50000,-0.0327306,0.161443
+meaning_kappa,50000,0.2494917,0.540026
+quality_kappa,50000,0.3506703,0.5596169

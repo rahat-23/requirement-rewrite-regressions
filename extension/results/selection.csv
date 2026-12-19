@@ -1,0 +1,247 @@
+project,source,positive,all_mean_top_lose,any_mean_top_lose,pooled,strict,all_pooled_top_strict,any_pooled_top_strict,mean_top,pooled_top,strict_top
+FLEX,1,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,2,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,3,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,4,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,5,0,0,0,0,0,0,0,,,
+FLEX,6,1,1,1,0,0,0,0,MASTER,,
+FLEX,7,1,0,0,1,1,1,1,EARS | MASTER | advEARS,EARS | MASTER | advEARS,EARS | MASTER | advEARS
+FLEX,8,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+FLEX,9,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,10,1,0,0,1,0,0,0,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT),
+FLEX,11,1,0,0,1,0,0,0,EARS,EARS,
+FLEX,12,1,1,1,0,0,0,0,MASTER | advEARS | boilerplates (DODT),,
+FLEX,13,1,1,1,1,0,0,0,MASTER,boilerplates (DODT),
+FLEX,14,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+FLEX,15,1,1,1,1,0,0,0,MASTER,EARS,
+FLEX,16,1,0,0,1,0,0,0,MASTER,MASTER,
+FLEX,17,1,0,0,1,1,1,1,advEARS,advEARS,advEARS
+FLEX,18,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,1,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,2,1,0,0,1,1,1,1,EARS,EARS,EARS
+ECSS_E60-30,3,1,1,1,0,0,0,0,MASTER | advEARS | boilerplates (DODT),,
+ECSS_E60-30,4,1,1,1,0,0,0,0,MASTER | advEARS | boilerplates (DODT),,
+ECSS_E60-30,5,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,6,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,7,1,1,1,1,1,1,1,MASTER | boilerplates (DODT),EARS | advEARS,EARS | advEARS
+ECSS_E60-30,8,1,0,1,1,0,0,0,MASTER | advEARS | boilerplates (DODT),advEARS,
+ECSS_E60-30,9,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,10,1,1,1,1,0,0,0,MASTER,EARS | advEARS,
+ECSS_E60-30,11,0,0,0,0,0,0,0,,,
+ECSS_E60-30,12,1,0,0,1,0,0,0,MASTER,MASTER,
+ECSS_E60-30,13,1,0,0,1,0,0,0,MASTER,MASTER,
+ECSS_E60-30,14,1,1,1,0,0,0,0,advEARS,,
+ECSS_E60-30,15,1,1,1,0,0,0,0,MASTER | SPIDER,,
+ECSS_E60-30,16,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,17,1,0,0,1,0,0,0,EARS | advEARS,EARS | advEARS,
+ECSS_E60-30,18,1,1,1,0,0,0,0,EARS | MASTER | advEARS,,
+ECSS_E60-30,19,1,1,1,0,0,0,0,advEARS,,
+ECSS_E60-30,20,1,1,1,0,0,0,0,SPIDER,,
+ECSS_E60-30,21,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,22,1,0,0,1,0,0,0,MASTER,MASTER,
+ECSS_E60-30,23,0,0,0,0,0,0,0,,,
+ECSS_E60-30,24,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+ECSS_E60-30,25,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+ECSS_E60-30,26,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,27,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,28,1,1,1,0,0,0,0,MASTER,,
+ECSS_E60-30,29,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,30,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,31,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+ECSS_E60-30,32,1,0,0,1,0,0,0,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT),
+ECSS_E60-30,33,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+CS_E 50,1,1,0,1,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT)
+CS_E 50,2,1,1,1,1,1,1,1,MASTER | boilerplates (DODT),EARS | advEARS,EARS | advEARS
+CS_E 50,3,1,0,0,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT)
+CS_E 50,4,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+CS_E 50,5,1,1,1,1,1,1,1,MASTER,advEARS,advEARS
+CS_E 50,6,1,1,1,1,1,1,1,MASTER | boilerplates (DODT),EARS | advEARS,EARS | advEARS
+CS_E 50,7,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+CS_E 50,8,1,0,0,1,1,1,1,EARS | MASTER | advEARS,EARS | MASTER | advEARS,EARS | MASTER | advEARS
+CS_E 50,9,1,0,0,1,1,1,1,advEARS,advEARS,advEARS
+CS_E 50,10,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+CS_E 50,11,1,0,0,1,1,1,1,EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT)
+CS_E 50,12,1,1,1,0,0,0,0,MASTER,,
+CS_E 50,13,1,1,1,0,0,0,0,MASTER,,
+CS_E 50,14,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+CS_E 50,15,1,1,1,0,0,0,0,EARS | MASTER | boilerplates (DODT),,
+CS_E 50,16,1,0,0,1,1,1,1,MASTER | boilerplates (DODT),MASTER | boilerplates (DODT),MASTER | boilerplates (DODT)
+CS_E 50,17,1,1,1,0,0,0,0,MASTER,,
+CS_E 50,18,1,0,0,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT)
+CS_E 50,19,1,0,0,1,1,1,1,advEARS | boilerplates (DODT),advEARS | boilerplates (DODT),advEARS | boilerplates (DODT)
+CS_E 50,20,1,0,0,1,1,1,1,EARS | MASTER | advEARS,EARS | MASTER | advEARS,EARS | MASTER | advEARS
+CS_E 50,21,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+CS_E 50,22,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+CS_E 50,23,1,1,1,1,0,0,0,MASTER,EARS | advEARS | boilerplates (DODT),
+CS_E 50,24,1,1,1,1,0,0,0,MASTER,advEARS,
+CS_E 50,25,1,0,1,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | advEARS,EARS | advEARS
+TSS,1,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,2,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,3,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,4,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,5,1,0,0,1,1,1,1,MASTER | advEARS,MASTER | advEARS,MASTER | advEARS
+TSS,6,0,0,0,0,0,0,0,,,
+TSS,7,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+TSS,8,1,0,0,1,0,0,0,advEARS,advEARS,
+TSS,9,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+TSS,10,1,0,0,1,0,0,0,boilerplates (DODT),boilerplates (DODT),
+TSS,11,1,1,1,0,0,0,0,boilerplates (DODT),,
+TSS,12,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,13,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,16,0,0,0,0,0,0,0,,,
+TSS,17,1,1,1,0,0,0,0,MASTER,,
+TSS,18,1,0,0,1,0,0,0,EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT),
+TSS,19,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+TSS,20,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,21,0,0,0,0,0,0,0,,,
+TSS,22,0,0,0,0,0,0,0,,,
+TSS,23,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+TSS,24,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,25,0,0,0,0,0,0,0,,,
+TSS,26,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,27,1,1,1,1,0,0,0,MASTER | advEARS,EARS,
+TSS,28,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,29,1,1,1,1,0,0,0,MASTER,EARS,
+TSS,30,1,1,1,0,0,0,0,MASTER,,
+TSS,31,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,32,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+TSS,33,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+TSS,34,0,0,0,0,0,0,0,,,
+TSS,35,0,0,0,0,0,0,0,,,
+TSS,36,0,0,0,0,0,0,0,,,
+TSS,37,1,0,0,1,0,0,0,advEARS,advEARS,
+TSS,38,1,1,1,0,0,0,0,MASTER,,
+TSS,39,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+TSS,40,1,0,0,1,1,1,1,EARS | MASTER | advEARS,EARS | MASTER | advEARS,EARS | MASTER | advEARS
+TSS,41,1,0,0,1,1,0,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER
+TSS,42,0,0,0,0,0,0,0,,,
+TSS,43,1,0,0,1,0,0,0,MASTER,MASTER,
+TSS,44,0,0,0,0,0,0,0,,,
+TSS,45,1,1,1,0,0,0,0,boilerplates (DODT),,
+TSS,46,0,0,0,0,0,0,0,,,
+TSS,47,1,0,0,1,1,1,1,advEARS | boilerplates (DODT),advEARS | boilerplates (DODT),advEARS | boilerplates (DODT)
+TSS,48,0,0,0,0,0,0,0,,,
+TSS,49,0,0,0,0,0,0,0,,,
+TSS,50,0,0,0,0,0,0,0,,,
+TSS,51,0,0,0,0,0,0,0,,,
+TSS,52,0,0,0,0,0,0,0,,,
+TSS,53,1,0,0,1,1,1,1,EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT)
+TSS,54,1,1,1,0,0,0,0,MASTER,,
+TSS,55,1,0,0,1,0,0,0,MASTER | advEARS,MASTER | advEARS,
+TSS,56,0,0,0,0,0,0,0,,,
+TSS,57,1,1,1,0,0,0,0,EARS,,
+TSS,58,1,0,0,1,1,1,1,EARS,EARS,EARS
+TSS,59,1,1,1,0,0,0,0,MASTER | advEARS,,
+TSS,60,0,0,0,0,0,0,0,,,
+TSS,61,0,0,0,0,0,0,0,,,
+TSS,62,1,0,1,1,1,1,1,advEARS | SPIDER,advEARS,advEARS
+TSS,63,0,0,0,0,0,0,0,,,
+EVS,1,0,0,0,0,0,0,0,,,
+EVS,1.1,1,0,0,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS | boilerplates (DODT)
+EVS,1.2,0,0,0,0,0,0,0,,,
+EVS,1.3,1,0,0,1,0,0,0,boilerplates (DODT),boilerplates (DODT),
+EVS,2,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,3,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,4,0,0,0,0,0,0,0,,,
+EVS,4.1,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,4.2,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,5,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,6,0,0,0,0,0,0,0,,,
+EVS,7,1,0,0,1,1,1,1,advEARS | boilerplates (DODT),advEARS | boilerplates (DODT),advEARS | boilerplates (DODT)
+EVS,8,1,1,1,0,0,0,0,MASTER,,
+EVS,9,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,10,1,1,1,0,0,0,0,MASTER,,
+EVS,11,1,1,1,0,0,0,0,MASTER,,
+EVS,12,0,0,0,0,0,0,0,,,
+EVS,13,0,0,0,0,0,0,0,,,
+EVS,14,0,0,0,0,0,0,0,,,
+EVS,15,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,16,0,0,0,0,0,0,0,,,
+EVS,16.1,1,1,1,0,0,0,0,MASTER,,
+EVS,16.2,1,0,0,1,0,0,0,advEARS,advEARS,
+EVS,17,0,0,0,0,0,0,0,,,
+EVS,17.1,1,1,1,1,0,0,0,MASTER | boilerplates (DODT),advEARS,
+EVS,17.2,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,18,0,0,0,0,0,0,0,,,
+EVS,19,1,1,1,0,0,0,0,boilerplates (DODT),,
+EVS,19.1,0,0,0,0,0,0,0,,,
+EVS,19.2,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,20,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,20.1,1,0,0,1,0,0,0,EARS | MASTER,EARS | MASTER,
+EVS,21,0,0,0,0,0,0,0,,,
+EVS,22,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,22.1,0,0,0,0,0,0,0,,,
+EVS,23,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,24,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,25,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,25.1,1,0,0,1,0,0,0,EARS | MASTER,EARS | MASTER,
+EVS,25.2,1,1,1,0,0,0,0,MASTER,,
+EVS,26,0,0,0,0,0,0,0,,,
+EVS,27,0,0,0,0,0,0,0,,,
+EVS,27.1,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+EVS,28,1,1,1,0,0,0,0,advEARS | boilerplates (DODT),,
+EVS,28.1,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,28.2,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,29,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,30,0,0,0,0,0,0,0,,,
+EVS,30.1,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+EVS,30.2,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,31,0,0,0,0,0,0,0,,,
+EVS,32,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+EVS,33,1,0,0,1,1,1,1,advEARS,advEARS,advEARS
+EVS,34,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,35,1,0,1,1,1,1,1,EARS | MASTER | advEARS | boilerplates (DODT),EARS | MASTER | advEARS,EARS | MASTER | advEARS
+EVS,36,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,37,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,38,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,39,0,0,0,0,0,0,0,,,
+EVS,40,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,40.1,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+EVS,41,0,0,0,0,0,0,0,,,
+EVS,42,1,0,0,1,0,0,0,EARS | advEARS | boilerplates (DODT),EARS | advEARS | boilerplates (DODT),
+EVS,43,0,0,0,0,0,0,0,,,
+EVS,44,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+EVS,45,1,1,1,0,0,0,0,advEARS,,
+EVS,46,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+EVS,47,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+EVS,48,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,49,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,50,0,0,0,0,0,0,0,,,
+EVS,51,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,52,1,0,0,1,0,0,0,EARS | MASTER | boilerplates (DODT),EARS | MASTER | boilerplates (DODT),
+EVS,53,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,54,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,55,0,0,0,0,0,0,0,,,
+EVS,56,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,57,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,58,1,0,0,1,0,0,0,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),
+EVS,59,1,1,1,0,0,0,0,boilerplates (DODT),,
+EVS,60,1,1,1,0,0,0,0,MASTER | advEARS,,
+EVS,61,1,1,1,0,0,0,0,advEARS,,
+EVS,62,1,1,1,0,0,0,0,MASTER | advEARS,,
+EVS,63,1,0,0,1,0,0,0,advEARS,advEARS,
+EVS,64,1,1,1,0,0,0,0,advEARS | boilerplates (DODT),,
+EVS,65,1,0,0,1,1,1,1,MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT),MASTER | advEARS | boilerplates (DODT)
+EVS,65.1,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,65.2,0,0,0,0,0,0,0,,,
+EVS,66,1,0,0,1,0,0,0,boilerplates (DODT),boilerplates (DODT),
+EVS,67,1,1,1,0,0,0,0,boilerplates (DODT),,
+EVS,68,1,1,1,0,0,0,0,boilerplates (DODT),,
+EVS,69,1,1,1,1,1,1,1,MASTER,boilerplates (DODT),boilerplates (DODT)
+EVS,70,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,71,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,72,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,73,1,1,1,0,0,0,0,advEARS,,
+EVS,74,0,0,0,0,0,0,0,,,
+EVS,75,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+EVS,76,1,0,0,1,1,1,1,EARS | MASTER,EARS | MASTER,EARS | MASTER
+EVS,77,1,1,1,0,0,0,0,MASTER | advEARS | boilerplates (DODT),,
+EVS,78,1,0,0,1,0,0,0,MASTER | boilerplates (DODT),MASTER | boilerplates (DODT),
+EVS,79,1,0,0,1,0,0,0,MASTER,MASTER,
+EVS,80,1,0,0,1,0,0,0,MASTER | boilerplates (DODT),MASTER | boilerplates (DODT),
+EVS,81,1,0,0,1,1,1,1,MASTER,MASTER,MASTER
+EVS,82,1,1,1,0,0,0,0,MASTER,,
+EVS,83,1,0,0,1,1,0,0,advEARS,advEARS,boilerplates (DODT)
+EVS,84,0,0,0,0,0,0,0,,,
+EVS,85,1,0,0,1,1,1,1,boilerplates (DODT),boilerplates (DODT),boilerplates (DODT)
+EVS,86,0,0,0,0,0,0,0,,,

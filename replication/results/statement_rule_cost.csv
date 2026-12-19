@@ -1,0 +1,2532 @@
+endpoint,project,source,template,positive,candidate_cells,minimum,number,loss,gain,reason,bottleneck,historical,hybrid,random
+Six,FLEX,1,EARS,1,35,25,27,25,27,proved,25,25,25,28.51
+Six,FLEX,2,EARS,1,35,26,26,26,26,proved,26,26,26,30.61
+Six,FLEX,3,EARS,0,35,3,32,30,7,no_possible_gain,3,30,3,27
+Six,FLEX,4,EARS,0,35,2,32,31,6,no_possible_gain,2,31,2,23.5
+Six,FLEX,5,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,6,EARS,0,35,1,16,12,9,no_possible_gain,4,6,4,12.72
+Six,FLEX,7,EARS,1,35,26,28,26,28,proved,26,26,26,28.46
+Six,FLEX,8,EARS,1,35,27,27,27,27,proved,27,27,27,30.29
+Six,FLEX,9,EARS,0,35,1,22,18,5,no_possible_gain,4,6,4,10.22
+Six,FLEX,10,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,11,EARS,0,35,3,27,26,4,no_possible_gain,3,26,3,24.15
+Six,FLEX,12,EARS,0,35,1,13,23,1,no_possible_gain,1,14,1,10.62
+Six,FLEX,13,EARS,0,35,1,20,17,4,no_possible_gain,3,8,3,13.31
+Six,FLEX,14,EARS,1,35,30,34,30,34,proved,30,30,30,32.13
+Six,FLEX,15,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,16,EARS,0,35,1,30,26,9,no_possible_gain,1,26,1,17.23
+Six,FLEX,17,EARS,0,35,1,16,12,16,loss,13,4,5,15.33
+Six,FLEX,18,EARS,0,35,4,32,24,14,no_possible_gain,4,24,4,27.89
+Six,FLEX,1,MASTER,1,105,75,77,75,77,proved,75,75,75,79.47
+Six,FLEX,2,MASTER,1,70,52,52,52,52,proved,52,52,52,54.6
+Six,FLEX,3,MASTER,1,35,28,31,28,31,proved,28,28,28,29.41
+Six,FLEX,4,MASTER,1,70,60,66,61,66,proved,61,61,61,63.39
+Six,FLEX,5,MASTER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,6,MASTER,0,105,1,12,10,21,loss,15,13,18,21.77
+Six,FLEX,7,MASTER,1,35,26,28,26,28,proved,26,26,26,28.67
+Six,FLEX,8,MASTER,1,35,27,27,27,27,proved,27,27,27,30.37
+Six,FLEX,9,MASTER,1,140,96,103,102,103,proved,102,102,102,106.03
+Six,FLEX,10,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,11,MASTER,0,175,1,17,16,33,loss,22,21,27,60.87
+Six,FLEX,12,MASTER,0,35,1,13,23,1,no_possible_gain,1,14,1,12.8
+Six,FLEX,13,MASTER,0,105,1,55,49,55,loss,53,22,26,33.71
+Six,FLEX,14,MASTER,1,70,60,64,60,64,proved,60,60,60,61.73
+Six,FLEX,15,MASTER,0,140,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,16,MASTER,0,35,1,28,26,7,no_possible_gain,1,26,1,16.29
+Six,FLEX,17,MASTER,1,70,44,47,44,47,proved,44,44,44,47.59
+Six,FLEX,18,MASTER,0,105,1,59,46,62,loss,51,25,30,32.1
+Six,FLEX,1,advEARS,1,35,25,27,25,27,proved,25,25,25,28.33
+Six,FLEX,2,advEARS,1,35,26,26,26,26,proved,26,26,26,30.37
+Six,FLEX,3,advEARS,1,35,28,31,28,31,proved,28,28,28,30.88
+Six,FLEX,4,advEARS,0,35,2,32,31,6,no_possible_gain,2,31,2,23.81
+Six,FLEX,5,advEARS,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,6,advEARS,0,35,1,16,12,9,no_possible_gain,4,6,4,14.87
+Six,FLEX,7,advEARS,1,35,26,28,26,28,proved,26,26,26,28.57
+Six,FLEX,8,advEARS,1,35,27,27,27,27,proved,27,27,27,30.76
+Six,FLEX,9,advEARS,0,35,1,27,18,11,no_possible_gain,4,10,4,15.98
+Six,FLEX,10,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,11,advEARS,0,35,1,5,4,9,no_possible_gain,3,5,3,15.77
+Six,FLEX,12,advEARS,0,35,1,13,23,1,no_possible_gain,1,14,1,11.61
+Six,FLEX,13,advEARS,0,35,1,27,17,13,no_possible_gain,3,8,3,14.37
+Six,FLEX,14,advEARS,1,35,30,34,30,34,proved,30,30,30,31.11
+Six,FLEX,15,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,16,advEARS,0,35,1,30,26,9,no_possible_gain,1,26,1,16.59
+Six,FLEX,17,advEARS,1,35,22,25,22,25,proved,22,22,22,24.81
+Six,FLEX,18,advEARS,0,35,1,27,16,14,no_possible_gain,4,9,4,15.35
+Six,FLEX,1,boilerplates (DODT),0,35,4,31,28,9,no_possible_gain,4,28,4,25.83
+Six,FLEX,2,boilerplates (DODT),1,35,26,26,26,26,proved,26,26,26,30.81
+Six,FLEX,3,boilerplates (DODT),0,35,3,32,30,7,no_possible_gain,3,30,3,26.2
+Six,FLEX,4,boilerplates (DODT),0,35,1,23,19,6,no_possible_gain,2,9,2,16.04
+Six,FLEX,5,boilerplates (DODT),0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,6,boilerplates (DODT),0,35,1,11,8,9,no_possible_gain,4,5,4,10.16
+Six,FLEX,7,boilerplates (DODT),0,35,3,25,28,7,no_possible_gain,3,28,3,24.03
+Six,FLEX,8,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,30.65
+Six,FLEX,9,boilerplates (DODT),0,35,1,22,18,5,no_possible_gain,4,10,4,15.28
+Six,FLEX,10,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,11,boilerplates (DODT),0,35,1,5,4,4,no_possible_gain,3,5,3,13.99
+Six,FLEX,12,boilerplates (DODT),0,35,1,13,23,1,no_possible_gain,1,14,1,11.74
+Six,FLEX,13,boilerplates (DODT),0,35,3,29,22,10,no_possible_gain,3,22,3,25.13
+Six,FLEX,14,boilerplates (DODT),1,35,30,34,30,34,proved,30,30,30,32
+Six,FLEX,15,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,16,boilerplates (DODT),0,35,1,24,16,9,no_possible_gain,1,12,1,12.06
+Six,FLEX,17,boilerplates (DODT),0,35,1,16,12,16,loss,13,1,2,9.28
+Six,FLEX,18,boilerplates (DODT),0,35,1,27,16,14,no_possible_gain,4,9,4,17.9
+Six,FLEX,1,SPIDER,0,35,1,1,1,4,loss,2,1,2,5.01
+Six,FLEX,2,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.25
+Six,FLEX,3,SPIDER,0,35,1,1,1,7,no_possible_gain,3,1,3,6.3
+Six,FLEX,4,SPIDER,0,35,1,1,1,6,no_possible_gain,2,1,2,5.43
+Six,FLEX,5,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,6,SPIDER,0,35,1,1,1,9,no_possible_gain,4,1,4,6.75
+Six,FLEX,7,SPIDER,0,35,1,1,1,4,loss,2,2,3,5.68
+Six,FLEX,8,SPIDER,0,35,1,1,1,2,loss,2,2,3,7.34
+Six,FLEX,9,SPIDER,0,70,1,1,1,16,no_possible_gain,6,3,6,17.65
+Six,FLEX,10,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,11,SPIDER,0,35,1,1,1,9,no_possible_gain,3,1,3,5.6
+Six,FLEX,12,SPIDER,0,35,1,1,1,1,no_possible_gain,1,2,1,6.03
+Six,FLEX,13,SPIDER,0,35,1,1,1,13,no_possible_gain,3,1,3,10.36
+Six,FLEX,14,SPIDER,0,35,1,1,1,6,loss,2,2,3,8.58
+Six,FLEX,15,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,FLEX,16,SPIDER,0,35,1,1,1,9,no_possible_gain,1,2,1,6.33
+Six,FLEX,17,SPIDER,0,35,1,1,1,4,loss,2,2,3,7.41
+Six,FLEX,18,SPIDER,0,70,1,1,1,18,no_possible_gain,5,3,5,27.75
+Six,ECSS_E60-30,1,EARS,0,35,1,32,24,9,no_possible_gain,2,8,2,13.61
+Six,ECSS_E60-30,2,EARS,1,35,31,31,32,31,proved,32,32,32,32.57
+Six,ECSS_E60-30,3,EARS,0,35,1,31,26,31,loss,27,8,9,15.14
+Six,ECSS_E60-30,4,EARS,0,35,1,24,28,4,no_possible_gain,1,9,1,11.58
+Six,ECSS_E60-30,5,EARS,0,35,1,25,24,6,no_possible_gain,2,9,2,15.65
+Six,ECSS_E60-30,6,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,7,EARS,1,35,29,29,29,29,proved,29,29,29,30.47
+Six,ECSS_E60-30,8,EARS,0,35,1,13,29,5,no_possible_gain,1,29,1,18.57
+Six,ECSS_E60-30,9,EARS,0,35,3,32,30,8,no_possible_gain,3,30,3,25.3
+Six,ECSS_E60-30,10,EARS,0,35,1,25,32,4,no_possible_gain,1,32,1,18.94
+Six,ECSS_E60-30,11,EARS,0,35,1,11,9,5,no_possible_gain,1,5,1,12.88
+Six,ECSS_E60-30,12,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,13,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,14,EARS,0,35,1,32,29,6,no_possible_gain,2,1,2,13.31
+Six,ECSS_E60-30,15,EARS,0,35,1,21,18,22,loss,19,8,9,17.07
+Six,ECSS_E60-30,16,EARS,0,35,2,27,27,3,no_possible_gain,2,27,2,21.04
+Six,ECSS_E60-30,17,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,18,EARS,0,35,1,18,17,18,loss,18,6,7,10.94
+Six,ECSS_E60-30,19,EARS,0,35,1,26,25,26,loss,26,20,21,14.83
+Six,ECSS_E60-30,20,EARS,0,35,1,5,4,7,loss,6,4,6,15.94
+Six,ECSS_E60-30,21,EARS,0,35,3,32,28,8,no_possible_gain,3,28,3,26.48
+Six,ECSS_E60-30,22,EARS,0,35,1,25,30,6,no_possible_gain,1,30,1,17.68
+Six,ECSS_E60-30,23,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,24,EARS,1,35,28,28,28,28,proved,28,28,28,29.93
+Six,ECSS_E60-30,25,EARS,0,35,1,5,4,5,loss,5,4,5,10.18
+Six,ECSS_E60-30,26,EARS,1,35,27,27,27,27,proved,27,27,27,30.44
+Six,ECSS_E60-30,27,EARS,0,35,1,26,23,26,loss,24,9,10,14.79
+Six,ECSS_E60-30,28,EARS,0,35,1,32,23,10,no_possible_gain,3,8,3,10.88
+Six,ECSS_E60-30,29,EARS,0,35,3,32,28,10,no_possible_gain,3,28,3,26.91
+Six,ECSS_E60-30,30,EARS,1,35,30,35,31,35,proved,31,31,31,32.33
+Six,ECSS_E60-30,31,EARS,0,35,2,25,31,5,no_possible_gain,3,31,3,23.09
+Six,ECSS_E60-30,32,EARS,0,35,1,12,27,4,no_possible_gain,1,27,1,16.98
+Six,ECSS_E60-30,33,EARS,1,35,33,35,33,35,proved,33,33,33,34.02
+Six,ECSS_E60-30,1,MASTER,0,140,1,49,45,62,loss,50,21,26,38.93
+Six,ECSS_E60-30,2,MASTER,0,35,1,14,13,15,loss,16,6,9,18.84
+Six,ECSS_E60-30,3,MASTER,0,35,1,24,26,5,no_possible_gain,1,8,1,11.33
+Six,ECSS_E60-30,4,MASTER,0,35,1,24,28,4,no_possible_gain,1,9,1,12.97
+Six,ECSS_E60-30,5,MASTER,0,35,1,15,13,5,no_possible_gain,2,5,2,15.41
+Six,ECSS_E60-30,6,MASTER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,7,MASTER,0,35,1,12,11,12,loss,12,6,7,16.43
+Six,ECSS_E60-30,8,MASTER,0,35,1,11,11,3,no_possible_gain,1,5,1,12.76
+Six,ECSS_E60-30,9,MASTER,1,70,56,58,57,58,proved,57,57,57,58.88
+Six,ECSS_E60-30,10,MASTER,0,35,1,15,14,3,no_possible_gain,1,6,1,10.96
+Six,ECSS_E60-30,11,MASTER,0,35,1,11,9,4,no_possible_gain,1,5,1,12.57
+Six,ECSS_E60-30,12,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,13,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,14,MASTER,0,70,1,5,5,14,loss,7,23,25,31.19
+Six,ECSS_E60-30,15,MASTER,0,105,1,62,52,65,loss,55,22,25,31.22
+Six,ECSS_E60-30,16,MASTER,1,140,104,108,104,108,proved,104,104,104,112.23
+Six,ECSS_E60-30,17,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,18,MASTER,0,70,1,5,3,5,loss,5,11,13,14.78
+Six,ECSS_E60-30,19,MASTER,0,70,1,15,13,15,loss,15,7,9,12.79
+Six,ECSS_E60-30,20,MASTER,0,35,1,3,3,6,loss,5,12,14,15.81
+Six,ECSS_E60-30,21,MASTER,1,140,104,116,105,116,proved,105,105,105,110.68
+Six,ECSS_E60-30,22,MASTER,0,70,1,44,59,6,no_possible_gain,1,59,1,30.65
+Six,ECSS_E60-30,23,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,24,MASTER,0,35,1,3,2,3,loss,3,13,14,12.61
+Six,ECSS_E60-30,25,MASTER,0,35,1,3,2,3,loss,3,4,5,6.7
+Six,ECSS_E60-30,26,MASTER,1,175,135,135,135,135,proved,135,135,135,141.22
+Six,ECSS_E60-30,27,MASTER,0,70,1,49,45,49,loss,47,17,19,32.14
+Six,ECSS_E60-30,28,MASTER,0,70,1,18,15,28,loss,19,9,13,13.75
+Six,ECSS_E60-30,29,MASTER,1,140,104,119,106,119,proved,106,106,106,112.63
+Six,ECSS_E60-30,30,MASTER,1,70,60,64,60,64,proved,60,60,60,61.36
+Six,ECSS_E60-30,31,MASTER,1,70,60,66,61,66,proved,61,61,61,62.81
+Six,ECSS_E60-30,32,MASTER,0,35,1,12,27,4,no_possible_gain,1,27,1,18.98
+Six,ECSS_E60-30,33,MASTER,1,105,99,105,99,105,proved,99,99,99,101.76
+Six,ECSS_E60-30,1,advEARS,0,35,1,32,24,9,no_possible_gain,2,8,2,13.22
+Six,ECSS_E60-30,2,advEARS,0,35,2,24,31,5,no_possible_gain,2,31,2,22.87
+Six,ECSS_E60-30,3,advEARS,0,35,1,31,26,31,loss,27,8,9,16.31
+Six,ECSS_E60-30,4,advEARS,0,35,1,24,28,4,no_possible_gain,1,9,1,11.25
+Six,ECSS_E60-30,5,advEARS,0,35,1,25,24,6,no_possible_gain,2,9,2,14.65
+Six,ECSS_E60-30,6,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,7,advEARS,1,35,29,29,29,29,proved,29,29,29,30.53
+Six,ECSS_E60-30,8,advEARS,0,35,1,13,29,5,no_possible_gain,1,29,1,16.59
+Six,ECSS_E60-30,9,advEARS,0,35,3,32,30,8,no_possible_gain,3,30,3,25.68
+Six,ECSS_E60-30,10,advEARS,0,35,1,25,32,4,no_possible_gain,1,32,1,18.45
+Six,ECSS_E60-30,11,advEARS,0,35,1,11,9,5,no_possible_gain,1,5,1,12.57
+Six,ECSS_E60-30,12,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,13,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,14,advEARS,0,70,1,66,57,66,loss,59,1,3,36.06
+Six,ECSS_E60-30,15,advEARS,0,35,1,21,18,22,loss,19,8,9,15.66
+Six,ECSS_E60-30,16,advEARS,0,35,1,5,4,3,no_possible_gain,2,6,2,10.7
+Six,ECSS_E60-30,17,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,18,advEARS,0,35,1,18,17,18,loss,18,6,7,10.92
+Six,ECSS_E60-30,19,advEARS,0,35,1,26,25,26,loss,26,20,21,14.34
+Six,ECSS_E60-30,20,advEARS,0,35,1,3,3,6,loss,5,4,6,10.08
+Six,ECSS_E60-30,21,advEARS,0,35,3,32,28,8,no_possible_gain,3,28,3,24.95
+Six,ECSS_E60-30,22,advEARS,0,35,1,3,3,6,no_possible_gain,1,1,1,8.67
+Six,ECSS_E60-30,23,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,24,advEARS,1,35,28,28,28,28,proved,28,28,28,29.66
+Six,ECSS_E60-30,25,advEARS,0,35,1,5,4,5,loss,5,4,5,10.38
+Six,ECSS_E60-30,26,advEARS,1,35,27,27,27,27,proved,27,27,27,30.57
+Six,ECSS_E60-30,27,advEARS,0,35,1,26,23,26,loss,24,9,10,16.48
+Six,ECSS_E60-30,28,advEARS,0,35,1,32,23,10,no_possible_gain,3,8,3,10.29
+Six,ECSS_E60-30,29,advEARS,0,35,3,29,28,7,no_possible_gain,3,28,3,26.66
+Six,ECSS_E60-30,30,advEARS,1,35,30,34,31,34,proved,31,31,31,32.19
+Six,ECSS_E60-30,31,advEARS,0,35,2,25,31,5,no_possible_gain,3,31,3,22.71
+Six,ECSS_E60-30,32,advEARS,0,35,1,12,27,4,no_possible_gain,1,27,1,16.57
+Six,ECSS_E60-30,33,advEARS,1,35,33,35,33,35,proved,33,33,33,33.97
+Six,ECSS_E60-30,1,boilerplates (DODT),0,35,1,16,12,9,no_possible_gain,2,6,2,10.51
+Six,ECSS_E60-30,2,boilerplates (DODT),0,35,1,16,13,5,no_possible_gain,2,6,2,15.11
+Six,ECSS_E60-30,3,boilerplates (DODT),0,35,1,31,26,31,loss,27,8,9,17.09
+Six,ECSS_E60-30,4,boilerplates (DODT),0,35,1,24,28,4,no_possible_gain,1,9,1,11.73
+Six,ECSS_E60-30,5,boilerplates (DODT),0,35,1,16,13,6,no_possible_gain,2,5,2,11.38
+Six,ECSS_E60-30,6,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,7,boilerplates (DODT),0,35,1,12,11,12,loss,12,6,7,17.61
+Six,ECSS_E60-30,8,boilerplates (DODT),0,35,1,11,11,3,no_possible_gain,1,5,1,11.52
+Six,ECSS_E60-30,9,boilerplates (DODT),0,35,3,32,30,8,no_possible_gain,3,30,3,24.51
+Six,ECSS_E60-30,10,boilerplates (DODT),0,35,1,16,14,4,no_possible_gain,1,6,1,11.44
+Six,ECSS_E60-30,11,boilerplates (DODT),0,35,1,11,9,4,no_possible_gain,1,5,1,8.47
+Six,ECSS_E60-30,12,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,13,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,14,boilerplates (DODT),0,35,1,32,29,6,no_possible_gain,2,1,2,13.79
+Six,ECSS_E60-30,15,boilerplates (DODT),0,35,1,13,12,16,loss,13,5,6,11.33
+Six,ECSS_E60-30,16,boilerplates (DODT),0,35,1,14,13,3,no_possible_gain,2,4,2,13.28
+Six,ECSS_E60-30,17,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,18,boilerplates (DODT),0,35,1,3,2,3,loss,3,6,7,8.26
+Six,ECSS_E60-30,19,boilerplates (DODT),0,35,1,26,25,26,loss,26,20,21,17.52
+Six,ECSS_E60-30,20,boilerplates (DODT),0,35,1,3,3,7,loss,5,4,6,11.27
+Six,ECSS_E60-30,21,boilerplates (DODT),0,35,3,32,28,8,no_possible_gain,3,28,3,25.91
+Six,ECSS_E60-30,22,boilerplates (DODT),0,35,1,25,30,6,no_possible_gain,1,30,1,17.55
+Six,ECSS_E60-30,23,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,24,boilerplates (DODT),1,35,28,28,28,28,proved,28,28,28,29.56
+Six,ECSS_E60-30,25,boilerplates (DODT),1,35,29,29,29,29,proved,29,29,29,29.82
+Six,ECSS_E60-30,26,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,30.38
+Six,ECSS_E60-30,27,boilerplates (DODT),0,35,1,26,23,26,loss,24,9,10,16.27
+Six,ECSS_E60-30,28,boilerplates (DODT),0,35,1,30,23,8,no_possible_gain,3,8,3,11.68
+Six,ECSS_E60-30,29,boilerplates (DODT),0,35,1,14,12,7,no_possible_gain,3,5,3,16.26
+Six,ECSS_E60-30,30,boilerplates (DODT),0,35,1,15,14,19,loss,16,6,8,17.64
+Six,ECSS_E60-30,31,boilerplates (DODT),0,35,2,25,31,5,no_possible_gain,3,31,3,24.01
+Six,ECSS_E60-30,32,boilerplates (DODT),0,35,1,12,27,4,no_possible_gain,1,27,1,17.71
+Six,ECSS_E60-30,33,boilerplates (DODT),1,35,33,35,33,35,proved,33,33,33,34.05
+Six,ECSS_E60-30,1,SPIDER,0,35,1,1,1,9,no_possible_gain,2,2,2,6.95
+Six,ECSS_E60-30,2,SPIDER,0,35,1,1,1,5,no_possible_gain,2,2,2,8.45
+Six,ECSS_E60-30,3,SPIDER,0,35,1,1,1,6,loss,2,1,2,6.2
+Six,ECSS_E60-30,4,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,5.69
+Six,ECSS_E60-30,5,SPIDER,0,35,1,1,1,5,no_possible_gain,2,2,2,8.79
+Six,ECSS_E60-30,6,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,7,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.64
+Six,ECSS_E60-30,8,SPIDER,0,35,1,1,1,3,no_possible_gain,1,2,1,6.4
+Six,ECSS_E60-30,9,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,8.62
+Six,ECSS_E60-30,10,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,7.33
+Six,ECSS_E60-30,11,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,8.68
+Six,ECSS_E60-30,12,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,13,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,14,SPIDER,0,70,1,1,1,5,loss,3,3,5,14.34
+Six,ECSS_E60-30,15,SPIDER,0,105,1,1,1,12,loss,4,1,4,30.53
+Six,ECSS_E60-30,16,SPIDER,0,70,1,1,1,11,loss,3,1,3,18.22
+Six,ECSS_E60-30,17,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,18,SPIDER,0,35,1,1,1,2,loss,2,2,3,5.37
+Six,ECSS_E60-30,19,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.62
+Six,ECSS_E60-30,20,SPIDER,0,35,1,1,1,3,loss,2,1,2,7.72
+Six,ECSS_E60-30,21,SPIDER,0,70,1,1,1,11,no_possible_gain,5,3,5,28.51
+Six,ECSS_E60-30,22,SPIDER,0,35,1,1,1,6,no_possible_gain,1,2,1,6.12
+Six,ECSS_E60-30,23,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,ECSS_E60-30,24,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.54
+Six,ECSS_E60-30,25,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.91
+Six,ECSS_E60-30,26,SPIDER,0,35,1,1,1,2,loss,2,2,3,15.71
+Six,ECSS_E60-30,27,SPIDER,0,35,1,1,1,4,loss,2,2,3,8.08
+Six,ECSS_E60-30,28,SPIDER,0,35,1,1,1,9,loss,4,2,5,8.27
+Six,ECSS_E60-30,29,SPIDER,0,70,1,1,1,5,loss,3,1,3,14.56
+Six,ECSS_E60-30,30,SPIDER,0,35,1,1,1,5,loss,2,1,2,8.54
+Six,ECSS_E60-30,31,SPIDER,0,35,1,1,1,5,no_possible_gain,3,1,3,5.54
+Six,ECSS_E60-30,32,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,8.02
+Six,ECSS_E60-30,33,SPIDER,0,35,1,1,1,3,no_possible_gain,1,2,1,6.79
+Six,CS_E 50,1,EARS,1,35,20,20,20,20,proved,20,20,20,23.99
+Six,CS_E 50,2,EARS,1,35,22,22,22,22,proved,22,22,22,25.95
+Six,CS_E 50,3,EARS,1,35,23,23,23,23,proved,23,23,23,26.03
+Six,CS_E 50,4,EARS,1,35,20,20,20,20,proved,20,20,20,22.7
+Six,CS_E 50,5,EARS,0,35,1,3,2,3,loss,3,5,6,9.74
+Six,CS_E 50,6,EARS,1,35,23,23,23,23,proved,23,23,23,25.48
+Six,CS_E 50,7,EARS,0,35,1,5,3,5,no_possible_gain,4,1,4,8.2
+Six,CS_E 50,8,EARS,1,35,23,23,23,23,proved,23,23,23,26.93
+Six,CS_E 50,9,EARS,0,35,1,5,3,3,no_possible_gain,3,7,3,13.79
+Six,CS_E 50,10,EARS,1,35,26,26,27,26,proved,27,27,27,29.31
+Six,CS_E 50,11,EARS,1,35,21,21,21,21,proved,21,21,21,24.68
+Six,CS_E 50,12,EARS,0,35,1,3,2,3,loss,3,7,8,11.29
+Six,CS_E 50,13,EARS,0,70,1,33,31,33,loss,33,13,15,30.89
+Six,CS_E 50,14,EARS,1,35,23,23,23,23,proved,23,23,23,25.37
+Six,CS_E 50,15,EARS,0,35,1,5,3,8,loss,5,5,7,9.8
+Six,CS_E 50,16,EARS,1,35,23,27,23,27,proved,23,23,23,27.66
+Six,CS_E 50,17,EARS,0,105,1,11,8,11,loss,11,17,20,41.67
+Six,CS_E 50,18,EARS,1,35,26,26,27,26,proved,27,27,27,30.39
+Six,CS_E 50,19,EARS,0,35,1,7,5,7,loss,7,5,7,16.38
+Six,CS_E 50,20,EARS,1,70,44,44,44,44,proved,44,44,44,46.71
+Six,CS_E 50,21,EARS,0,35,1,32,25,10,no_possible_gain,3,1,3,16.15
+Six,CS_E 50,22,EARS,0,70,1,29,27,29,loss,29,17,19,29.99
+Six,CS_E 50,23,EARS,0,35,3,27,30,4,no_possible_gain,4,30,4,26.09
+Six,CS_E 50,24,EARS,0,35,1,25,28,8,no_possible_gain,1,28,1,17.89
+Six,CS_E 50,25,EARS,1,35,28,28,29,28,proved,29,29,29,30.12
+Six,CS_E 50,1,MASTER,0,35,1,8,7,8,loss,8,4,5,14.29
+Six,CS_E 50,2,MASTER,0,35,1,9,8,9,loss,9,4,5,13.42
+Six,CS_E 50,3,MASTER,1,35,23,23,23,23,proved,23,23,23,25.91
+Six,CS_E 50,4,MASTER,1,35,20,20,20,20,proved,20,20,20,22.21
+Six,CS_E 50,5,MASTER,0,140,1,9,5,9,loss,9,17,21,42.15
+Six,CS_E 50,6,MASTER,0,35,1,10,9,10,loss,10,3,4,13.57
+Six,CS_E 50,7,MASTER,1,70,54,56,55,56,proved,55,55,55,57.44
+Six,CS_E 50,8,MASTER,1,35,23,23,23,23,proved,23,23,23,26.51
+Six,CS_E 50,9,MASTER,0,35,1,5,3,5,loss,5,7,9,17.16
+Six,CS_E 50,10,MASTER,1,35,25,26,25,26,proved,25,25,25,27.49
+Six,CS_E 50,11,MASTER,0,35,1,7,6,7,loss,7,10,11,14.77
+Six,CS_E 50,12,MASTER,0,140,1,9,5,9,loss,9,25,29,57.21
+Six,CS_E 50,13,MASTER,0,105,1,31,28,31,loss,31,10,13,42.95
+Six,CS_E 50,14,MASTER,1,35,23,23,23,23,proved,23,23,23,24.75
+Six,CS_E 50,15,MASTER,0,140,1,17,9,17,loss,19,17,27,55.41
+Six,CS_E 50,16,MASTER,1,35,23,25,23,25,proved,23,23,23,27.05
+Six,CS_E 50,17,MASTER,0,385,1,36,25,36,loss,36,58,69,150.79
+Six,CS_E 50,18,MASTER,1,35,26,26,27,26,proved,27,27,27,30.44
+Six,CS_E 50,19,MASTER,0,35,1,16,14,16,loss,16,8,10,15.26
+Six,CS_E 50,20,MASTER,1,70,44,44,44,44,proved,44,44,44,46.91
+Six,CS_E 50,21,MASTER,1,210,156,163,157,163,proved,157,157,157,164.02
+Six,CS_E 50,22,MASTER,1,70,52,52,52,52,proved,52,52,52,54.83
+Six,CS_E 50,23,MASTER,0,140,1,29,25,36,loss,32,17,24,40.57
+Six,CS_E 50,24,MASTER,0,70,1,28,25,10,no_possible_gain,2,7,2,19.82
+Six,CS_E 50,25,MASTER,0,35,1,13,11,13,loss,14,5,8,17.7
+Six,CS_E 50,1,advEARS,1,35,20,20,20,20,proved,20,20,20,24.09
+Six,CS_E 50,2,advEARS,1,35,22,22,22,22,proved,22,22,22,25.81
+Six,CS_E 50,3,advEARS,1,35,23,23,23,23,proved,23,23,23,26.22
+Six,CS_E 50,4,advEARS,1,35,20,20,20,20,proved,20,20,20,24.06
+Six,CS_E 50,5,advEARS,1,35,21,21,21,21,proved,21,21,21,24.59
+Six,CS_E 50,6,advEARS,1,35,23,23,23,23,proved,23,23,23,25.63
+Six,CS_E 50,7,advEARS,1,35,28,28,30,28,proved,30,30,30,31.75
+Six,CS_E 50,8,advEARS,1,35,23,23,23,23,proved,23,23,23,26.33
+Six,CS_E 50,9,advEARS,1,35,29,29,29,29,proved,29,29,29,31.52
+Six,CS_E 50,10,advEARS,1,35,26,26,27,26,proved,27,27,27,29.46
+Six,CS_E 50,11,advEARS,1,35,21,21,21,21,proved,21,21,21,24.92
+Six,CS_E 50,12,advEARS,0,35,1,3,2,3,loss,3,7,8,15.01
+Six,CS_E 50,13,advEARS,0,70,1,33,31,33,loss,33,13,15,30.05
+Six,CS_E 50,14,advEARS,1,35,23,23,23,23,proved,23,23,23,25.04
+Six,CS_E 50,15,advEARS,0,35,1,5,3,5,loss,5,5,7,9.76
+Six,CS_E 50,16,advEARS,0,35,4,24,27,9,no_possible_gain,5,27,5,25.73
+Six,CS_E 50,17,advEARS,0,105,1,11,8,11,loss,11,17,20,39.88
+Six,CS_E 50,18,advEARS,1,35,26,26,27,26,proved,27,27,27,30.26
+Six,CS_E 50,19,advEARS,1,35,26,26,26,26,proved,26,26,26,28.63
+Six,CS_E 50,20,advEARS,1,70,44,44,44,44,proved,44,44,44,46.63
+Six,CS_E 50,21,advEARS,0,35,3,30,28,8,no_possible_gain,3,28,3,24.22
+Six,CS_E 50,22,advEARS,1,70,52,52,52,52,proved,52,52,52,54.49
+Six,CS_E 50,23,advEARS,0,35,3,27,30,4,no_possible_gain,4,30,4,25.71
+Six,CS_E 50,24,advEARS,0,35,1,24,28,7,no_possible_gain,1,28,1,17.83
+Six,CS_E 50,25,advEARS,1,35,28,28,29,28,proved,29,29,29,30.3
+Six,CS_E 50,1,boilerplates (DODT),1,35,20,20,20,20,proved,20,20,20,23.98
+Six,CS_E 50,2,boilerplates (DODT),0,35,1,9,8,9,loss,9,4,5,14.25
+Six,CS_E 50,3,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,26.18
+Six,CS_E 50,4,boilerplates (DODT),1,35,20,20,20,20,proved,20,20,20,22.13
+Six,CS_E 50,5,boilerplates (DODT),0,35,1,3,2,3,loss,3,5,6,15.16
+Six,CS_E 50,6,boilerplates (DODT),0,35,1,10,9,10,loss,10,3,4,13.84
+Six,CS_E 50,7,boilerplates (DODT),1,35,28,28,30,28,proved,30,30,30,31.85
+Six,CS_E 50,8,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,27.18
+Six,CS_E 50,9,boilerplates (DODT),0,35,2,15,30,3,no_possible_gain,3,30,3,22.38
+Six,CS_E 50,10,boilerplates (DODT),1,35,26,26,27,26,proved,27,27,27,28.54
+Six,CS_E 50,11,boilerplates (DODT),1,35,21,21,21,21,proved,21,21,21,24.52
+Six,CS_E 50,12,boilerplates (DODT),0,35,1,3,2,3,loss,3,7,8,14.9
+Six,CS_E 50,13,boilerplates (DODT),0,70,1,6,4,6,loss,6,13,15,18.58
+Six,CS_E 50,14,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,25.21
+Six,CS_E 50,15,boilerplates (DODT),0,35,1,25,20,25,loss,22,6,8,15.54
+Six,CS_E 50,16,boilerplates (DODT),1,35,23,27,23,27,proved,23,23,23,26.85
+Six,CS_E 50,17,boilerplates (DODT),0,70,1,8,6,8,loss,8,12,14,30.38
+Six,CS_E 50,18,boilerplates (DODT),1,35,26,26,27,26,proved,27,27,27,30.39
+Six,CS_E 50,19,boilerplates (DODT),1,35,26,26,26,26,proved,26,26,26,28.68
+Six,CS_E 50,20,boilerplates (DODT),0,70,1,17,15,17,loss,17,7,9,25.33
+Six,CS_E 50,21,boilerplates (DODT),0,35,3,30,28,8,no_possible_gain,3,28,3,24.48
+Six,CS_E 50,22,boilerplates (DODT),1,70,52,52,52,52,proved,52,52,52,55.37
+Six,CS_E 50,23,boilerplates (DODT),0,35,3,27,30,4,no_possible_gain,4,30,4,24.35
+Six,CS_E 50,24,boilerplates (DODT),0,35,1,25,28,8,no_possible_gain,1,28,1,18.68
+Six,CS_E 50,25,boilerplates (DODT),0,35,1,13,11,13,loss,14,5,8,15.73
+Six,CS_E 50,1,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.6
+Six,CS_E 50,2,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.1
+Six,CS_E 50,3,SPIDER,0,35,1,1,1,2,loss,2,2,3,10.45
+Six,CS_E 50,4,SPIDER,0,35,1,1,1,2,loss,2,1,2,13.77
+Six,CS_E 50,5,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.59
+Six,CS_E 50,6,SPIDER,0,35,1,1,1,2,loss,2,1,2,13.7
+Six,CS_E 50,7,SPIDER,0,35,1,1,1,3,loss,5,2,6,10.47
+Six,CS_E 50,8,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.04
+Six,CS_E 50,9,SPIDER,0,35,1,1,1,3,no_possible_gain,3,2,3,7.99
+Six,CS_E 50,10,SPIDER,0,35,1,1,1,3,loss,4,2,5,8.05
+Six,CS_E 50,11,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.66
+Six,CS_E 50,12,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.25
+Six,CS_E 50,13,SPIDER,0,105,1,1,1,4,loss,4,1,4,7.51
+Six,CS_E 50,14,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.48
+Six,CS_E 50,15,SPIDER,0,35,1,1,1,5,no_possible_gain,4,1,4,6.4
+Six,CS_E 50,16,SPIDER,0,35,1,1,1,6,loss,2,1,2,7.54
+Six,CS_E 50,17,SPIDER,0,105,1,1,1,4,loss,4,1,4,14.18
+Six,CS_E 50,18,SPIDER,0,35,1,1,1,3,loss,2,1,2,6.51
+Six,CS_E 50,19,SPIDER,0,35,1,1,1,3,loss,3,1,3,5.69
+Six,CS_E 50,20,SPIDER,0,35,1,1,1,2,loss,2,2,3,10.1
+Six,CS_E 50,21,SPIDER,0,35,1,1,1,10,no_possible_gain,3,2,3,11.04
+Six,CS_E 50,22,SPIDER,0,70,1,1,1,3,loss,3,1,3,17.06
+Six,CS_E 50,23,SPIDER,0,35,1,1,1,9,no_possible_gain,3,1,3,11.41
+Six,CS_E 50,24,SPIDER,0,35,1,1,1,7,no_possible_gain,1,2,1,7.98
+Six,CS_E 50,25,SPIDER,0,35,1,1,1,3,loss,4,1,4,8.11
+Six,TSS,1,EARS,1,70,58,62,58,62,proved,58,58,58,62.67
+Six,TSS,2,EARS,1,35,34,34,35,34,proved,35,35,35,34.64
+Six,TSS,3,EARS,0,35,1,29,29,4,no_possible_gain,1,29,1,18.14
+Six,TSS,4,EARS,0,35,2,32,32,5,no_possible_gain,2,32,2,25.12
+Six,TSS,5,EARS,0,35,1,32,30,6,no_possible_gain,1,30,1,17.56
+Six,TSS,6,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,7,EARS,1,35,27,28,27,28,proved,27,27,27,29.09
+Six,TSS,8,EARS,0,35,1,9,32,1,no_possible_gain,1,32,1,12.13
+Six,TSS,9,EARS,0,35,2,31,30,6,no_possible_gain,2,30,2,22.47
+Six,TSS,10,EARS,0,35,1,4,33,1,no_possible_gain,2,33,2,17.05
+Six,TSS,11,EARS,0,35,3,32,31,7,no_possible_gain,3,31,3,25.19
+Six,TSS,12,EARS,0,35,2,32,29,8,no_possible_gain,2,29,2,21.04
+Six,TSS,13,EARS,0,70,2,61,60,9,no_possible_gain,2,60,2,40.26
+Six,TSS,16,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,17,EARS,0,70,1,12,12,6,no_possible_gain,1,4,1,16.69
+Six,TSS,18,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,19,EARS,0,35,1,32,31,5,no_possible_gain,1,31,1,18.46
+Six,TSS,20,EARS,0,35,3,32,32,6,no_possible_gain,3,32,3,24.94
+Six,TSS,21,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,22,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,23,EARS,0,35,1,32,34,2,no_possible_gain,1,34,1,16.12
+Six,TSS,24,EARS,0,35,1,32,34,2,no_possible_gain,1,34,1,17.96
+Six,TSS,25,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,26,EARS,0,70,1,9,7,3,no_possible_gain,1,1,1,13.36
+Six,TSS,27,EARS,0,70,1,62,65,4,no_possible_gain,1,65,1,33.67
+Six,TSS,28,EARS,0,70,1,9,9,3,no_possible_gain,1,1,1,16.12
+Six,TSS,29,EARS,0,70,1,63,65,5,no_possible_gain,1,65,1,33.14
+Six,TSS,30,EARS,0,70,1,8,8,4,no_possible_gain,1,30,1,22.8
+Six,TSS,31,EARS,0,35,1,32,34,2,no_possible_gain,1,34,1,20.94
+Six,TSS,32,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,33,EARS,0,35,1,31,31,4,no_possible_gain,1,31,1,19.19
+Six,TSS,34,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,35,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,36,EARS,0,35,1,13,30,3,no_possible_gain,1,30,1,18.08
+Six,TSS,37,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,38,EARS,0,70,1,8,8,3,no_possible_gain,1,24,1,15.26
+Six,TSS,39,EARS,0,35,2,13,32,4,no_possible_gain,2,32,2,20.84
+Six,TSS,40,EARS,1,70,60,69,60,69,proved,60,60,60,64.41
+Six,TSS,41,EARS,0,35,3,29,30,6,no_possible_gain,4,30,4,25.05
+Six,TSS,42,EARS,0,35,1,13,33,1,no_possible_gain,1,33,1,16.33
+Six,TSS,43,EARS,0,70,3,55,48,17,no_possible_gain,4,48,4,45.35
+Six,TSS,44,EARS,0,35,1,25,32,4,no_possible_gain,1,32,1,17.82
+Six,TSS,45,EARS,0,70,1,37,28,11,no_possible_gain,2,18,2,31.33
+Six,TSS,46,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,47,EARS,0,35,1,13,33,2,no_possible_gain,1,33,1,17.77
+Six,TSS,48,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,49,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,50,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,51,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,52,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,53,EARS,1,35,31,34,31,34,proved,31,31,31,32.64
+Six,TSS,54,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,55,EARS,0,35,1,24,19,6,no_possible_gain,2,3,2,13.65
+Six,TSS,56,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,57,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,58,EARS,1,35,24,25,24,25,proved,24,24,24,26.6
+Six,TSS,59,EARS,0,35,1,13,19,3,no_possible_gain,1,4,1,10.26
+Six,TSS,60,EARS,0,35,1,32,32,3,no_possible_gain,1,8,1,13.53
+Six,TSS,61,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,62,EARS,0,35,1,11,10,4,no_possible_gain,4,8,4,10.48
+Six,TSS,63,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,1,MASTER,1,105,87,94,87,94,proved,87,87,87,92.94
+Six,TSS,2,MASTER,1,35,33,34,33,34,proved,33,33,33,33.66
+Six,TSS,3,MASTER,1,140,116,128,116,128,proved,116,116,116,122.62
+Six,TSS,4,MASTER,1,105,93,99,94,99,proved,94,94,94,96.13
+Six,TSS,5,MASTER,1,35,30,31,30,31,proved,30,30,30,32.07
+Six,TSS,6,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,7,MASTER,1,35,27,28,27,28,proved,27,27,27,28.49
+Six,TSS,8,MASTER,0,35,1,9,32,1,no_possible_gain,1,32,1,11.77
+Six,TSS,9,MASTER,0,70,1,8,8,17,loss,10,28,30,33.66
+Six,TSS,10,MASTER,0,35,1,4,33,1,no_possible_gain,2,33,2,18.24
+Six,TSS,11,MASTER,0,245,1,94,85,108,loss,93,99,107,106.04
+Six,TSS,12,MASTER,1,70,56,64,56,64,proved,56,56,56,59.94
+Six,TSS,13,MASTER,1,140,120,139,120,139,proved,120,120,120,127.97
+Six,TSS,16,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,17,MASTER,0,70,1,12,12,19,loss,14,4,6,19.71
+Six,TSS,18,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,19,MASTER,1,35,31,35,31,35,proved,31,31,31,33.03
+Six,TSS,20,MASTER,1,105,90,93,90,93,proved,90,90,90,91.75
+Six,TSS,21,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,22,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,23,MASTER,1,35,34,35,34,35,proved,34,34,34,34.51
+Six,TSS,24,MASTER,1,140,136,140,136,140,proved,136,136,136,137.88
+Six,TSS,25,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,26,MASTER,1,35,32,33,32,33,proved,32,32,32,33.09
+Six,TSS,27,MASTER,0,70,1,8,8,13,loss,10,30,32,34.24
+Six,TSS,28,MASTER,1,70,68,70,68,70,proved,68,68,68,68.96
+Six,TSS,29,MASTER,0,70,1,8,8,14,loss,10,30,32,32.04
+Six,TSS,30,MASTER,0,105,1,12,12,21,loss,15,45,48,56.88
+Six,TSS,31,MASTER,1,70,68,70,68,70,proved,68,68,68,69.16
+Six,TSS,32,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,33,MASTER,1,70,62,67,62,67,proved,62,62,62,64.94
+Six,TSS,34,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,35,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,36,MASTER,0,35,1,5,5,3,no_possible_gain,1,1,1,8.8
+Six,TSS,37,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,38,MASTER,0,70,1,8,8,12,loss,10,24,26,22
+Six,TSS,39,MASTER,0,35,2,13,32,4,no_possible_gain,2,32,2,19.79
+Six,TSS,40,MASTER,1,70,60,69,60,69,proved,60,60,60,64.34
+Six,TSS,41,MASTER,1,70,54,56,54,56,proved,54,54,54,58.11
+Six,TSS,42,MASTER,0,35,1,13,33,1,no_possible_gain,1,33,1,18.38
+Six,TSS,43,MASTER,0,105,3,63,72,6,no_possible_gain,6,72,6,61.04
+Six,TSS,44,MASTER,0,35,1,25,32,4,no_possible_gain,1,32,1,18.12
+Six,TSS,45,MASTER,0,140,1,34,25,41,loss,30,29,34,63.35
+Six,TSS,46,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,47,MASTER,1,35,33,34,33,34,proved,33,33,33,33.84
+Six,TSS,48,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,49,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,50,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,51,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,52,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,53,MASTER,1,35,31,32,31,32,proved,31,31,31,32.63
+Six,TSS,54,MASTER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,55,MASTER,0,35,2,24,31,5,no_possible_gain,2,31,2,19.2
+Six,TSS,56,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,57,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,58,MASTER,0,35,1,3,3,5,loss,4,10,11,14.9
+Six,TSS,59,MASTER,0,35,1,6,5,2,no_possible_gain,1,2,1,9.43
+Six,TSS,60,MASTER,0,35,1,6,6,3,no_possible_gain,1,2,1,7.99
+Six,TSS,61,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,62,MASTER,0,35,1,6,5,9,loss,7,2,4,10.27
+Six,TSS,63,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,1,advEARS,0,70,1,49,41,49,loss,43,13,15,17.62
+Six,TSS,2,advEARS,0,35,1,27,25,27,loss,26,8,9,8.64
+Six,TSS,3,advEARS,0,35,1,24,21,4,no_possible_gain,1,7,1,7.66
+Six,TSS,4,advEARS,0,35,2,32,32,5,no_possible_gain,2,32,2,24.85
+Six,TSS,5,advEARS,1,35,30,31,30,31,proved,30,30,30,31.7
+Six,TSS,6,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,7,advEARS,1,35,27,28,27,28,proved,27,27,27,28.47
+Six,TSS,8,advEARS,0,35,1,9,32,1,no_possible_gain,1,32,1,11.91
+Six,TSS,9,advEARS,0,35,1,6,6,6,no_possible_gain,2,2,2,9.91
+Six,TSS,10,advEARS,0,35,1,4,33,1,no_possible_gain,2,33,2,16.15
+Six,TSS,11,advEARS,0,35,1,18,13,7,no_possible_gain,3,15,3,14.93
+Six,TSS,12,advEARS,0,35,1,24,19,8,no_possible_gain,2,2,2,14.71
+Six,TSS,13,advEARS,0,70,1,48,45,5,no_possible_gain,3,13,3,16.07
+Six,TSS,16,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,17,advEARS,0,70,1,12,12,19,loss,14,4,6,11.07
+Six,TSS,18,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,19,advEARS,1,35,31,35,31,35,proved,31,31,31,32.88
+Six,TSS,20,advEARS,0,35,1,18,14,6,no_possible_gain,3,16,3,16.66
+Six,TSS,21,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,22,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,23,advEARS,1,35,34,35,34,35,proved,34,34,34,34.52
+Six,TSS,24,advEARS,0,35,1,27,26,2,no_possible_gain,1,8,1,6.97
+Six,TSS,25,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,26,advEARS,0,70,1,49,47,51,loss,49,13,15,17.31
+Six,TSS,27,advEARS,0,70,1,53,49,55,loss,51,15,17,15.44
+Six,TSS,28,advEARS,0,70,1,54,52,56,loss,54,16,18,18.14
+Six,TSS,29,advEARS,0,70,1,64,59,64,loss,61,15,17,24.1
+Six,TSS,30,advEARS,0,70,1,67,63,67,loss,65,15,17,33.21
+Six,TSS,31,advEARS,0,35,1,27,26,28,loss,27,8,9,9.81
+Six,TSS,32,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,33,advEARS,1,35,31,34,31,34,proved,31,31,31,32.8
+Six,TSS,34,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,35,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,36,advEARS,0,35,1,13,30,3,no_possible_gain,1,30,1,19.36
+Six,TSS,37,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,38,advEARS,0,70,1,22,22,26,loss,24,15,17,17.96
+Six,TSS,39,advEARS,0,35,2,13,32,4,no_possible_gain,2,32,2,22.03
+Six,TSS,40,advEARS,1,70,60,69,60,69,proved,60,60,60,64.53
+Six,TSS,41,advEARS,0,70,3,58,60,12,no_possible_gain,8,60,8,50.74
+Six,TSS,42,advEARS,0,35,1,13,33,1,no_possible_gain,1,33,1,19.27
+Six,TSS,43,advEARS,0,35,3,23,26,4,no_possible_gain,4,26,4,22.99
+Six,TSS,44,advEARS,0,35,1,25,32,4,no_possible_gain,1,32,1,18.7
+Six,TSS,45,advEARS,0,35,1,16,14,16,loss,15,9,10,17.32
+Six,TSS,46,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,47,advEARS,1,35,33,34,33,34,proved,33,33,33,33.75
+Six,TSS,48,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,49,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,50,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,51,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,52,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,53,advEARS,1,35,31,34,31,34,proved,31,31,31,32.77
+Six,TSS,54,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,55,advEARS,0,35,2,24,31,5,no_possible_gain,2,31,2,20.18
+Six,TSS,56,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,57,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,58,advEARS,0,35,1,3,3,5,loss,4,10,11,14.66
+Six,TSS,59,advEARS,0,35,1,6,5,2,no_possible_gain,1,2,1,9.67
+Six,TSS,60,advEARS,0,35,1,32,33,3,no_possible_gain,1,33,1,16.64
+Six,TSS,61,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,62,advEARS,1,35,31,35,32,35,proved,32,32,32,33.01
+Six,TSS,63,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,1,boilerplates (DODT),0,70,1,31,23,31,loss,25,11,13,16.22
+Six,TSS,2,boilerplates (DODT),0,35,1,11,10,12,loss,11,7,8,9.69
+Six,TSS,3,boilerplates (DODT),0,35,1,15,13,4,no_possible_gain,1,6,1,9.82
+Six,TSS,4,boilerplates (DODT),0,35,2,32,32,5,no_possible_gain,2,32,2,23.45
+Six,TSS,5,boilerplates (DODT),0,35,1,20,15,6,no_possible_gain,1,11,1,11.4
+Six,TSS,6,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,7,boilerplates (DODT),1,35,27,28,27,28,proved,27,27,27,28.62
+Six,TSS,8,boilerplates (DODT),0,35,1,9,32,1,no_possible_gain,1,32,1,12.83
+Six,TSS,9,boilerplates (DODT),1,70,58,65,58,65,proved,58,58,58,61.47
+Six,TSS,10,boilerplates (DODT),0,35,1,4,33,1,no_possible_gain,2,33,2,17.54
+Six,TSS,11,boilerplates (DODT),0,35,1,15,13,15,loss,14,15,16,18.1
+Six,TSS,12,boilerplates (DODT),0,35,1,6,5,12,loss,6,7,8,16.39
+Six,TSS,13,boilerplates (DODT),0,70,1,29,27,4,no_possible_gain,2,11,2,20.22
+Six,TSS,16,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,17,boilerplates (DODT),0,70,1,11,11,17,loss,13,3,5,10.5
+Six,TSS,18,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,19,boilerplates (DODT),1,35,31,35,31,35,proved,31,31,31,32.91
+Six,TSS,20,boilerplates (DODT),0,35,1,17,14,17,loss,15,16,17,17.41
+Six,TSS,21,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,22,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,23,boilerplates (DODT),1,35,34,35,34,35,proved,34,34,34,34.51
+Six,TSS,24,boilerplates (DODT),0,35,1,16,16,2,no_possible_gain,1,7,1,9.39
+Six,TSS,25,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,26,boilerplates (DODT),0,70,1,14,12,16,loss,14,4,6,10.89
+Six,TSS,27,boilerplates (DODT),0,70,1,30,29,34,loss,31,13,15,20.85
+Six,TSS,28,boilerplates (DODT),0,70,1,31,31,35,loss,33,13,15,21.8
+Six,TSS,29,boilerplates (DODT),0,70,1,30,29,34,loss,31,13,15,23.69
+Six,TSS,30,boilerplates (DODT),0,70,1,30,29,3,no_possible_gain,1,13,1,14.37
+Six,TSS,31,boilerplates (DODT),0,35,1,16,16,2,no_possible_gain,1,7,1,8.97
+Six,TSS,32,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,33,boilerplates (DODT),0,35,1,31,31,4,no_possible_gain,1,31,1,18.49
+Six,TSS,34,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,35,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,36,boilerplates (DODT),0,35,1,13,30,3,no_possible_gain,1,30,1,17.7
+Six,TSS,37,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,38,boilerplates (DODT),0,70,1,22,22,26,loss,24,13,15,16.72
+Six,TSS,39,boilerplates (DODT),1,35,31,33,31,33,proved,31,31,31,32.74
+Six,TSS,40,boilerplates (DODT),0,70,1,17,15,9,no_possible_gain,2,21,2,19.28
+Six,TSS,41,boilerplates (DODT),0,70,3,58,60,12,no_possible_gain,8,60,8,49.84
+Six,TSS,42,boilerplates (DODT),0,35,1,13,22,1,no_possible_gain,1,11,1,11.17
+Six,TSS,43,boilerplates (DODT),0,35,1,12,11,4,no_possible_gain,4,11,4,12.48
+Six,TSS,44,boilerplates (DODT),0,35,1,25,32,4,no_possible_gain,1,32,1,20.06
+Six,TSS,45,boilerplates (DODT),0,35,1,16,14,16,loss,15,9,10,16.7
+Six,TSS,46,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,47,boilerplates (DODT),1,35,33,34,33,34,proved,33,33,33,34.01
+Six,TSS,48,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,49,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,50,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,51,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,52,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,53,boilerplates (DODT),1,35,31,34,31,34,proved,31,31,31,32.7
+Six,TSS,54,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,55,boilerplates (DODT),0,35,2,25,31,6,no_possible_gain,2,31,2,20.48
+Six,TSS,56,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,57,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,58,boilerplates (DODT),0,35,1,3,3,5,loss,4,10,11,16.75
+Six,TSS,59,boilerplates (DODT),0,35,1,6,5,2,no_possible_gain,1,2,1,7.36
+Six,TSS,60,boilerplates (DODT),0,35,1,32,32,3,no_possible_gain,1,8,1,11.69
+Six,TSS,61,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,62,boilerplates (DODT),0,35,1,11,10,14,loss,12,8,10,10.34
+Six,TSS,63,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,1,SPIDER,0,70,1,1,1,5,loss,3,3,5,10.34
+Six,TSS,2,SPIDER,0,35,1,1,1,3,loss,2,3,4,8.06
+Six,TSS,3,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,6.04
+Six,TSS,4,SPIDER,0,35,1,1,1,5,no_possible_gain,2,2,2,15.25
+Six,TSS,5,SPIDER,0,35,1,1,1,3,loss,2,1,2,4.61
+Six,TSS,6,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,7,SPIDER,0,35,1,1,1,3,loss,2,1,2,4.31
+Six,TSS,8,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,8.35
+Six,TSS,9,SPIDER,0,35,1,1,1,7,loss,2,3,4,17.16
+Six,TSS,10,SPIDER,0,35,1,1,1,1,no_possible_gain,2,3,2,9.53
+Six,TSS,11,SPIDER,0,35,1,1,1,4,loss,2,1,2,5.79
+Six,TSS,12,SPIDER,0,35,1,1,1,7,no_possible_gain,2,1,2,8
+Six,TSS,13,SPIDER,0,70,1,1,1,8,no_possible_gain,2,5,2,14.83
+Six,TSS,16,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,17,SPIDER,0,35,1,1,1,3,no_possible_gain,1,3,1,6.83
+Six,TSS,18,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,19,SPIDER,0,35,1,1,1,6,loss,2,3,4,8.55
+Six,TSS,20,SPIDER,0,35,1,1,1,4,loss,2,1,2,6.88
+Six,TSS,21,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,22,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,23,SPIDER,0,35,1,1,1,3,loss,2,3,4,6.96
+Six,TSS,24,SPIDER,0,35,1,1,1,2,no_possible_gain,1,3,1,8.34
+Six,TSS,25,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,26,SPIDER,0,70,1,1,1,5,loss,3,5,7,12.07
+Six,TSS,27,SPIDER,0,35,1,1,1,4,loss,2,3,4,6.15
+Six,TSS,28,SPIDER,0,70,1,1,1,4,loss,3,5,7,11.33
+Six,TSS,29,SPIDER,0,70,1,1,1,7,loss,3,5,7,13.08
+Six,TSS,30,SPIDER,0,70,1,1,1,4,no_possible_gain,1,5,1,18.16
+Six,TSS,31,SPIDER,0,35,1,1,1,2,no_possible_gain,1,3,1,5.7
+Six,TSS,32,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,33,SPIDER,0,35,1,1,1,4,no_possible_gain,1,3,1,12.35
+Six,TSS,34,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,35,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,36,SPIDER,0,35,1,1,1,3,no_possible_gain,1,1,1,2.9
+Six,TSS,37,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,38,SPIDER,0,70,1,1,1,5,loss,3,5,7,16.55
+Six,TSS,39,SPIDER,0,35,1,1,1,4,loss,2,1,2,7.52
+Six,TSS,40,SPIDER,0,105,1,1,1,12,loss,4,7,10,10.4
+Six,TSS,41,SPIDER,0,70,1,1,1,14,loss,3,1,3,8.71
+Six,TSS,42,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,5.66
+Six,TSS,43,SPIDER,0,70,1,1,1,16,loss,3,1,3,12.31
+Six,TSS,44,SPIDER,0,35,1,1,1,5,loss,2,1,2,8.59
+Six,TSS,45,SPIDER,0,35,1,1,1,3,loss,2,1,2,10.56
+Six,TSS,46,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,47,SPIDER,0,35,1,1,1,2,no_possible_gain,1,3,1,10.21
+Six,TSS,48,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,49,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,50,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,51,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,52,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,53,SPIDER,0,35,1,1,1,6,loss,2,2,3,17.32
+Six,TSS,54,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,55,SPIDER,0,35,1,1,1,7,loss,2,2,3,9.03
+Six,TSS,56,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,57,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,58,SPIDER,0,35,1,1,1,3,loss,2,2,3,6.78
+Six,TSS,59,SPIDER,0,35,1,1,1,2,no_possible_gain,1,2,1,7.24
+Six,TSS,60,SPIDER,0,35,1,1,1,3,no_possible_gain,1,3,1,11.08
+Six,TSS,61,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,TSS,62,SPIDER,0,35,1,1,1,5,loss,3,3,5,17.93
+Six,TSS,63,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.1,EARS,1,35,33,35,33,35,proved,33,33,33,33.96
+Six,EVS,1.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.3,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,2,EARS,0,35,1,5,5,1,no_possible_gain,1,1,1,6.52
+Six,EVS,3,EARS,0,35,1,13,33,2,no_possible_gain,1,33,1,19.34
+Six,EVS,4,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,5,EARS,0,35,4,30,27,10,no_possible_gain,5,27,5,25.86
+Six,EVS,6,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,7,EARS,0,35,1,5,5,9,loss,7,1,3,10.75
+Six,EVS,8,EARS,0,35,1,5,5,6,no_possible_gain,2,1,2,14.34
+Six,EVS,9,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,10,EARS,0,35,3,32,30,8,no_possible_gain,3,30,3,23.53
+Six,EVS,11,EARS,0,35,1,13,31,5,no_possible_gain,1,31,1,17.68
+Six,EVS,12,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,13,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,14,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,15,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17,EARS,0,35,1,13,34,1,no_possible_gain,1,34,1,15.86
+Six,EVS,17.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17.2,EARS,0,35,1,13,32,3,no_possible_gain,1,32,1,17.46
+Six,EVS,18,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19,EARS,0,35,2,32,33,4,no_possible_gain,2,33,2,20.62
+Six,EVS,19.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19.2,EARS,0,35,1,13,30,4,no_possible_gain,1,30,1,17.28
+Six,EVS,20,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,20.1,EARS,0,35,1,13,26,4,no_possible_gain,1,26,1,16.93
+Six,EVS,21,EARS,0,35,1,9,32,1,no_possible_gain,1,32,1,10.63
+Six,EVS,22,EARS,0,35,1,13,31,1,no_possible_gain,1,31,1,19.28
+Six,EVS,22.1,EARS,0,35,1,24,17,8,no_possible_gain,2,3,2,14.35
+Six,EVS,23,EARS,0,35,2,32,30,7,no_possible_gain,2,30,2,24.69
+Six,EVS,24,EARS,0,35,1,4,33,1,no_possible_gain,1,33,1,13.08
+Six,EVS,25,EARS,0,35,1,13,33,2,no_possible_gain,1,33,1,18.22
+Six,EVS,25.1,EARS,0,35,1,3,33,1,no_possible_gain,1,33,1,17.95
+Six,EVS,25.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,26,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27.1,EARS,0,35,2,13,32,4,no_possible_gain,2,32,2,19.6
+Six,EVS,28,EARS,0,70,1,36,26,40,loss,30,18,22,33.92
+Six,EVS,28.1,EARS,0,35,1,32,31,5,no_possible_gain,1,31,1,17.81
+Six,EVS,28.2,EARS,0,35,1,13,31,4,no_possible_gain,1,31,1,16.08
+Six,EVS,29,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30,EARS,0,35,1,7,7,1,no_possible_gain,1,2,1,10.06
+Six,EVS,30.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,31,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,32,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,33,EARS,0,35,2,13,31,3,no_possible_gain,2,31,2,20.55
+Six,EVS,34,EARS,1,35,27,28,27,28,proved,27,27,27,29.69
+Six,EVS,35,EARS,1,70,54,56,57,56,proved,57,57,57,60.03
+Six,EVS,36,EARS,0,35,2,18,31,5,no_possible_gain,2,31,2,22.93
+Six,EVS,37,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,38,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,39,EARS,0,35,1,3,4,1,no_possible_gain,1,1,1,6.72
+Six,EVS,40,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,40.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,41,EARS,0,35,1,4,34,1,no_possible_gain,1,34,1,11.33
+Six,EVS,42,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,43,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,44,EARS,0,35,1,13,31,3,no_possible_gain,1,31,1,18.19
+Six,EVS,45,EARS,0,70,1,8,8,6,no_possible_gain,3,30,3,27.92
+Six,EVS,46,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,47,EARS,0,35,1,13,28,4,no_possible_gain,1,28,1,16.73
+Six,EVS,48,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,49,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,50,EARS,0,35,2,9,32,2,no_possible_gain,2,32,2,18.43
+Six,EVS,51,EARS,0,35,1,9,30,3,no_possible_gain,1,30,1,13.83
+Six,EVS,52,EARS,0,35,1,4,28,1,no_possible_gain,1,28,1,12.66
+Six,EVS,53,EARS,0,35,2,9,32,2,no_possible_gain,2,32,2,18.51
+Six,EVS,54,EARS,0,35,1,4,29,1,no_possible_gain,1,29,1,11.31
+Six,EVS,55,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,56,EARS,1,35,27,29,27,29,proved,27,27,27,29.83
+Six,EVS,57,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,58,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,59,EARS,0,35,1,19,16,19,loss,17,8,9,16.24
+Six,EVS,60,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,61,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,62,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,63,EARS,0,35,1,13,26,6,no_possible_gain,1,26,1,19.76
+Six,EVS,64,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,65,EARS,0,35,1,13,32,3,no_possible_gain,1,32,1,18
+Six,EVS,65.1,EARS,0,35,1,16,30,2,no_possible_gain,2,30,2,16.56
+Six,EVS,65.2,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,66,EARS,0,35,1,9,32,3,no_possible_gain,1,32,1,19.74
+Six,EVS,67,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,68,EARS,0,35,1,20,16,5,no_possible_gain,1,10,1,11.12
+Six,EVS,69,EARS,0,35,1,13,27,4,no_possible_gain,1,27,1,18.91
+Six,EVS,70,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,71,EARS,0,35,2,25,32,5,no_possible_gain,2,32,2,20.42
+Six,EVS,72,EARS,0,35,1,9,21,1,no_possible_gain,1,6,1,13.19
+Six,EVS,73,EARS,0,35,1,7,5,9,no_possible_gain,5,8,5,11.76
+Six,EVS,74,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,75,EARS,0,35,3,21,30,4,no_possible_gain,4,30,4,25.58
+Six,EVS,76,EARS,1,35,24,25,24,25,proved,24,24,24,26.84
+Six,EVS,77,EARS,0,35,1,21,19,3,no_possible_gain,2,8,2,15.27
+Six,EVS,78,EARS,0,35,1,4,29,1,no_possible_gain,1,29,1,12.64
+Six,EVS,79,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,80,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,81,EARS,0,70,1,9,8,5,no_possible_gain,2,2,2,14.92
+Six,EVS,82,EARS,0,35,1,13,28,3,no_possible_gain,2,8,2,14.72
+Six,EVS,83,EARS,0,35,1,31,29,5,no_possible_gain,1,5,1,11.24
+Six,EVS,84,EARS,0,35,1,11,9,3,no_possible_gain,1,6,1,10.41
+Six,EVS,85,EARS,0,35,1,30,28,30,loss,29,7,8,15.78
+Six,EVS,86,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.1,MASTER,1,35,33,35,33,35,proved,33,33,33,33.94
+Six,EVS,1.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.3,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,2,MASTER,0,35,1,9,33,1,no_possible_gain,1,33,1,13.01
+Six,EVS,3,MASTER,0,35,1,13,33,2,no_possible_gain,1,33,1,16.03
+Six,EVS,4,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,5,MASTER,1,105,69,87,69,87,proved,69,69,69,78.07
+Six,EVS,6,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,7,MASTER,0,35,1,6,6,8,loss,7,2,3,12.09
+Six,EVS,8,MASTER,0,70,1,28,24,32,loss,27,12,15,33.4
+Six,EVS,9,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,10,MASTER,0,280,1,109,93,109,loss,101,109,117,116.21
+Six,EVS,11,MASTER,0,70,1,30,26,30,loss,28,34,36,33.02
+Six,EVS,12,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,13,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,14,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,15,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17,MASTER,0,35,1,13,34,1,no_possible_gain,1,34,1,18.36
+Six,EVS,17.1,MASTER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17.2,MASTER,1,35,32,33,32,33,proved,32,32,32,33.14
+Six,EVS,18,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19,MASTER,0,35,1,9,8,10,loss,9,25,26,17.35
+Six,EVS,19.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19.2,MASTER,1,35,30,32,30,32,proved,30,30,30,31.77
+Six,EVS,20,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,20.1,MASTER,0,35,1,13,26,4,no_possible_gain,1,26,1,15.4
+Six,EVS,21,MASTER,0,35,1,9,32,1,no_possible_gain,1,32,1,11.72
+Six,EVS,22,MASTER,0,35,1,13,31,1,no_possible_gain,1,31,1,17.86
+Six,EVS,22.1,MASTER,0,35,1,24,17,8,no_possible_gain,2,3,2,14.87
+Six,EVS,23,MASTER,1,70,58,60,58,60,proved,58,58,58,60.22
+Six,EVS,24,MASTER,0,35,1,4,33,1,no_possible_gain,1,33,1,12.91
+Six,EVS,25,MASTER,0,35,1,13,33,2,no_possible_gain,1,33,1,17.22
+Six,EVS,25.1,MASTER,0,35,1,3,33,1,no_possible_gain,1,33,1,18.27
+Six,EVS,25.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,26,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27.1,MASTER,0,35,2,12,32,3,no_possible_gain,2,32,2,20.88
+Six,EVS,28,MASTER,0,105,1,8,8,15,loss,11,26,29,29.7
+Six,EVS,28.1,MASTER,1,175,155,167,155,167,proved,155,155,155,159.52
+Six,EVS,28.2,MASTER,1,35,31,34,31,34,proved,31,31,31,32.54
+Six,EVS,29,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30,MASTER,0,35,1,13,35,1,no_possible_gain,1,35,1,19.57
+Six,EVS,30.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,31,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,32,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,33,MASTER,1,35,30,32,30,32,proved,30,30,30,32.48
+Six,EVS,34,MASTER,1,35,27,28,27,28,proved,27,27,27,28.59
+Six,EVS,35,MASTER,1,35,26,28,27,28,proved,27,27,27,28.76
+Six,EVS,36,MASTER,1,35,30,32,30,32,proved,30,30,30,31.64
+Six,EVS,37,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,38,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,39,MASTER,0,35,1,5,4,2,no_possible_gain,2,1,2,8.87
+Six,EVS,40,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,40.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,41,MASTER,0,35,1,4,34,1,no_possible_gain,1,34,1,11.13
+Six,EVS,42,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,43,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,44,MASTER,1,35,31,33,31,33,proved,31,31,31,33.05
+Six,EVS,45,MASTER,0,70,1,8,8,17,loss,12,30,34,31.88
+Six,EVS,46,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,47,MASTER,0,35,1,11,28,2,no_possible_gain,1,28,1,17.17
+Six,EVS,48,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,49,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,50,MASTER,0,35,2,9,32,2,no_possible_gain,2,32,2,18.01
+Six,EVS,51,MASTER,0,35,1,25,30,4,no_possible_gain,1,30,1,16.51
+Six,EVS,52,MASTER,0,35,1,4,28,1,no_possible_gain,1,28,1,11.09
+Six,EVS,53,MASTER,0,35,2,9,32,2,no_possible_gain,2,32,2,18.01
+Six,EVS,54,MASTER,0,70,1,7,59,1,no_possible_gain,3,59,3,31.82
+Six,EVS,55,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,56,MASTER,1,35,27,29,27,29,proved,27,27,27,28.83
+Six,EVS,57,MASTER,0,105,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,58,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,59,MASTER,0,35,1,5,4,6,loss,5,7,8,11.33
+Six,EVS,60,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,61,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,62,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,63,MASTER,0,35,1,12,12,5,no_possible_gain,1,9,1,11.34
+Six,EVS,64,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,65,MASTER,1,35,32,33,32,33,proved,32,32,32,33.14
+Six,EVS,65.1,MASTER,0,35,1,16,30,2,no_possible_gain,2,30,2,18.96
+Six,EVS,65.2,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,66,MASTER,0,35,1,9,32,3,no_possible_gain,1,32,1,18.35
+Six,EVS,67,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,68,MASTER,0,35,1,13,10,5,no_possible_gain,1,10,1,7.45
+Six,EVS,69,MASTER,0,35,1,18,15,18,loss,16,8,9,15.33
+Six,EVS,70,MASTER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,71,MASTER,1,70,64,64,66,64,proved,66,66,66,66.13
+Six,EVS,72,MASTER,1,70,64,67,64,67,proved,64,64,64,66.41
+Six,EVS,73,MASTER,0,35,1,17,14,17,loss,15,8,9,12.1
+Six,EVS,74,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,75,MASTER,1,175,140,140,141,140,proved,141,141,141,146.7
+Six,EVS,76,MASTER,1,35,24,25,24,25,proved,24,24,24,26.02
+Six,EVS,77,MASTER,0,35,1,21,19,21,loss,22,8,11,17.73
+Six,EVS,78,MASTER,0,35,1,4,29,1,no_possible_gain,1,29,1,12
+Six,EVS,79,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,80,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,81,MASTER,1,70,62,65,62,65,proved,62,62,62,64.81
+Six,EVS,82,MASTER,0,70,1,11,9,14,loss,14,3,8,19.5
+Six,EVS,83,MASTER,0,70,1,11,9,7,no_possible_gain,1,13,1,22.47
+Six,EVS,84,MASTER,0,35,1,13,20,3,no_possible_gain,1,9,1,11.95
+Six,EVS,85,MASTER,0,35,1,6,5,7,loss,6,2,3,11.31
+Six,EVS,86,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.1,advEARS,1,70,66,69,66,69,proved,66,66,66,67.74
+Six,EVS,1.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.3,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,2,advEARS,0,35,1,9,33,1,no_possible_gain,1,33,1,10.03
+Six,EVS,3,advEARS,0,35,1,13,30,2,no_possible_gain,1,8,1,9.01
+Six,EVS,4,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,5,advEARS,0,35,1,30,21,10,no_possible_gain,5,6,5,16.15
+Six,EVS,6,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,7,advEARS,1,35,32,33,32,33,proved,32,32,32,32.76
+Six,EVS,8,advEARS,0,35,2,32,31,6,no_possible_gain,2,31,2,23.74
+Six,EVS,9,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,10,advEARS,0,35,3,32,30,8,no_possible_gain,3,30,3,24.67
+Six,EVS,11,advEARS,0,35,1,13,31,5,no_possible_gain,1,31,1,17.01
+Six,EVS,12,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,13,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,14,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,15,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17,advEARS,0,35,1,13,31,1,no_possible_gain,1,8,1,9.3
+Six,EVS,17.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17.2,advEARS,0,35,1,31,29,31,loss,30,5,6,11.33
+Six,EVS,18,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19,advEARS,0,35,1,32,29,4,no_possible_gain,2,8,2,10.02
+Six,EVS,19.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19.2,advEARS,0,35,1,30,27,30,loss,28,5,6,11.06
+Six,EVS,20,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,20.1,advEARS,0,35,1,13,22,4,no_possible_gain,1,7,1,9.97
+Six,EVS,21,advEARS,0,35,1,9,31,1,no_possible_gain,1,8,1,8.81
+Six,EVS,22,advEARS,0,35,1,13,28,1,no_possible_gain,1,7,1,7.65
+Six,EVS,22.1,advEARS,0,35,1,24,17,8,no_possible_gain,2,3,2,14.68
+Six,EVS,23,advEARS,0,35,1,30,28,30,loss,29,5,6,16.66
+Six,EVS,24,advEARS,0,35,1,4,32,1,no_possible_gain,1,8,1,9.2
+Six,EVS,25,advEARS,0,35,1,13,32,2,no_possible_gain,1,8,1,12.76
+Six,EVS,25.1,advEARS,0,35,1,3,30,1,no_possible_gain,1,8,1,9.2
+Six,EVS,25.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,26,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27.1,advEARS,0,35,1,13,15,4,no_possible_gain,2,12,2,16.29
+Six,EVS,28,advEARS,0,70,1,6,6,12,loss,8,2,4,19.79
+Six,EVS,28.1,advEARS,0,35,1,32,31,5,no_possible_gain,1,31,1,16.76
+Six,EVS,28.2,advEARS,0,35,1,13,31,4,no_possible_gain,1,31,1,18.29
+Six,EVS,29,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30,advEARS,0,35,1,13,32,1,no_possible_gain,1,8,1,9.59
+Six,EVS,30.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,31,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,32,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,33,advEARS,1,35,30,32,30,32,proved,30,30,30,32.21
+Six,EVS,34,advEARS,1,35,27,28,27,28,proved,27,27,27,29.42
+Six,EVS,35,advEARS,1,70,54,56,57,56,proved,57,57,57,60.3
+Six,EVS,36,advEARS,0,35,2,18,31,5,no_possible_gain,2,31,2,22.93
+Six,EVS,37,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,38,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,39,advEARS,0,35,1,5,4,2,no_possible_gain,2,1,2,8.96
+Six,EVS,40,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,40.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,41,advEARS,0,35,1,4,34,1,no_possible_gain,1,34,1,10.92
+Six,EVS,42,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,43,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,44,advEARS,0,35,1,13,31,3,no_possible_gain,1,31,1,18.01
+Six,EVS,45,advEARS,0,70,1,65,55,65,loss,59,15,19,26.78
+Six,EVS,46,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,47,advEARS,0,35,1,12,28,3,no_possible_gain,1,28,1,17.37
+Six,EVS,48,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,49,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,50,advEARS,0,35,1,9,28,2,no_possible_gain,2,8,2,9.83
+Six,EVS,51,advEARS,0,35,1,9,30,3,no_possible_gain,1,30,1,15.48
+Six,EVS,52,advEARS,0,35,1,4,28,1,no_possible_gain,1,28,1,11.56
+Six,EVS,53,advEARS,0,35,1,9,30,2,no_possible_gain,2,8,2,12.03
+Six,EVS,54,advEARS,0,35,1,4,25,1,no_possible_gain,1,8,1,8.58
+Six,EVS,55,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,56,advEARS,1,35,27,29,27,29,proved,27,27,27,30.48
+Six,EVS,57,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,58,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,59,advEARS,0,70,1,9,7,11,loss,9,13,15,21.97
+Six,EVS,60,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,61,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,62,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,63,advEARS,0,35,1,9,26,2,no_possible_gain,1,26,1,16.61
+Six,EVS,64,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,65,advEARS,1,35,32,33,32,33,proved,32,32,32,33.11
+Six,EVS,65.1,advEARS,0,35,1,4,29,1,no_possible_gain,1,29,1,11.39
+Six,EVS,65.2,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,66,advEARS,0,35,1,9,32,3,no_possible_gain,1,32,1,19.68
+Six,EVS,67,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,68,advEARS,0,35,1,15,12,17,loss,13,10,11,12.02
+Six,EVS,69,advEARS,0,35,1,18,15,18,loss,16,8,9,17.09
+Six,EVS,70,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,71,advEARS,0,35,1,23,19,5,no_possible_gain,2,9,2,14.97
+Six,EVS,72,advEARS,0,35,1,9,21,1,no_possible_gain,1,6,1,9.49
+Six,EVS,73,advEARS,0,70,1,33,28,33,loss,30,15,17,20.32
+Six,EVS,74,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,75,advEARS,1,35,28,28,29,28,proved,29,29,29,30.86
+Six,EVS,76,advEARS,1,35,24,25,24,25,proved,24,24,24,27.04
+Six,EVS,77,advEARS,0,35,1,21,19,21,loss,22,8,11,16.59
+Six,EVS,78,advEARS,0,35,1,4,4,1,no_possible_gain,1,1,1,7.45
+Six,EVS,79,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,80,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,81,advEARS,0,70,1,58,56,4,no_possible_gain,4,14,4,20.02
+Six,EVS,82,advEARS,0,35,1,13,25,3,no_possible_gain,2,8,2,10.4
+Six,EVS,83,advEARS,0,70,1,59,59,7,no_possible_gain,1,59,1,35.18
+Six,EVS,84,advEARS,0,35,1,13,20,3,no_possible_gain,1,9,1,11.39
+Six,EVS,85,advEARS,0,35,1,6,5,7,loss,6,2,3,10.13
+Six,EVS,86,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.1,boilerplates (DODT),1,35,33,35,33,35,proved,33,33,33,33.97
+Six,EVS,1.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.3,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,2,boilerplates (DODT),0,35,1,9,33,1,no_possible_gain,1,33,1,11.39
+Six,EVS,3,boilerplates (DODT),0,35,1,13,14,2,no_possible_gain,1,7,1,9.11
+Six,EVS,4,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,5,boilerplates (DODT),0,35,1,15,12,19,loss,15,5,8,15.48
+Six,EVS,6,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,7,boilerplates (DODT),1,35,32,33,32,33,proved,32,32,32,32.67
+Six,EVS,8,boilerplates (DODT),0,35,2,32,31,6,no_possible_gain,2,31,2,23.66
+Six,EVS,9,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,10,boilerplates (DODT),0,35,1,14,12,14,loss,13,14,15,16.73
+Six,EVS,11,boilerplates (DODT),0,35,1,15,13,15,loss,14,17,18,17.48
+Six,EVS,12,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,13,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,14,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,15,boilerplates (DODT),0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17,boilerplates (DODT),0,35,1,13,15,1,no_possible_gain,1,7,1,8.74
+Six,EVS,17.1,boilerplates (DODT),0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17.2,boilerplates (DODT),0,35,1,15,13,15,loss,14,4,5,10.83
+Six,EVS,18,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19,boilerplates (DODT),0,70,1,30,27,34,loss,29,13,15,32.63
+Six,EVS,19.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19.2,boilerplates (DODT),1,35,30,32,30,32,proved,30,30,30,32.03
+Six,EVS,20,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,20.1,boilerplates (DODT),0,35,1,13,22,4,no_possible_gain,1,7,1,12.13
+Six,EVS,21,boilerplates (DODT),0,35,1,9,14,1,no_possible_gain,1,7,1,6.93
+Six,EVS,22,boilerplates (DODT),0,35,1,13,15,1,no_possible_gain,1,6,1,8.43
+Six,EVS,22.1,boilerplates (DODT),0,35,1,24,17,8,no_possible_gain,2,3,2,13.98
+Six,EVS,23,boilerplates (DODT),1,35,29,30,29,30,proved,29,29,29,30.35
+Six,EVS,24,boilerplates (DODT),0,35,1,4,15,1,no_possible_gain,1,7,1,6.8
+Six,EVS,25,boilerplates (DODT),0,35,1,13,14,2,no_possible_gain,1,7,1,9.09
+Six,EVS,25.1,boilerplates (DODT),0,35,1,3,32,1,no_possible_gain,1,8,1,10
+Six,EVS,25.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,26,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27.1,boilerplates (DODT),1,35,31,32,31,32,proved,31,31,31,32.5
+Six,EVS,28,boilerplates (DODT),0,70,1,6,6,12,loss,8,20,22,28.42
+Six,EVS,28.1,boilerplates (DODT),0,35,1,32,31,5,no_possible_gain,1,31,1,18.37
+Six,EVS,28.2,boilerplates (DODT),0,35,1,13,31,4,no_possible_gain,1,31,1,19.5
+Six,EVS,29,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30,boilerplates (DODT),0,35,1,7,7,1,no_possible_gain,1,2,1,6.98
+Six,EVS,30.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,31,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,32,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,33,boilerplates (DODT),0,35,1,5,4,7,loss,5,1,2,11.28
+Six,EVS,34,boilerplates (DODT),0,35,4,32,30,9,no_possible_gain,4,30,4,27.91
+Six,EVS,35,boilerplates (DODT),0,35,1,15,13,15,loss,14,13,14,11.77
+Six,EVS,36,boilerplates (DODT),0,35,2,17,31,4,no_possible_gain,2,31,2,22.56
+Six,EVS,37,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,38,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,39,boilerplates (DODT),0,35,1,5,4,2,no_possible_gain,2,1,2,9.1
+Six,EVS,40,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,40.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,41,boilerplates (DODT),0,35,1,4,34,1,no_possible_gain,1,34,1,12.82
+Six,EVS,42,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,43,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,44,boilerplates (DODT),1,35,31,32,31,32,proved,31,31,31,32.68
+Six,EVS,45,boilerplates (DODT),0,70,1,10,10,20,loss,14,2,6,14.14
+Six,EVS,46,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,47,boilerplates (DODT),1,35,28,29,28,29,proved,28,28,28,30.31
+Six,EVS,48,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,49,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,50,boilerplates (DODT),0,35,1,9,13,2,no_possible_gain,2,7,2,12.04
+Six,EVS,51,boilerplates (DODT),0,35,1,9,15,3,no_possible_gain,1,17,1,11.41
+Six,EVS,52,boilerplates (DODT),0,35,1,4,28,1,no_possible_gain,1,28,1,12.48
+Six,EVS,53,boilerplates (DODT),0,35,1,9,13,2,no_possible_gain,2,7,2,9.66
+Six,EVS,54,boilerplates (DODT),0,35,1,4,25,1,no_possible_gain,1,8,1,9.26
+Six,EVS,55,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,56,boilerplates (DODT),0,35,3,32,29,9,no_possible_gain,3,29,3,25.68
+Six,EVS,57,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,58,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,59,boilerplates (DODT),0,35,1,19,16,19,loss,17,8,9,17.16
+Six,EVS,60,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,61,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,62,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,63,boilerplates (DODT),0,35,1,9,12,2,no_possible_gain,1,3,1,8
+Six,EVS,64,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,65,boilerplates (DODT),1,35,32,33,32,33,proved,32,32,32,33.15
+Six,EVS,65.1,boilerplates (DODT),0,35,1,12,11,2,no_possible_gain,2,5,2,8.71
+Six,EVS,65.2,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,66,boilerplates (DODT),0,35,1,8,32,2,no_possible_gain,1,32,1,18.36
+Six,EVS,67,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,68,boilerplates (DODT),0,35,1,14,12,4,no_possible_gain,1,10,1,8.56
+Six,EVS,69,boilerplates (DODT),1,35,27,29,27,29,proved,27,27,27,30.2
+Six,EVS,70,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,71,boilerplates (DODT),0,35,1,23,19,5,no_possible_gain,2,8,2,10.75
+Six,EVS,72,boilerplates (DODT),0,35,1,25,21,26,loss,23,6,8,11.65
+Six,EVS,73,boilerplates (DODT),0,35,1,20,17,20,loss,18,8,9,16.17
+Six,EVS,74,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,75,boilerplates (DODT),1,35,27,28,27,28,proved,27,27,27,28.93
+Six,EVS,76,boilerplates (DODT),0,35,1,17,15,17,loss,16,7,8,13.85
+Six,EVS,77,boilerplates (DODT),0,35,1,21,19,21,loss,22,8,11,18.27
+Six,EVS,78,boilerplates (DODT),0,35,1,4,29,1,no_possible_gain,1,29,1,12.96
+Six,EVS,79,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,80,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,81,boilerplates (DODT),0,70,1,18,16,21,loss,18,32,34,25.01
+Six,EVS,82,boilerplates (DODT),0,35,1,28,25,28,loss,26,10,11,16.01
+Six,EVS,83,boilerplates (DODT),1,70,60,66,60,66,proved,60,60,60,62.97
+Six,EVS,84,boilerplates (DODT),0,35,1,5,5,3,no_possible_gain,1,1,1,11.71
+Six,EVS,85,boilerplates (DODT),1,35,29,30,29,30,proved,29,29,29,30.12
+Six,EVS,86,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.1,SPIDER,0,35,1,1,1,4,loss,2,3,4,12.9
+Six,EVS,1.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,1.3,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,2,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,7.21
+Six,EVS,3,SPIDER,0,35,1,1,1,2,no_possible_gain,1,3,1,4.16
+Six,EVS,4,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,4.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,5,SPIDER,0,35,1,1,1,9,loss,4,2,5,15.96
+Six,EVS,6,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,7,SPIDER,0,35,1,1,1,3,loss,2,2,3,6.56
+Six,EVS,8,SPIDER,0,35,1,1,1,6,no_possible_gain,2,2,2,7.23
+Six,EVS,9,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,10,SPIDER,0,35,1,1,1,5,loss,2,1,2,6.09
+Six,EVS,11,SPIDER,0,35,1,1,1,5,loss,2,1,2,5.66
+Six,EVS,12,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,13,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,14,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,15,SPIDER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,16.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,6.07
+Six,EVS,17.1,SPIDER,0,70,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,17.2,SPIDER,0,35,1,1,1,3,loss,2,1,2,6.73
+Six,EVS,18,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19,SPIDER,0,70,1,1,1,8,loss,3,5,7,20.55
+Six,EVS,19.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,19.2,SPIDER,0,35,1,1,1,4,loss,2,1,2,8.27
+Six,EVS,20,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,20.1,SPIDER,0,35,1,1,1,5,loss,2,2,3,10.95
+Six,EVS,21,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,5.24
+Six,EVS,22,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,7.23
+Six,EVS,22.1,SPIDER,0,35,1,1,1,5,loss,2,2,3,11.08
+Six,EVS,23,SPIDER,0,35,1,1,1,3,loss,2,1,2,7.37
+Six,EVS,24,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,4.85
+Six,EVS,25,SPIDER,0,35,1,1,1,2,no_possible_gain,1,2,1,5.97
+Six,EVS,25.1,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,5.65
+Six,EVS,25.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,26,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,27.1,SPIDER,0,35,1,1,1,4,loss,2,1,2,7.02
+Six,EVS,28,SPIDER,0,70,1,1,1,7,loss,3,3,5,12.28
+Six,EVS,28.1,SPIDER,0,35,1,1,1,5,no_possible_gain,1,2,1,5.6
+Six,EVS,28.2,SPIDER,0,35,1,1,1,4,no_possible_gain,1,2,1,7.08
+Six,EVS,29,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30,SPIDER,0,35,1,1,1,2,loss,2,3,4,10.68
+Six,EVS,30.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,30.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,31,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,32,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,33,SPIDER,0,35,1,1,1,4,loss,2,3,4,8.32
+Six,EVS,34,SPIDER,0,35,1,1,1,3,loss,2,3,4,7.75
+Six,EVS,35,SPIDER,0,35,1,1,1,4,loss,5,1,5,8.74
+Six,EVS,36,SPIDER,0,35,1,1,1,4,no_possible_gain,2,1,2,7.27
+Six,EVS,37,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,38,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,39,SPIDER,0,35,1,1,1,2,no_possible_gain,2,1,2,5.05
+Six,EVS,40,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,40.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,41,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,9.39
+Six,EVS,42,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,43,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,44,SPIDER,0,35,1,1,1,3,loss,2,1,2,7.91
+Six,EVS,45,SPIDER,0,70,1,1,1,10,loss,5,5,9,18.3
+Six,EVS,46,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,47,SPIDER,0,35,1,1,1,3,loss,2,1,2,6.57
+Six,EVS,48,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,49,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,50,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,6.84
+Six,EVS,51,SPIDER,0,35,1,1,1,4,no_possible_gain,1,1,1,6.75
+Six,EVS,52,SPIDER,0,35,1,1,1,1,no_possible_gain,1,1,1,7.75
+Six,EVS,53,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,6.5
+Six,EVS,54,SPIDER,0,35,1,1,1,1,no_possible_gain,1,2,1,9.59
+Six,EVS,55,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,56,SPIDER,0,35,1,1,1,4,loss,2,2,3,8.3
+Six,EVS,57,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,58,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,59,SPIDER,0,70,1,1,1,6,loss,3,1,3,11.57
+Six,EVS,60,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,61,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,62,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,63,SPIDER,0,35,1,1,1,2,no_possible_gain,1,1,1,6.63
+Six,EVS,64,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,65,SPIDER,0,35,1,1,1,3,loss,2,3,4,11.78
+Six,EVS,65.1,SPIDER,0,35,1,1,1,1,no_possible_gain,1,1,1,6.71
+Six,EVS,65.2,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,66,SPIDER,0,35,1,1,1,3,no_possible_gain,1,1,1,12.23
+Six,EVS,67,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,68,SPIDER,0,35,1,1,1,5,no_possible_gain,1,1,1,8.13
+Six,EVS,69,SPIDER,0,35,1,1,1,4,loss,2,1,2,11.7
+Six,EVS,70,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,71,SPIDER,0,35,1,1,1,5,no_possible_gain,2,2,2,11.76
+Six,EVS,72,SPIDER,0,35,1,1,1,6,loss,3,3,5,9.57
+Six,EVS,73,SPIDER,0,35,1,1,1,5,loss,2,2,3,5.88
+Six,EVS,74,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,75,SPIDER,0,35,1,1,1,9,no_possible_gain,9,1,9,9.46
+Six,EVS,76,SPIDER,0,35,1,1,1,3,loss,2,2,3,11.14
+Six,EVS,77,SPIDER,0,35,1,1,1,6,no_possible_gain,6,1,6,6.86
+Six,EVS,78,SPIDER,0,35,1,1,1,1,no_possible_gain,2,3,2,7.62
+Six,EVS,79,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,80,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+Six,EVS,81,SPIDER,0,70,1,1,1,9,loss,3,5,7,8.39
+Six,EVS,82,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,7.49
+Six,EVS,83,SPIDER,0,70,1,1,1,7,no_possible_gain,1,1,1,10.87
+Six,EVS,84,SPIDER,0,35,1,1,1,3,no_possible_gain,1,2,1,11.1
+Six,EVS,85,SPIDER,0,35,1,1,1,3,loss,2,3,4,6.67
+Six,EVS,86,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,FLEX,1,EARS,1,35,25,27,27,27,proved,27,27,27,25.95
+All35,FLEX,2,EARS,1,35,26,26,26,26,proved,26,26,26,30.27
+All35,FLEX,3,EARS,0,35,8,33,35,8,no_possible_gain,8,35,8,32.03
+All35,FLEX,4,EARS,0,35,6,32,35,6,no_possible_gain,6,35,6,30.88
+All35,FLEX,5,EARS,0,35,3,8,35,3,no_possible_gain,3,35,3,27.29
+All35,FLEX,6,EARS,0,35,1,16,12,11,no_possible_gain,11,6,11,11.01
+All35,FLEX,7,EARS,1,35,26,28,28,28,proved,28,28,28,26.51
+All35,FLEX,8,EARS,1,35,27,27,27,27,proved,27,27,27,30.83
+All35,FLEX,9,EARS,0,35,1,19,18,19,loss,19,6,7,8.77
+All35,FLEX,10,EARS,1,35,32,32,32,32,proved,32,32,32,32.63
+All35,FLEX,11,EARS,1,35,24,24,24,24,proved,24,24,24,26.3
+All35,FLEX,12,EARS,0,35,1,25,23,25,loss,25,14,16,16.74
+All35,FLEX,13,EARS,0,35,1,18,17,18,loss,18,8,9,11.05
+All35,FLEX,14,EARS,1,35,30,33,33,33,proved,33,33,33,31.44
+All35,FLEX,15,EARS,1,35,31,35,35,35,proved,35,35,35,32.98
+All35,FLEX,16,EARS,1,35,26,30,30,30,proved,30,30,30,27.25
+All35,FLEX,17,EARS,0,35,1,16,12,16,loss,16,4,8,14.42
+All35,FLEX,18,EARS,0,35,15,33,35,15,no_possible_gain,15,35,15,33.7
+All35,FLEX,1,MASTER,1,105,75,77,77,77,proved,77,77,77,75.46
+All35,FLEX,2,MASTER,1,70,52,52,52,52,proved,52,52,52,53.72
+All35,FLEX,3,MASTER,1,35,28,31,31,31,proved,31,31,31,28.75
+All35,FLEX,4,MASTER,1,70,60,66,66,66,proved,66,66,66,62.81
+All35,FLEX,5,MASTER,0,70,1,13,47,3,no_possible_gain,3,13,3,21.47
+All35,FLEX,6,MASTER,0,105,1,12,10,17,loss,17,13,20,19.72
+All35,FLEX,7,MASTER,1,35,26,28,28,28,proved,28,28,28,26.72
+All35,FLEX,8,MASTER,1,35,27,27,27,27,proved,27,27,27,29.31
+All35,FLEX,9,MASTER,1,140,96,96,96,96,proved,96,96,96,99.41
+All35,FLEX,10,MASTER,1,35,32,32,32,32,proved,32,32,32,32.75
+All35,FLEX,11,MASTER,0,175,1,17,16,28,loss,28,21,33,62.59
+All35,FLEX,12,MASTER,0,35,1,25,23,25,loss,25,14,16,16.42
+All35,FLEX,13,MASTER,0,105,1,52,49,52,loss,52,22,25,30.74
+All35,FLEX,14,MASTER,1,70,60,62,62,62,proved,62,62,62,60.36
+All35,FLEX,15,MASTER,0,140,1,62,58,66,loss,66,38,46,66.58
+All35,FLEX,16,MASTER,1,35,26,26,26,26,proved,26,26,26,26.22
+All35,FLEX,17,MASTER,1,70,44,47,47,47,proved,47,47,47,45.5
+All35,FLEX,18,MASTER,0,105,1,55,46,55,loss,55,25,34,36.04
+All35,FLEX,1,advEARS,1,35,25,27,27,27,proved,27,27,27,26.07
+All35,FLEX,2,advEARS,1,35,26,26,26,26,proved,26,26,26,30.48
+All35,FLEX,3,advEARS,1,35,28,31,31,31,proved,31,31,31,29.93
+All35,FLEX,4,advEARS,0,35,6,32,35,6,no_possible_gain,6,35,6,30.81
+All35,FLEX,5,advEARS,0,70,1,13,59,3,no_possible_gain,3,13,3,32.69
+All35,FLEX,6,advEARS,0,35,1,16,12,20,loss,20,6,14,15.18
+All35,FLEX,7,advEARS,1,35,26,28,28,28,proved,28,28,28,26.57
+All35,FLEX,8,advEARS,1,35,27,27,27,27,proved,27,27,27,29.61
+All35,FLEX,9,advEARS,0,35,1,27,18,28,loss,28,10,20,15.29
+All35,FLEX,10,advEARS,1,35,32,32,32,32,proved,32,32,32,32.69
+All35,FLEX,11,advEARS,0,35,1,5,4,14,loss,14,5,15,16.42
+All35,FLEX,12,advEARS,0,35,1,25,23,25,loss,25,14,16,17.67
+All35,FLEX,13,advEARS,0,35,1,27,17,28,loss,28,8,19,14.16
+All35,FLEX,14,advEARS,1,35,30,33,33,33,proved,33,33,33,30.7
+All35,FLEX,15,advEARS,0,35,5,23,35,5,no_possible_gain,5,35,5,29.38
+All35,FLEX,16,advEARS,1,35,26,30,30,30,proved,30,30,30,27.4
+All35,FLEX,17,advEARS,1,35,22,25,25,25,proved,25,25,25,23.27
+All35,FLEX,18,advEARS,0,35,1,27,16,15,no_possible_gain,15,9,15,18.84
+All35,FLEX,1,boilerplates (DODT),1,35,25,32,32,32,proved,32,32,32,27.88
+All35,FLEX,2,boilerplates (DODT),1,35,26,26,26,26,proved,26,26,26,30.78
+All35,FLEX,3,boilerplates (DODT),1,35,28,35,35,35,proved,35,35,35,31.26
+All35,FLEX,4,boilerplates (DODT),0,35,1,23,19,6,no_possible_gain,6,9,6,17.17
+All35,FLEX,5,boilerplates (DODT),0,70,3,13,67,3,no_possible_gain,3,67,3,50.68
+All35,FLEX,6,boilerplates (DODT),0,35,1,11,8,16,loss,16,5,13,11.14
+All35,FLEX,7,boilerplates (DODT),1,35,26,33,33,33,proved,33,33,33,28.63
+All35,FLEX,8,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,29.18
+All35,FLEX,9,boilerplates (DODT),0,35,1,19,18,19,loss,19,10,11,14.37
+All35,FLEX,10,boilerplates (DODT),1,35,32,32,32,32,proved,32,32,32,32.71
+All35,FLEX,11,boilerplates (DODT),0,35,1,5,4,5,loss,5,5,6,12.79
+All35,FLEX,12,boilerplates (DODT),0,35,1,25,23,25,loss,25,14,16,17.74
+All35,FLEX,13,boilerplates (DODT),1,35,20,21,21,21,proved,21,21,21,23.2
+All35,FLEX,14,boilerplates (DODT),1,35,30,33,33,33,proved,33,33,33,31.15
+All35,FLEX,15,boilerplates (DODT),0,35,1,23,27,5,no_possible_gain,5,9,5,17.36
+All35,FLEX,16,boilerplates (DODT),0,35,1,21,16,21,loss,21,12,17,13.84
+All35,FLEX,17,boilerplates (DODT),0,35,1,16,12,16,loss,16,1,5,8.89
+All35,FLEX,18,boilerplates (DODT),0,35,1,27,16,15,no_possible_gain,15,9,15,17.3
+All35,FLEX,1,SPIDER,0,35,1,1,1,4,loss,4,1,4,4.24
+All35,FLEX,2,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.01
+All35,FLEX,3,SPIDER,0,35,1,1,1,9,loss,9,1,9,5.42
+All35,FLEX,4,SPIDER,0,35,1,1,1,6,no_possible_gain,6,1,6,5.45
+All35,FLEX,5,SPIDER,0,35,1,1,1,3,no_possible_gain,3,1,3,7.92
+All35,FLEX,6,SPIDER,0,35,1,1,1,9,loss,9,1,9,7.24
+All35,FLEX,7,SPIDER,0,35,1,1,1,4,loss,4,2,5,4.43
+All35,FLEX,8,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.41
+All35,FLEX,9,SPIDER,0,70,1,1,1,16,loss,16,3,18,14.74
+All35,FLEX,10,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.73
+All35,FLEX,11,SPIDER,0,35,1,1,1,11,loss,11,1,11,5.37
+All35,FLEX,12,SPIDER,0,35,1,1,1,3,loss,3,2,4,7.31
+All35,FLEX,13,SPIDER,0,35,1,1,1,7,loss,7,1,7,8.97
+All35,FLEX,14,SPIDER,0,35,1,1,1,5,loss,5,2,6,8.77
+All35,FLEX,15,SPIDER,0,35,1,1,1,2,loss,2,2,3,9.97
+All35,FLEX,16,SPIDER,0,35,1,1,1,6,loss,6,2,7,6.1
+All35,FLEX,17,SPIDER,0,35,1,1,1,3,loss,3,2,4,7.38
+All35,FLEX,18,SPIDER,0,70,1,1,1,19,no_possible_gain,19,3,19,29.31
+All35,ECSS_E60-30,1,EARS,0,35,1,32,24,32,loss,32,8,16,15.64
+All35,ECSS_E60-30,2,EARS,1,35,30,30,30,30,proved,30,30,30,31.41
+All35,ECSS_E60-30,3,EARS,0,35,1,30,26,30,loss,30,8,12,16.43
+All35,ECSS_E60-30,4,EARS,0,35,1,31,28,31,loss,31,9,12,18.18
+All35,ECSS_E60-30,5,EARS,0,35,1,30,24,8,no_possible_gain,8,9,8,17.46
+All35,ECSS_E60-30,6,EARS,0,35,1,20,28,4,no_possible_gain,4,10,4,16.83
+All35,ECSS_E60-30,7,EARS,1,35,29,29,29,29,proved,29,29,29,29.98
+All35,ECSS_E60-30,8,EARS,1,35,29,34,34,34,proved,34,34,34,31.87
+All35,ECSS_E60-30,9,EARS,0,35,8,32,35,8,no_possible_gain,8,35,8,32
+All35,ECSS_E60-30,10,EARS,1,35,32,34,34,34,proved,34,34,34,33.64
+All35,ECSS_E60-30,11,EARS,0,35,1,11,9,6,no_possible_gain,6,5,6,17.7
+All35,ECSS_E60-30,12,EARS,0,35,1,15,14,15,loss,15,5,6,17.76
+All35,ECSS_E60-30,13,EARS,0,35,1,15,14,15,loss,15,5,6,16.54
+All35,ECSS_E60-30,14,EARS,0,35,1,32,29,6,no_possible_gain,6,1,6,17.25
+All35,ECSS_E60-30,15,EARS,0,35,1,19,18,19,loss,19,8,9,15.55
+All35,ECSS_E60-30,16,EARS,1,35,26,26,26,26,proved,26,26,26,26.85
+All35,ECSS_E60-30,17,EARS,1,35,32,34,34,34,proved,34,34,34,32.7
+All35,ECSS_E60-30,18,EARS,0,35,1,18,17,18,loss,18,6,7,11
+All35,ECSS_E60-30,19,EARS,0,35,1,26,25,26,loss,26,20,21,14.9
+All35,ECSS_E60-30,20,EARS,0,35,1,5,4,5,loss,5,4,5,15.72
+All35,ECSS_E60-30,21,EARS,0,35,10,34,35,10,no_possible_gain,10,35,10,32.45
+All35,ECSS_E60-30,22,EARS,0,35,6,25,35,6,no_possible_gain,6,35,6,30.42
+All35,ECSS_E60-30,23,EARS,0,35,1,5,4,4,no_possible_gain,4,1,4,11.28
+All35,ECSS_E60-30,24,EARS,1,35,28,28,28,28,proved,28,28,28,29.23
+All35,ECSS_E60-30,25,EARS,0,35,1,5,4,5,loss,5,4,5,10.82
+All35,ECSS_E60-30,26,EARS,1,35,27,27,27,27,proved,27,27,27,28.87
+All35,ECSS_E60-30,27,EARS,0,35,1,26,23,26,loss,26,9,12,15.97
+All35,ECSS_E60-30,28,EARS,0,35,1,28,23,28,loss,28,8,13,9.65
+All35,ECSS_E60-30,29,EARS,1,35,26,30,30,30,proved,30,30,30,30.64
+All35,ECSS_E60-30,30,EARS,1,35,30,35,35,35,proved,35,35,35,32.29
+All35,ECSS_E60-30,31,EARS,1,35,29,34,34,34,proved,34,34,34,30.97
+All35,ECSS_E60-30,32,EARS,1,35,27,29,29,29,proved,29,29,29,28.34
+All35,ECSS_E60-30,33,EARS,1,35,33,33,33,33,proved,33,33,33,33.45
+All35,ECSS_E60-30,1,MASTER,0,140,1,49,45,53,loss,53,21,29,38.33
+All35,ECSS_E60-30,2,MASTER,0,35,1,14,13,14,loss,14,6,7,17.26
+All35,ECSS_E60-30,3,MASTER,0,35,1,30,26,30,loss,30,8,12,15.81
+All35,ECSS_E60-30,4,MASTER,0,35,1,31,28,31,loss,31,9,12,17.33
+All35,ECSS_E60-30,5,MASTER,0,35,1,14,13,14,loss,14,5,6,15.69
+All35,ECSS_E60-30,6,MASTER,0,70,1,27,25,27,loss,27,11,13,31.92
+All35,ECSS_E60-30,7,MASTER,0,35,1,12,11,12,loss,12,6,7,14.6
+All35,ECSS_E60-30,8,MASTER,0,35,1,12,11,12,loss,12,5,6,16.99
+All35,ECSS_E60-30,9,MASTER,1,70,56,56,56,56,proved,56,56,56,57.57
+All35,ECSS_E60-30,10,MASTER,0,35,1,15,14,15,loss,15,6,7,15.66
+All35,ECSS_E60-30,11,MASTER,0,35,1,11,9,12,loss,12,5,8,16.88
+All35,ECSS_E60-30,12,MASTER,1,35,33,33,33,33,proved,33,33,33,33
+All35,ECSS_E60-30,13,MASTER,1,35,33,33,33,33,proved,33,33,33,33
+All35,ECSS_E60-30,14,MASTER,0,70,1,5,5,12,loss,12,23,30,28.52
+All35,ECSS_E60-30,15,MASTER,0,105,1,62,52,65,loss,65,22,35,30.33
+All35,ECSS_E60-30,16,MASTER,1,140,104,104,104,104,proved,104,104,104,104.07
+All35,ECSS_E60-30,17,MASTER,0,35,1,16,14,17,loss,17,6,9,16.83
+All35,ECSS_E60-30,18,MASTER,0,70,1,5,3,5,loss,5,11,13,14.68
+All35,ECSS_E60-30,19,MASTER,0,70,1,15,13,15,loss,15,7,9,11.86
+All35,ECSS_E60-30,20,MASTER,0,35,1,3,3,4,loss,4,12,13,15.8
+All35,ECSS_E60-30,21,MASTER,1,140,104,107,107,107,proved,107,107,107,105.9
+All35,ECSS_E60-30,22,MASTER,1,70,60,63,63,63,proved,63,63,63,62.53
+All35,ECSS_E60-30,23,MASTER,0,35,1,3,3,4,loss,4,5,6,11.74
+All35,ECSS_E60-30,24,MASTER,0,35,1,3,2,3,loss,3,13,14,11.75
+All35,ECSS_E60-30,25,MASTER,0,35,1,3,2,3,loss,3,4,5,6.71
+All35,ECSS_E60-30,26,MASTER,1,175,135,135,135,135,proved,135,135,135,136.24
+All35,ECSS_E60-30,27,MASTER,0,70,1,49,45,49,loss,49,17,21,27.53
+All35,ECSS_E60-30,28,MASTER,0,70,1,18,15,18,loss,18,9,12,14.73
+All35,ECSS_E60-30,29,MASTER,1,140,104,104,104,104,proved,104,104,104,105.27
+All35,ECSS_E60-30,30,MASTER,1,70,60,60,60,60,proved,60,60,60,60.18
+All35,ECSS_E60-30,31,MASTER,1,70,58,61,61,61,proved,61,61,61,58.86
+All35,ECSS_E60-30,32,MASTER,1,35,27,29,29,29,proved,29,29,29,28.52
+All35,ECSS_E60-30,33,MASTER,1,105,99,99,99,99,proved,99,99,99,99
+All35,ECSS_E60-30,1,advEARS,0,35,1,32,24,32,loss,32,8,16,16.77
+All35,ECSS_E60-30,2,advEARS,1,35,30,33,33,33,proved,33,33,33,32.55
+All35,ECSS_E60-30,3,advEARS,0,35,1,30,26,30,loss,30,8,12,16.02
+All35,ECSS_E60-30,4,advEARS,0,35,1,31,28,31,loss,31,9,12,16.29
+All35,ECSS_E60-30,5,advEARS,0,35,1,29,24,29,loss,29,9,14,17.81
+All35,ECSS_E60-30,6,advEARS,0,35,1,20,28,4,no_possible_gain,4,10,4,16.67
+All35,ECSS_E60-30,7,advEARS,1,35,29,29,29,29,proved,29,29,29,30.1
+All35,ECSS_E60-30,8,advEARS,1,35,29,32,32,32,proved,32,32,32,30.57
+All35,ECSS_E60-30,9,advEARS,0,35,8,32,35,8,no_possible_gain,8,35,8,32.32
+All35,ECSS_E60-30,10,advEARS,1,35,32,34,34,34,proved,34,34,34,33.47
+All35,ECSS_E60-30,11,advEARS,0,35,1,11,9,6,no_possible_gain,6,5,6,17.22
+All35,ECSS_E60-30,12,advEARS,0,35,1,24,23,24,loss,24,13,14,15.89
+All35,ECSS_E60-30,13,advEARS,0,35,1,24,23,24,loss,24,13,14,18.86
+All35,ECSS_E60-30,14,advEARS,0,70,1,64,57,64,loss,64,1,8,33.73
+All35,ECSS_E60-30,15,advEARS,0,35,1,19,18,19,loss,19,8,9,14.59
+All35,ECSS_E60-30,16,advEARS,0,35,1,5,4,5,loss,5,6,7,8.36
+All35,ECSS_E60-30,17,advEARS,1,35,32,34,34,34,proved,34,34,34,32.66
+All35,ECSS_E60-30,18,advEARS,0,35,1,18,17,18,loss,18,6,7,10.04
+All35,ECSS_E60-30,19,advEARS,0,35,1,26,25,26,loss,26,20,21,14.94
+All35,ECSS_E60-30,20,advEARS,0,35,1,3,3,4,loss,4,4,5,9.67
+All35,ECSS_E60-30,21,advEARS,0,35,10,34,35,10,no_possible_gain,10,35,10,32.42
+All35,ECSS_E60-30,22,advEARS,0,35,1,3,3,6,no_possible_gain,6,1,6,11.53
+All35,ECSS_E60-30,23,advEARS,0,35,1,5,4,5,loss,5,1,2,11.7
+All35,ECSS_E60-30,24,advEARS,1,35,28,28,28,28,proved,28,28,28,29.41
+All35,ECSS_E60-30,25,advEARS,0,35,1,5,4,5,loss,5,4,5,10.17
+All35,ECSS_E60-30,26,advEARS,1,35,27,27,27,27,proved,27,27,27,28.45
+All35,ECSS_E60-30,27,advEARS,0,35,1,26,23,26,loss,26,9,12,14.59
+All35,ECSS_E60-30,28,advEARS,0,35,1,28,23,28,loss,28,8,13,11.8
+All35,ECSS_E60-30,29,advEARS,1,35,26,26,26,26,proved,26,26,26,28.28
+All35,ECSS_E60-30,30,advEARS,1,35,30,30,30,30,proved,30,30,30,30.77
+All35,ECSS_E60-30,31,advEARS,1,35,29,34,34,34,proved,34,34,34,30.7
+All35,ECSS_E60-30,32,advEARS,1,35,27,29,29,29,proved,29,29,29,28.46
+All35,ECSS_E60-30,33,advEARS,1,35,33,33,33,33,proved,33,33,33,33.35
+All35,ECSS_E60-30,1,boilerplates (DODT),0,35,1,16,12,18,loss,18,6,12,11.5
+All35,ECSS_E60-30,2,boilerplates (DODT),0,35,1,16,13,17,loss,17,6,10,17.15
+All35,ECSS_E60-30,3,boilerplates (DODT),0,35,1,30,26,30,loss,30,8,12,16.9
+All35,ECSS_E60-30,4,boilerplates (DODT),0,35,1,31,28,31,loss,31,9,12,16.42
+All35,ECSS_E60-30,5,boilerplates (DODT),0,35,1,16,13,8,no_possible_gain,8,5,8,11.17
+All35,ECSS_E60-30,6,boilerplates (DODT),0,35,1,14,13,14,loss,14,6,7,12.71
+All35,ECSS_E60-30,7,boilerplates (DODT),0,35,1,12,11,12,loss,12,6,7,16.24
+All35,ECSS_E60-30,8,boilerplates (DODT),0,35,1,12,11,12,loss,12,5,6,14.76
+All35,ECSS_E60-30,9,boilerplates (DODT),0,35,8,32,35,8,no_possible_gain,8,35,8,32.55
+All35,ECSS_E60-30,10,boilerplates (DODT),0,35,1,16,14,17,loss,17,6,9,18.58
+All35,ECSS_E60-30,11,boilerplates (DODT),0,35,1,11,9,12,loss,12,5,8,10.45
+All35,ECSS_E60-30,12,boilerplates (DODT),0,35,1,15,14,15,loss,15,2,3,13.19
+All35,ECSS_E60-30,13,boilerplates (DODT),0,35,1,15,14,15,loss,15,2,3,12.89
+All35,ECSS_E60-30,14,boilerplates (DODT),0,35,1,32,29,6,no_possible_gain,6,1,6,16.6
+All35,ECSS_E60-30,15,boilerplates (DODT),0,35,1,13,12,13,loss,13,5,6,10.59
+All35,ECSS_E60-30,16,boilerplates (DODT),0,35,1,14,13,14,loss,14,4,5,14.6
+All35,ECSS_E60-30,17,boilerplates (DODT),0,35,1,16,14,17,loss,17,6,9,19.72
+All35,ECSS_E60-30,18,boilerplates (DODT),0,35,1,3,2,3,loss,3,6,7,8.23
+All35,ECSS_E60-30,19,boilerplates (DODT),0,35,1,26,25,26,loss,26,20,21,15.91
+All35,ECSS_E60-30,20,boilerplates (DODT),0,35,1,3,3,4,loss,4,4,5,11.94
+All35,ECSS_E60-30,21,boilerplates (DODT),0,35,10,34,35,10,no_possible_gain,10,35,10,32.2
+All35,ECSS_E60-30,22,boilerplates (DODT),0,35,6,25,35,6,no_possible_gain,6,35,6,30.77
+All35,ECSS_E60-30,23,boilerplates (DODT),0,35,1,11,17,4,no_possible_gain,4,1,4,10.22
+All35,ECSS_E60-30,24,boilerplates (DODT),1,35,28,28,28,28,proved,28,28,28,28.45
+All35,ECSS_E60-30,25,boilerplates (DODT),1,35,29,29,29,29,proved,29,29,29,29.61
+All35,ECSS_E60-30,26,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,28.45
+All35,ECSS_E60-30,27,boilerplates (DODT),0,35,1,26,23,26,loss,26,9,12,14.39
+All35,ECSS_E60-30,28,boilerplates (DODT),0,35,1,25,23,25,loss,25,8,10,9.54
+All35,ECSS_E60-30,29,boilerplates (DODT),0,35,1,13,12,13,loss,13,5,6,14.89
+All35,ECSS_E60-30,30,boilerplates (DODT),0,35,1,15,14,15,loss,15,6,7,16.28
+All35,ECSS_E60-30,31,boilerplates (DODT),1,35,29,34,34,34,proved,34,34,34,30.58
+All35,ECSS_E60-30,32,boilerplates (DODT),1,35,27,29,29,29,proved,29,29,29,28.34
+All35,ECSS_E60-30,33,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,33.4
+All35,ECSS_E60-30,1,SPIDER,0,35,1,1,1,7,loss,7,2,8,5.86
+All35,ECSS_E60-30,2,SPIDER,0,35,1,1,1,5,loss,5,2,6,7.94
+All35,ECSS_E60-30,3,SPIDER,0,35,1,1,1,4,loss,4,1,4,5.64
+All35,ECSS_E60-30,4,SPIDER,0,35,1,1,1,4,loss,4,2,5,6.85
+All35,ECSS_E60-30,5,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.01
+All35,ECSS_E60-30,6,SPIDER,0,35,1,1,1,5,loss,5,2,6,9.17
+All35,ECSS_E60-30,7,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.05
+All35,ECSS_E60-30,8,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.45
+All35,ECSS_E60-30,9,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.59
+All35,ECSS_E60-30,10,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,9.81
+All35,ECSS_E60-30,11,SPIDER,0,35,1,1,1,4,loss,4,2,5,10.94
+All35,ECSS_E60-30,12,SPIDER,0,35,1,1,1,3,no_possible_gain,3,1,3,14.47
+All35,ECSS_E60-30,13,SPIDER,0,35,1,1,1,3,no_possible_gain,3,1,3,12.31
+All35,ECSS_E60-30,14,SPIDER,0,70,1,1,1,3,loss,3,3,5,13.8
+All35,ECSS_E60-30,15,SPIDER,0,105,1,1,1,7,loss,7,1,7,26.5
+All35,ECSS_E60-30,16,SPIDER,0,70,1,1,1,4,loss,4,1,4,19.01
+All35,ECSS_E60-30,17,SPIDER,0,35,1,1,1,4,loss,4,2,5,16.42
+All35,ECSS_E60-30,18,SPIDER,0,35,1,1,1,2,loss,2,2,3,4.88
+All35,ECSS_E60-30,19,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.52
+All35,ECSS_E60-30,20,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.69
+All35,ECSS_E60-30,21,SPIDER,0,70,1,1,1,10,loss,10,3,12,31.55
+All35,ECSS_E60-30,22,SPIDER,0,35,1,1,1,6,no_possible_gain,6,2,6,7.43
+All35,ECSS_E60-30,23,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.95
+All35,ECSS_E60-30,24,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.09
+All35,ECSS_E60-30,25,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.38
+All35,ECSS_E60-30,26,SPIDER,0,35,1,1,1,2,loss,2,2,3,14.97
+All35,ECSS_E60-30,27,SPIDER,0,35,1,1,1,4,loss,4,2,5,8.69
+All35,ECSS_E60-30,28,SPIDER,0,35,1,1,1,3,loss,3,2,4,7.15
+All35,ECSS_E60-30,29,SPIDER,0,70,1,1,1,3,loss,3,1,3,10.22
+All35,ECSS_E60-30,30,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.47
+All35,ECSS_E60-30,31,SPIDER,0,35,1,1,1,7,loss,7,1,7,6.19
+All35,ECSS_E60-30,32,SPIDER,0,35,1,1,1,4,loss,4,2,5,9.26
+All35,ECSS_E60-30,33,SPIDER,0,35,1,1,1,2,loss,2,2,3,9.03
+All35,CS_E 50,1,EARS,1,35,20,20,20,20,proved,20,20,20,21.16
+All35,CS_E 50,2,EARS,1,35,22,22,22,22,proved,22,22,22,23.66
+All35,CS_E 50,3,EARS,1,35,23,23,23,23,proved,23,23,23,23.83
+All35,CS_E 50,4,EARS,1,35,20,20,20,20,proved,20,20,20,20.73
+All35,CS_E 50,5,EARS,0,35,1,3,2,3,loss,3,5,6,9.32
+All35,CS_E 50,6,EARS,1,35,23,23,23,23,proved,23,23,23,23.83
+All35,CS_E 50,7,EARS,0,35,1,5,3,5,loss,5,1,3,7.95
+All35,CS_E 50,8,EARS,1,35,23,23,23,23,proved,23,23,23,24.4
+All35,CS_E 50,9,EARS,0,35,1,5,3,5,loss,5,7,9,16.87
+All35,CS_E 50,10,EARS,1,35,25,25,25,25,proved,25,25,25,25.92
+All35,CS_E 50,11,EARS,1,35,21,21,21,21,proved,21,21,21,21.81
+All35,CS_E 50,12,EARS,0,35,1,3,2,3,loss,3,7,8,10.13
+All35,CS_E 50,13,EARS,0,70,1,33,31,33,loss,33,13,15,31.14
+All35,CS_E 50,14,EARS,1,35,23,23,23,23,proved,23,23,23,23.96
+All35,CS_E 50,15,EARS,0,35,1,5,3,5,loss,5,5,7,9.87
+All35,CS_E 50,16,EARS,1,35,23,25,25,25,proved,25,25,25,24.29
+All35,CS_E 50,17,EARS,0,105,1,11,8,11,loss,11,17,20,42.05
+All35,CS_E 50,18,EARS,1,35,25,25,25,25,proved,25,25,25,26.34
+All35,CS_E 50,19,EARS,0,35,1,6,5,6,loss,6,5,6,14.22
+All35,CS_E 50,20,EARS,1,70,44,44,44,44,proved,44,44,44,44.54
+All35,CS_E 50,21,EARS,0,35,1,32,25,10,no_possible_gain,10,1,10,17.66
+All35,CS_E 50,22,EARS,0,70,1,29,27,29,loss,29,17,19,26.26
+All35,CS_E 50,23,EARS,1,35,27,27,27,27,proved,27,27,27,31.24
+All35,CS_E 50,24,EARS,1,35,28,31,31,31,proved,31,31,31,31.4
+All35,CS_E 50,25,EARS,1,35,27,27,27,27,proved,27,27,27,27.6
+All35,CS_E 50,1,MASTER,0,35,1,8,7,8,loss,8,4,5,11.89
+All35,CS_E 50,2,MASTER,0,35,1,9,8,9,loss,9,4,5,12.34
+All35,CS_E 50,3,MASTER,1,35,23,23,23,23,proved,23,23,23,23.62
+All35,CS_E 50,4,MASTER,1,35,20,20,20,20,proved,20,20,20,20.54
+All35,CS_E 50,5,MASTER,0,140,1,9,5,9,loss,9,17,21,43.82
+All35,CS_E 50,6,MASTER,0,35,1,10,9,10,loss,10,3,4,13.35
+All35,CS_E 50,7,MASTER,1,70,54,54,54,54,proved,54,54,54,55.63
+All35,CS_E 50,8,MASTER,1,35,23,23,23,23,proved,23,23,23,24.55
+All35,CS_E 50,9,MASTER,0,35,1,4,3,4,loss,4,7,8,15.33
+All35,CS_E 50,10,MASTER,1,35,25,25,25,25,proved,25,25,25,25.52
+All35,CS_E 50,11,MASTER,0,35,1,7,6,7,loss,7,10,11,11.99
+All35,CS_E 50,12,MASTER,0,140,1,9,5,9,loss,9,25,29,53.99
+All35,CS_E 50,13,MASTER,0,105,1,31,28,31,loss,31,10,13,41.17
+All35,CS_E 50,14,MASTER,1,35,23,23,23,23,proved,23,23,23,23.5
+All35,CS_E 50,15,MASTER,0,140,1,13,9,13,loss,13,17,21,49.49
+All35,CS_E 50,16,MASTER,1,35,23,23,23,23,proved,23,23,23,24.09
+All35,CS_E 50,17,MASTER,0,385,1,36,25,36,loss,36,58,69,145.74
+All35,CS_E 50,18,MASTER,1,35,25,25,25,25,proved,25,25,25,26.28
+All35,CS_E 50,19,MASTER,0,35,1,15,14,15,loss,15,8,9,14.74
+All35,CS_E 50,20,MASTER,1,70,44,44,44,44,proved,44,44,44,44.73
+All35,CS_E 50,21,MASTER,1,210,156,156,156,156,proved,156,156,156,157.41
+All35,CS_E 50,22,MASTER,1,70,52,52,52,52,proved,52,52,52,53.33
+All35,CS_E 50,23,MASTER,0,140,1,29,25,29,loss,29,17,21,42.22
+All35,CS_E 50,24,MASTER,0,70,1,28,25,30,loss,30,7,12,31.09
+All35,CS_E 50,25,MASTER,0,35,1,12,11,12,loss,12,5,6,14.28
+All35,CS_E 50,1,advEARS,1,35,20,20,20,20,proved,20,20,20,21.26
+All35,CS_E 50,2,advEARS,1,35,22,22,22,22,proved,22,22,22,23.12
+All35,CS_E 50,3,advEARS,1,35,23,23,23,23,proved,23,23,23,23.9
+All35,CS_E 50,4,advEARS,1,35,20,20,20,20,proved,20,20,20,21.4
+All35,CS_E 50,5,advEARS,1,35,21,21,21,21,proved,21,21,21,22.28
+All35,CS_E 50,6,advEARS,1,35,23,23,23,23,proved,23,23,23,24.06
+All35,CS_E 50,7,advEARS,1,35,27,27,27,27,proved,27,27,27,29.31
+All35,CS_E 50,8,advEARS,1,35,23,23,23,23,proved,23,23,23,24.34
+All35,CS_E 50,9,advEARS,1,35,28,28,28,28,proved,28,28,28,28.6
+All35,CS_E 50,10,advEARS,1,35,25,25,25,25,proved,25,25,25,25.9
+All35,CS_E 50,11,advEARS,1,35,21,21,21,21,proved,21,21,21,22.08
+All35,CS_E 50,12,advEARS,0,35,1,3,2,3,loss,3,7,8,14.84
+All35,CS_E 50,13,advEARS,0,70,1,33,31,33,loss,33,13,15,28.51
+All35,CS_E 50,14,advEARS,1,35,23,23,23,23,proved,23,23,23,23.59
+All35,CS_E 50,15,advEARS,0,35,1,4,3,4,loss,4,5,6,9.42
+All35,CS_E 50,16,advEARS,1,35,23,25,25,25,proved,25,25,25,26.87
+All35,CS_E 50,17,advEARS,0,105,1,11,8,11,loss,11,17,20,39.04
+All35,CS_E 50,18,advEARS,1,35,25,25,25,25,proved,25,25,25,26.2
+All35,CS_E 50,19,advEARS,1,35,25,25,25,25,proved,25,25,25,25.77
+All35,CS_E 50,20,advEARS,1,70,44,44,44,44,proved,44,44,44,44.85
+All35,CS_E 50,21,advEARS,1,35,26,27,27,27,proved,27,27,27,30.56
+All35,CS_E 50,22,advEARS,1,70,52,52,52,52,proved,52,52,52,53.24
+All35,CS_E 50,23,advEARS,1,35,27,27,27,27,proved,27,27,27,31.13
+All35,CS_E 50,24,advEARS,1,35,28,30,30,30,proved,30,30,30,29.92
+All35,CS_E 50,25,advEARS,1,35,27,27,27,27,proved,27,27,27,27.69
+All35,CS_E 50,1,boilerplates (DODT),1,35,20,20,20,20,proved,20,20,20,21.1
+All35,CS_E 50,2,boilerplates (DODT),0,35,1,9,8,9,loss,9,4,5,11.51
+All35,CS_E 50,3,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,23.83
+All35,CS_E 50,4,boilerplates (DODT),1,35,20,20,20,20,proved,20,20,20,20.45
+All35,CS_E 50,5,boilerplates (DODT),0,35,1,3,2,3,loss,3,5,6,12.05
+All35,CS_E 50,6,boilerplates (DODT),0,35,1,10,9,10,loss,10,3,4,12.7
+All35,CS_E 50,7,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,29.13
+All35,CS_E 50,8,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,24.91
+All35,CS_E 50,9,boilerplates (DODT),1,35,28,29,29,29,proved,29,29,29,29.14
+All35,CS_E 50,10,boilerplates (DODT),1,35,25,25,25,25,proved,25,25,25,25.76
+All35,CS_E 50,11,boilerplates (DODT),1,35,21,21,21,21,proved,21,21,21,22.04
+All35,CS_E 50,12,boilerplates (DODT),0,35,1,3,2,3,loss,3,7,8,14
+All35,CS_E 50,13,boilerplates (DODT),0,70,1,6,4,6,loss,6,13,15,17.9
+All35,CS_E 50,14,boilerplates (DODT),1,35,23,23,23,23,proved,23,23,23,23.56
+All35,CS_E 50,15,boilerplates (DODT),0,35,1,22,20,22,loss,22,6,8,14.68
+All35,CS_E 50,16,boilerplates (DODT),1,35,23,25,25,25,proved,25,25,25,23.92
+All35,CS_E 50,17,boilerplates (DODT),0,70,1,8,6,8,loss,8,12,14,29.72
+All35,CS_E 50,18,boilerplates (DODT),1,35,25,25,25,25,proved,25,25,25,26.24
+All35,CS_E 50,19,boilerplates (DODT),1,35,25,25,25,25,proved,25,25,25,25.78
+All35,CS_E 50,20,boilerplates (DODT),0,70,1,17,15,17,loss,17,7,9,23.84
+All35,CS_E 50,21,boilerplates (DODT),1,35,26,27,27,27,proved,27,27,27,31.31
+All35,CS_E 50,22,boilerplates (DODT),1,70,52,52,52,52,proved,52,52,52,53.86
+All35,CS_E 50,23,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,31.59
+All35,CS_E 50,24,boilerplates (DODT),1,35,28,31,31,31,proved,31,31,31,31.79
+All35,CS_E 50,25,boilerplates (DODT),0,35,1,12,11,12,loss,12,5,6,14.16
+All35,CS_E 50,1,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.55
+All35,CS_E 50,2,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.73
+All35,CS_E 50,3,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.34
+All35,CS_E 50,4,SPIDER,0,35,1,1,1,2,loss,2,1,2,10.85
+All35,CS_E 50,5,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.17
+All35,CS_E 50,6,SPIDER,0,35,1,1,1,2,loss,2,1,2,10.91
+All35,CS_E 50,7,SPIDER,0,35,1,1,1,2,loss,2,2,3,10.61
+All35,CS_E 50,8,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.35
+All35,CS_E 50,9,SPIDER,0,35,1,1,1,3,loss,3,2,4,7.3
+All35,CS_E 50,10,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.86
+All35,CS_E 50,11,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.74
+All35,CS_E 50,12,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.82
+All35,CS_E 50,13,SPIDER,0,105,1,1,1,4,loss,4,1,4,8.92
+All35,CS_E 50,14,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.97
+All35,CS_E 50,15,SPIDER,0,35,1,1,1,3,loss,3,1,3,6.05
+All35,CS_E 50,16,SPIDER,0,35,1,1,1,4,loss,4,1,4,7.5
+All35,CS_E 50,17,SPIDER,0,105,1,1,1,4,loss,4,1,4,13.61
+All35,CS_E 50,18,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.91
+All35,CS_E 50,19,SPIDER,0,35,1,1,1,2,loss,2,1,2,5.16
+All35,CS_E 50,20,SPIDER,0,35,1,1,1,2,loss,2,2,3,8.82
+All35,CS_E 50,21,SPIDER,0,35,1,1,1,10,no_possible_gain,10,2,10,12.19
+All35,CS_E 50,22,SPIDER,0,70,1,1,1,3,loss,3,1,3,20.09
+All35,CS_E 50,23,SPIDER,0,35,1,1,1,9,no_possible_gain,9,1,9,12.08
+All35,CS_E 50,24,SPIDER,0,35,1,1,1,4,loss,4,2,5,10.82
+All35,CS_E 50,25,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.79
+All35,TSS,1,EARS,1,70,58,60,60,60,proved,60,60,60,59.35
+All35,TSS,2,EARS,1,35,33,33,33,33,proved,33,33,33,33.32
+All35,TSS,3,EARS,1,35,29,29,29,29,proved,29,29,29,29.66
+All35,TSS,4,EARS,0,35,5,32,35,5,no_possible_gain,5,35,5,30.28
+All35,TSS,5,EARS,0,35,6,32,35,6,no_possible_gain,6,35,6,30.89
+All35,TSS,6,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,7,EARS,1,35,27,27,27,27,proved,27,27,27,28.17
+All35,TSS,8,EARS,0,35,4,31,35,4,no_possible_gain,4,35,4,29.64
+All35,TSS,9,EARS,1,35,29,30,30,30,proved,30,30,30,30.07
+All35,TSS,10,EARS,1,35,32,34,34,34,proved,34,34,34,32.58
+All35,TSS,11,EARS,0,35,7,32,35,7,no_possible_gain,7,35,7,31.94
+All35,TSS,12,EARS,1,35,28,32,32,32,proved,32,32,32,31.44
+All35,TSS,13,EARS,0,70,6,61,67,9,no_possible_gain,9,67,9,59.9
+All35,TSS,16,EARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.6
+All35,TSS,17,EARS,0,70,1,12,12,15,loss,15,4,7,22.02
+All35,TSS,18,EARS,1,35,33,33,33,33,proved,33,33,33,33.92
+All35,TSS,19,EARS,0,35,5,32,35,5,no_possible_gain,5,35,5,30.82
+All35,TSS,20,EARS,0,35,6,32,35,6,no_possible_gain,6,35,6,31.05
+All35,TSS,21,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,22,EARS,0,35,1,18,35,1,no_possible_gain,1,35,1,17.08
+All35,TSS,23,EARS,0,35,2,32,35,2,no_possible_gain,2,35,2,24.72
+All35,TSS,24,EARS,0,35,2,32,35,2,no_possible_gain,2,35,2,23.87
+All35,TSS,25,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,26,EARS,0,70,1,9,7,9,loss,9,1,3,17.32
+All35,TSS,27,EARS,1,70,66,67,67,67,proved,67,67,67,66.91
+All35,TSS,28,EARS,0,70,1,9,9,11,loss,11,1,3,21.17
+All35,TSS,29,EARS,1,70,66,68,68,68,proved,68,68,68,67.37
+All35,TSS,30,EARS,0,70,1,8,8,4,no_possible_gain,4,30,4,33.06
+All35,TSS,31,EARS,0,35,2,32,35,2,no_possible_gain,2,35,2,24.57
+All35,TSS,32,EARS,0,35,1,24,21,4,no_possible_gain,4,4,4,17.53
+All35,TSS,33,EARS,1,35,31,32,32,32,proved,32,32,32,32.05
+All35,TSS,34,EARS,0,35,1,11,35,1,no_possible_gain,1,35,1,18
+All35,TSS,35,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,36,EARS,0,35,6,30,35,6,no_possible_gain,6,35,6,30.06
+All35,TSS,37,EARS,0,35,3,20,35,3,no_possible_gain,3,35,3,27.24
+All35,TSS,38,EARS,0,70,1,8,8,10,loss,10,24,26,23.27
+All35,TSS,39,EARS,0,35,5,18,35,5,no_possible_gain,5,35,5,29.49
+All35,TSS,40,EARS,1,70,60,69,69,69,proved,69,69,69,64.76
+All35,TSS,41,EARS,1,35,27,28,28,28,proved,28,28,28,28.84
+All35,TSS,42,EARS,0,35,3,30,35,3,no_possible_gain,3,35,3,27.1
+All35,TSS,43,EARS,1,70,46,55,55,55,proved,55,55,55,54.68
+All35,TSS,44,EARS,0,35,4,25,35,4,no_possible_gain,4,35,4,27.97
+All35,TSS,45,EARS,0,70,1,37,28,11,no_possible_gain,11,18,11,32.25
+All35,TSS,46,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,47,EARS,0,35,3,16,35,3,no_possible_gain,3,35,3,26.7
+All35,TSS,48,EARS,0,35,1,24,35,1,no_possible_gain,1,35,1,18.63
+All35,TSS,49,EARS,0,35,3,9,35,3,no_possible_gain,3,35,3,27.02
+All35,TSS,50,EARS,0,35,1,8,9,2,no_possible_gain,2,11,2,14.35
+All35,TSS,51,EARS,0,35,1,8,9,2,no_possible_gain,2,11,2,14.27
+All35,TSS,52,EARS,0,35,1,24,35,1,no_possible_gain,1,35,1,16.82
+All35,TSS,53,EARS,1,35,31,32,32,32,proved,32,32,32,31.21
+All35,TSS,54,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,26.53
+All35,TSS,55,EARS,0,35,1,24,19,6,no_possible_gain,6,3,6,18.11
+All35,TSS,56,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.23
+All35,TSS,57,EARS,0,35,1,33,32,33,loss,33,7,8,17.11
+All35,TSS,58,EARS,1,35,24,24,24,24,proved,24,24,24,24.29
+All35,TSS,59,EARS,0,35,1,23,19,23,loss,23,4,8,17.06
+All35,TSS,60,EARS,0,35,1,32,32,3,no_possible_gain,3,8,3,16.82
+All35,TSS,61,EARS,0,35,1,11,9,4,no_possible_gain,4,6,4,10.78
+All35,TSS,62,EARS,0,35,1,11,10,11,loss,11,8,9,11.42
+All35,TSS,63,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,1,MASTER,1,105,87,94,94,94,proved,94,94,94,89.8
+All35,TSS,2,MASTER,1,35,33,33,33,33,proved,33,33,33,33
+All35,TSS,3,MASTER,1,140,116,116,116,116,proved,116,116,116,116.13
+All35,TSS,4,MASTER,1,105,93,99,99,99,proved,99,99,99,95.94
+All35,TSS,5,MASTER,1,35,30,30,30,30,proved,30,30,30,31.28
+All35,TSS,6,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,7,MASTER,1,35,27,27,27,27,proved,27,27,27,27.57
+All35,TSS,8,MASTER,0,35,4,31,35,4,no_possible_gain,4,35,4,28.12
+All35,TSS,9,MASTER,0,70,1,8,8,12,loss,12,28,32,32.06
+All35,TSS,10,MASTER,1,35,32,34,34,34,proved,34,34,34,32.75
+All35,TSS,11,MASTER,0,245,1,94,85,101,loss,101,99,115,116.78
+All35,TSS,12,MASTER,1,70,56,56,56,56,proved,56,56,56,56.26
+All35,TSS,13,MASTER,1,140,120,123,123,123,proved,123,123,123,123.11
+All35,TSS,16,MASTER,0,35,3,11,35,3,no_possible_gain,3,35,3,26.44
+All35,TSS,17,MASTER,0,70,1,12,12,15,loss,15,4,7,20.38
+All35,TSS,18,MASTER,0,35,3,30,35,3,no_possible_gain,3,35,3,26.49
+All35,TSS,19,MASTER,1,35,31,35,35,35,proved,35,35,35,32.93
+All35,TSS,20,MASTER,1,105,90,90,90,90,proved,90,90,90,90.9
+All35,TSS,21,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,22,MASTER,0,35,1,18,35,1,no_possible_gain,1,35,1,17.55
+All35,TSS,23,MASTER,1,35,34,35,35,35,proved,35,35,35,34.46
+All35,TSS,24,MASTER,1,140,136,136,136,136,proved,136,136,136,136
+All35,TSS,25,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,26,MASTER,1,35,32,32,32,32,proved,32,32,32,32.21
+All35,TSS,27,MASTER,0,70,1,8,8,11,loss,11,30,33,34.7
+All35,TSS,28,MASTER,1,70,68,68,68,68,proved,68,68,68,68
+All35,TSS,29,MASTER,0,70,1,8,8,12,loss,12,30,34,35.08
+All35,TSS,30,MASTER,0,105,1,12,12,18,loss,18,45,51,47.82
+All35,TSS,31,MASTER,1,70,68,68,68,68,proved,68,68,68,68
+All35,TSS,32,MASTER,1,35,32,34,34,34,proved,34,34,34,32.76
+All35,TSS,33,MASTER,1,70,62,63,63,63,proved,63,63,63,62.16
+All35,TSS,34,MASTER,0,35,1,11,35,1,no_possible_gain,1,35,1,17.51
+All35,TSS,35,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,36,MASTER,0,35,1,5,5,6,no_possible_gain,6,1,6,11.08
+All35,TSS,37,MASTER,0,35,3,20,35,3,no_possible_gain,3,35,3,26.71
+All35,TSS,38,MASTER,0,70,1,8,8,10,loss,10,24,26,25.44
+All35,TSS,39,MASTER,0,35,5,18,35,5,no_possible_gain,5,35,5,29.92
+All35,TSS,40,MASTER,1,70,60,69,69,69,proved,69,69,69,64.74
+All35,TSS,41,MASTER,1,70,54,54,54,54,proved,54,54,54,55.21
+All35,TSS,42,MASTER,0,35,3,30,35,3,no_possible_gain,3,35,3,26.23
+All35,TSS,43,MASTER,1,105,69,69,69,69,proved,69,69,69,70.12
+All35,TSS,44,MASTER,0,35,4,25,35,4,no_possible_gain,4,35,4,29.17
+All35,TSS,45,MASTER,0,140,1,34,25,34,loss,34,29,38,57.72
+All35,TSS,46,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,47,MASTER,1,35,33,33,33,33,proved,33,33,33,33.33
+All35,TSS,48,MASTER,0,35,1,24,35,1,no_possible_gain,1,35,1,18.08
+All35,TSS,49,MASTER,0,35,3,9,35,3,no_possible_gain,3,35,3,27.54
+All35,TSS,50,MASTER,0,35,1,8,9,2,no_possible_gain,2,11,2,15.47
+All35,TSS,51,MASTER,0,35,1,8,9,2,no_possible_gain,2,11,2,14.33
+All35,TSS,52,MASTER,0,35,1,24,35,1,no_possible_gain,1,35,1,17.72
+All35,TSS,53,MASTER,1,35,31,31,31,31,proved,31,31,31,31.51
+All35,TSS,54,MASTER,0,70,1,21,19,21,loss,21,25,27,34.34
+All35,TSS,55,MASTER,1,35,30,31,31,31,proved,31,31,31,31.2
+All35,TSS,56,MASTER,0,35,3,22,35,3,no_possible_gain,3,35,3,27.21
+All35,TSS,57,MASTER,0,35,1,3,3,6,loss,6,13,16,17.62
+All35,TSS,58,MASTER,0,35,1,3,3,4,loss,4,10,11,11.86
+All35,TSS,59,MASTER,0,35,1,6,5,6,loss,6,2,3,8.9
+All35,TSS,60,MASTER,0,35,1,6,6,3,no_possible_gain,3,2,3,10.76
+All35,TSS,61,MASTER,0,35,4,24,35,4,no_possible_gain,4,35,4,28.3
+All35,TSS,62,MASTER,0,35,1,6,5,6,loss,6,2,3,13.71
+All35,TSS,63,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,1,advEARS,0,70,1,49,41,49,loss,49,13,21,14.52
+All35,TSS,2,advEARS,0,35,1,26,25,26,loss,26,8,9,9.28
+All35,TSS,3,advEARS,0,35,1,22,21,22,loss,22,7,8,7.62
+All35,TSS,4,advEARS,0,35,5,32,35,5,no_possible_gain,5,35,5,29.86
+All35,TSS,5,advEARS,1,35,30,30,30,30,proved,30,30,30,31.25
+All35,TSS,6,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,7,advEARS,1,35,27,27,27,27,proved,27,27,27,27.79
+All35,TSS,8,advEARS,1,35,32,33,33,33,proved,33,33,33,33.61
+All35,TSS,9,advEARS,0,35,1,6,6,8,loss,8,2,4,7.96
+All35,TSS,10,advEARS,1,35,32,34,34,34,proved,34,34,34,32.71
+All35,TSS,11,advEARS,0,35,1,18,13,7,no_possible_gain,7,15,7,17.94
+All35,TSS,12,advEARS,0,35,1,24,19,24,loss,24,2,7,15.53
+All35,TSS,13,advEARS,0,70,1,47,45,47,loss,47,13,15,16.49
+All35,TSS,16,advEARS,0,35,3,11,35,3,no_possible_gain,3,35,3,26.26
+All35,TSS,17,advEARS,0,70,1,12,12,15,loss,15,4,7,11.66
+All35,TSS,18,advEARS,1,35,33,33,33,33,proved,33,33,33,34.14
+All35,TSS,19,advEARS,1,35,31,35,35,35,proved,35,35,35,32.91
+All35,TSS,20,advEARS,0,35,1,18,14,6,no_possible_gain,6,16,6,16.11
+All35,TSS,21,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,22,advEARS,0,35,1,18,35,1,no_possible_gain,1,35,1,17.56
+All35,TSS,23,advEARS,1,35,34,35,35,35,proved,35,35,35,34.52
+All35,TSS,24,advEARS,0,35,1,27,26,2,no_possible_gain,2,8,2,8.49
+All35,TSS,25,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,26,advEARS,0,70,1,49,47,49,loss,49,13,15,16.13
+All35,TSS,27,advEARS,0,70,1,51,49,51,loss,51,15,17,16.44
+All35,TSS,28,advEARS,0,70,1,54,52,54,loss,54,16,18,18.94
+All35,TSS,29,advEARS,0,70,1,62,59,62,loss,62,15,18,22.42
+All35,TSS,30,advEARS,0,70,1,67,63,67,loss,67,15,19,33.89
+All35,TSS,31,advEARS,0,35,1,27,26,28,loss,28,8,10,8.39
+All35,TSS,32,advEARS,1,35,32,34,34,34,proved,34,34,34,32.61
+All35,TSS,33,advEARS,1,35,31,32,32,32,proved,32,32,32,31.5
+All35,TSS,34,advEARS,0,35,1,11,19,1,no_possible_gain,1,13,1,10.59
+All35,TSS,35,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,36,advEARS,0,35,6,30,35,6,no_possible_gain,6,35,6,30.91
+All35,TSS,37,advEARS,1,35,33,34,34,34,proved,34,34,34,34.07
+All35,TSS,38,advEARS,0,70,1,22,22,24,loss,24,15,17,17.16
+All35,TSS,39,advEARS,0,35,5,18,35,5,no_possible_gain,5,35,5,30.14
+All35,TSS,40,advEARS,1,70,60,69,69,69,proved,69,69,69,64.55
+All35,TSS,41,advEARS,1,70,54,56,56,56,proved,56,56,56,57.3
+All35,TSS,42,advEARS,0,35,3,30,35,3,no_possible_gain,3,35,3,27.4
+All35,TSS,43,advEARS,1,35,23,23,23,23,proved,23,23,23,24.8
+All35,TSS,44,advEARS,0,35,4,25,35,4,no_possible_gain,4,35,4,28.98
+All35,TSS,45,advEARS,0,35,1,15,14,15,loss,15,9,10,15.74
+All35,TSS,46,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,47,advEARS,1,35,33,33,33,33,proved,33,33,33,33
+All35,TSS,48,advEARS,0,35,1,24,32,1,no_possible_gain,1,7,1,8.36
+All35,TSS,49,advEARS,0,35,3,9,35,3,no_possible_gain,3,35,3,27.16
+All35,TSS,50,advEARS,0,35,1,8,9,2,no_possible_gain,2,11,2,16.43
+All35,TSS,51,advEARS,0,35,1,8,9,2,no_possible_gain,2,11,2,13.88
+All35,TSS,52,advEARS,0,35,1,24,35,1,no_possible_gain,1,35,1,18.62
+All35,TSS,53,advEARS,1,35,31,32,32,32,proved,32,32,32,31.2
+All35,TSS,54,advEARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.48
+All35,TSS,55,advEARS,1,35,30,31,31,31,proved,31,31,31,31.16
+All35,TSS,56,advEARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.77
+All35,TSS,57,advEARS,0,35,1,3,3,6,loss,6,13,16,18.75
+All35,TSS,58,advEARS,0,35,1,3,3,4,loss,4,10,11,13.11
+All35,TSS,59,advEARS,0,35,1,6,5,6,loss,6,2,3,11.18
+All35,TSS,60,advEARS,0,35,3,32,35,3,no_possible_gain,3,35,3,27.84
+All35,TSS,61,advEARS,0,35,4,24,35,4,no_possible_gain,4,35,4,28.43
+All35,TSS,62,advEARS,1,35,31,35,35,35,proved,35,35,35,32.7
+All35,TSS,63,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,1,boilerplates (DODT),0,70,1,31,23,31,loss,31,11,19,15.28
+All35,TSS,2,boilerplates (DODT),0,35,1,11,10,11,loss,11,7,8,8.78
+All35,TSS,3,boilerplates (DODT),0,35,1,14,13,14,loss,14,6,7,11.28
+All35,TSS,4,boilerplates (DODT),0,35,5,32,35,5,no_possible_gain,5,35,5,30.24
+All35,TSS,5,boilerplates (DODT),0,35,1,20,15,6,no_possible_gain,6,11,6,16.41
+All35,TSS,6,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,7,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,27.64
+All35,TSS,8,boilerplates (DODT),0,35,4,31,35,4,no_possible_gain,4,35,4,28.14
+All35,TSS,9,boilerplates (DODT),1,70,58,60,60,60,proved,60,60,60,59.14
+All35,TSS,10,boilerplates (DODT),1,35,32,33,33,33,proved,33,33,33,32.27
+All35,TSS,11,boilerplates (DODT),0,35,1,14,13,14,loss,14,15,16,16.58
+All35,TSS,12,boilerplates (DODT),0,35,1,6,5,6,loss,6,7,8,14.12
+All35,TSS,13,boilerplates (DODT),0,70,1,29,27,29,loss,29,11,13,19.51
+All35,TSS,16,boilerplates (DODT),0,35,3,11,35,3,no_possible_gain,3,35,3,26.33
+All35,TSS,17,boilerplates (DODT),0,70,1,11,11,13,loss,13,3,5,11.48
+All35,TSS,18,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,34.06
+All35,TSS,19,boilerplates (DODT),1,35,31,31,31,31,proved,31,31,31,31.99
+All35,TSS,20,boilerplates (DODT),0,35,1,16,14,16,loss,16,16,18,16.31
+All35,TSS,21,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,22,boilerplates (DODT),0,35,1,18,35,1,no_possible_gain,1,35,1,18.83
+All35,TSS,23,boilerplates (DODT),1,35,34,35,35,35,proved,35,35,35,34.46
+All35,TSS,24,boilerplates (DODT),0,35,1,16,16,2,no_possible_gain,2,7,2,11.18
+All35,TSS,25,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,26,boilerplates (DODT),0,70,1,14,12,14,loss,14,4,6,11.06
+All35,TSS,27,boilerplates (DODT),0,70,1,30,29,32,loss,32,13,16,22.92
+All35,TSS,28,boilerplates (DODT),0,70,1,31,31,33,loss,33,13,15,23.9
+All35,TSS,29,boilerplates (DODT),0,70,1,30,29,32,loss,32,13,16,21.29
+All35,TSS,30,boilerplates (DODT),0,70,1,30,29,3,no_possible_gain,3,13,3,20.68
+All35,TSS,31,boilerplates (DODT),0,35,1,16,16,2,no_possible_gain,2,7,2,9.71
+All35,TSS,32,boilerplates (DODT),1,35,32,34,34,34,proved,34,34,34,32.44
+All35,TSS,33,boilerplates (DODT),1,35,31,32,32,32,proved,32,32,32,32.04
+All35,TSS,34,boilerplates (DODT),0,35,1,11,35,1,no_possible_gain,1,35,1,17.45
+All35,TSS,35,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,36,boilerplates (DODT),0,35,6,30,35,6,no_possible_gain,6,35,6,31.69
+All35,TSS,37,boilerplates (DODT),0,35,3,20,35,3,no_possible_gain,3,35,3,26.47
+All35,TSS,38,boilerplates (DODT),0,70,1,22,22,24,loss,24,13,15,17.77
+All35,TSS,39,boilerplates (DODT),1,35,31,32,32,32,proved,32,32,32,31.53
+All35,TSS,40,boilerplates (DODT),0,70,1,17,15,9,no_possible_gain,9,21,9,22.34
+All35,TSS,41,boilerplates (DODT),1,70,54,56,56,56,proved,56,56,56,57.38
+All35,TSS,42,boilerplates (DODT),0,35,1,23,22,3,no_possible_gain,3,11,3,16.17
+All35,TSS,43,boilerplates (DODT),0,35,1,12,11,12,loss,12,11,12,14.42
+All35,TSS,44,boilerplates (DODT),0,35,4,25,35,4,no_possible_gain,4,35,4,29.43
+All35,TSS,45,boilerplates (DODT),0,35,1,15,14,15,loss,15,9,10,15.42
+All35,TSS,46,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,47,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,33
+All35,TSS,48,boilerplates (DODT),0,35,1,16,16,1,no_possible_gain,1,6,1,9.23
+All35,TSS,49,boilerplates (DODT),0,35,3,9,35,3,no_possible_gain,3,35,3,26.06
+All35,TSS,50,boilerplates (DODT),0,35,1,8,9,2,no_possible_gain,2,11,2,14.59
+All35,TSS,51,boilerplates (DODT),0,35,2,8,35,2,no_possible_gain,2,35,2,24.79
+All35,TSS,52,boilerplates (DODT),0,35,1,24,35,1,no_possible_gain,1,35,1,17.51
+All35,TSS,53,boilerplates (DODT),1,35,31,32,32,32,proved,32,32,32,31.23
+All35,TSS,54,boilerplates (DODT),0,35,1,11,10,11,loss,11,10,11,12.52
+All35,TSS,55,boilerplates (DODT),0,35,6,25,35,6,no_possible_gain,6,35,6,30.76
+All35,TSS,56,boilerplates (DODT),0,35,3,22,35,3,no_possible_gain,3,35,3,26.42
+All35,TSS,57,boilerplates (DODT),0,35,1,3,3,4,loss,4,7,8,8.46
+All35,TSS,58,boilerplates (DODT),0,35,1,3,3,4,loss,4,10,11,12.86
+All35,TSS,59,boilerplates (DODT),0,35,1,6,5,6,loss,6,2,3,7.95
+All35,TSS,60,boilerplates (DODT),0,35,1,32,32,3,no_possible_gain,3,8,3,16.08
+All35,TSS,61,boilerplates (DODT),0,35,1,11,9,4,no_possible_gain,4,6,4,8.88
+All35,TSS,62,boilerplates (DODT),0,35,1,11,10,11,loss,11,8,9,11.16
+All35,TSS,63,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,1,SPIDER,0,70,1,1,1,3,loss,3,3,5,10.13
+All35,TSS,2,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.23
+All35,TSS,3,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.51
+All35,TSS,4,SPIDER,0,35,1,1,1,5,no_possible_gain,5,2,5,17.45
+All35,TSS,5,SPIDER,0,35,1,1,1,2,loss,2,1,2,4.96
+All35,TSS,6,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,7,SPIDER,0,35,1,1,1,2,loss,2,1,2,3.71
+All35,TSS,8,SPIDER,0,35,1,1,1,3,loss,3,3,5,17.26
+All35,TSS,9,SPIDER,0,35,1,1,1,3,loss,3,3,5,15.1
+All35,TSS,10,SPIDER,0,35,1,1,1,3,loss,3,3,5,12.19
+All35,TSS,11,SPIDER,0,35,1,1,1,3,loss,3,1,3,5.48
+All35,TSS,12,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.97
+All35,TSS,13,SPIDER,0,70,1,1,1,8,no_possible_gain,8,5,8,17.88
+All35,TSS,16,SPIDER,0,35,1,1,1,4,loss,4,2,5,11.41
+All35,TSS,17,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.5
+All35,TSS,18,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,11.44
+All35,TSS,19,SPIDER,0,35,1,1,1,2,loss,2,3,4,9.62
+All35,TSS,20,SPIDER,0,35,1,1,1,3,loss,3,1,3,6.3
+All35,TSS,21,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,22,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,5.78
+All35,TSS,23,SPIDER,0,35,1,1,1,3,loss,3,3,5,5.85
+All35,TSS,24,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,10.92
+All35,TSS,25,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,26,SPIDER,0,70,1,1,1,3,loss,3,5,7,15.14
+All35,TSS,27,SPIDER,0,35,1,1,1,2,loss,2,3,4,6.2
+All35,TSS,28,SPIDER,0,70,1,1,1,4,loss,4,5,8,10.39
+All35,TSS,29,SPIDER,0,70,1,1,1,3,loss,3,5,7,12.62
+All35,TSS,30,SPIDER,0,70,1,1,1,3,loss,3,5,7,20.57
+All35,TSS,31,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,6.4
+All35,TSS,32,SPIDER,0,35,1,1,1,3,loss,3,3,5,5.75
+All35,TSS,33,SPIDER,0,35,1,1,1,3,loss,3,3,5,18.64
+All35,TSS,34,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,12.4
+All35,TSS,35,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,36,SPIDER,0,35,1,1,1,3,loss,3,1,3,3.8
+All35,TSS,37,SPIDER,0,35,1,1,1,3,loss,3,3,5,16.82
+All35,TSS,38,SPIDER,0,70,1,1,1,3,loss,3,5,7,16.59
+All35,TSS,39,SPIDER,0,35,1,1,1,3,loss,3,1,3,7.13
+All35,TSS,40,SPIDER,0,105,1,1,1,12,loss,12,7,18,9.73
+All35,TSS,41,SPIDER,0,70,1,1,1,4,loss,4,1,4,10.11
+All35,TSS,42,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,7.12
+All35,TSS,43,SPIDER,0,70,1,1,1,10,loss,10,1,10,10.87
+All35,TSS,44,SPIDER,0,35,1,1,1,5,loss,5,1,5,8.96
+All35,TSS,45,SPIDER,0,35,1,1,1,2,loss,2,1,2,10.37
+All35,TSS,46,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,TSS,47,SPIDER,0,35,1,1,1,4,loss,4,3,6,12.36
+All35,TSS,48,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,10.13
+All35,TSS,49,SPIDER,0,35,1,1,1,3,no_possible_gain,3,1,3,15.35
+All35,TSS,50,SPIDER,0,35,1,1,1,2,no_possible_gain,2,1,2,11.27
+All35,TSS,51,SPIDER,0,35,1,1,1,2,no_possible_gain,2,1,2,11.07
+All35,TSS,52,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,6.16
+All35,TSS,53,SPIDER,0,35,1,1,1,6,loss,6,2,7,16.31
+All35,TSS,54,SPIDER,0,35,1,1,1,2,loss,2,3,4,11.81
+All35,TSS,55,SPIDER,0,35,1,1,1,7,loss,7,2,8,9
+All35,TSS,56,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,13.41
+All35,TSS,57,SPIDER,0,35,1,1,1,2,loss,2,2,3,12.79
+All35,TSS,58,SPIDER,0,35,1,1,1,2,loss,2,2,3,7.05
+All35,TSS,59,SPIDER,0,35,1,1,1,2,loss,2,2,3,7.94
+All35,TSS,60,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,16.34
+All35,TSS,61,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,10.5
+All35,TSS,62,SPIDER,0,35,1,1,1,2,loss,2,3,4,16.69
+All35,TSS,63,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,1,EARS,0,35,1,22,35,1,no_possible_gain,1,35,1,19.15
+All35,EVS,1.1,EARS,1,35,33,34,34,34,proved,34,34,34,33.33
+All35,EVS,1.2,EARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.06
+All35,EVS,1.3,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.22
+All35,EVS,2,EARS,0,35,1,5,5,7,loss,7,1,3,9.28
+All35,EVS,3,EARS,0,35,3,30,35,3,no_possible_gain,3,35,3,25.83
+All35,EVS,4,EARS,0,35,4,22,35,4,no_possible_gain,4,35,4,29.04
+All35,EVS,4.1,EARS,0,35,2,18,35,2,no_possible_gain,2,35,2,25.73
+All35,EVS,4.2,EARS,0,35,2,18,35,2,no_possible_gain,2,35,2,23.74
+All35,EVS,5,EARS,1,35,23,27,27,27,proved,27,27,27,24.73
+All35,EVS,6,EARS,0,35,1,20,35,1,no_possible_gain,1,35,1,17.05
+All35,EVS,7,EARS,0,35,1,5,5,9,loss,9,1,5,13.13
+All35,EVS,8,EARS,0,35,1,5,5,6,no_possible_gain,6,1,6,20.01
+All35,EVS,9,EARS,0,35,1,5,5,1,no_possible_gain,1,1,1,9.21
+All35,EVS,10,EARS,0,35,8,32,35,8,no_possible_gain,8,35,8,32.42
+All35,EVS,11,EARS,0,35,5,13,35,5,no_possible_gain,5,35,5,29.99
+All35,EVS,12,EARS,0,35,1,11,35,1,no_possible_gain,1,35,1,18.35
+All35,EVS,13,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,14,EARS,0,35,4,30,35,4,no_possible_gain,4,35,4,28.61
+All35,EVS,15,EARS,0,35,4,22,35,4,no_possible_gain,4,35,4,29.55
+All35,EVS,16,EARS,0,35,4,30,35,4,no_possible_gain,4,35,4,28.95
+All35,EVS,16.1,EARS,0,35,1,10,9,10,loss,10,10,11,18.19
+All35,EVS,16.2,EARS,1,35,34,35,35,35,proved,35,35,35,34.49
+All35,EVS,17,EARS,0,35,2,30,35,2,no_possible_gain,2,35,2,23.85
+All35,EVS,17.1,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.33
+All35,EVS,17.2,EARS,0,35,4,24,35,4,no_possible_gain,4,35,4,28.22
+All35,EVS,18,EARS,0,35,1,24,35,1,no_possible_gain,1,35,1,17.37
+All35,EVS,19,EARS,0,35,4,32,35,4,no_possible_gain,4,35,4,28.71
+All35,EVS,19.1,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,19.2,EARS,0,35,6,24,35,6,no_possible_gain,6,35,6,30.42
+All35,EVS,20,EARS,0,35,5,30,35,5,no_possible_gain,5,35,5,29.96
+All35,EVS,20.1,EARS,1,35,26,32,32,32,proved,32,32,32,30.93
+All35,EVS,21,EARS,0,35,4,31,35,4,no_possible_gain,4,35,4,28.69
+All35,EVS,22,EARS,0,35,5,30,35,5,no_possible_gain,5,35,5,29.67
+All35,EVS,22.1,EARS,0,35,1,24,17,24,loss,24,3,10,15.82
+All35,EVS,23,EARS,0,35,7,32,35,7,no_possible_gain,7,35,7,31.41
+All35,EVS,24,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,28.32
+All35,EVS,25,EARS,0,35,3,30,35,3,no_possible_gain,3,35,3,28.03
+All35,EVS,25.1,EARS,1,35,33,34,34,34,proved,34,34,34,34
+All35,EVS,25.2,EARS,0,35,5,24,35,5,no_possible_gain,5,35,5,30.03
+All35,EVS,26,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,27,EARS,0,35,1,11,35,1,no_possible_gain,1,35,1,18.06
+All35,EVS,27.1,EARS,0,35,5,18,35,5,no_possible_gain,5,35,5,29.25
+All35,EVS,28,EARS,0,70,1,36,26,38,loss,38,18,30,29.84
+All35,EVS,28.1,EARS,0,35,5,32,35,5,no_possible_gain,5,35,5,30.91
+All35,EVS,28.2,EARS,0,35,5,21,35,5,no_possible_gain,5,35,5,29.07
+All35,EVS,29,EARS,0,35,3,29,35,3,no_possible_gain,3,35,3,27.01
+All35,EVS,30,EARS,0,35,1,7,7,1,no_possible_gain,1,2,1,8.59
+All35,EVS,30.1,EARS,0,35,3,16,35,3,no_possible_gain,3,35,3,27.36
+All35,EVS,30.2,EARS,0,35,1,5,5,2,no_possible_gain,2,1,2,9.88
+All35,EVS,31,EARS,0,35,2,11,35,2,no_possible_gain,2,35,2,23.82
+All35,EVS,32,EARS,0,35,5,30,35,5,no_possible_gain,5,35,5,29.67
+All35,EVS,33,EARS,0,35,6,26,35,6,no_possible_gain,6,35,6,29.95
+All35,EVS,34,EARS,1,35,27,27,27,27,proved,27,27,27,27.76
+All35,EVS,35,EARS,1,70,52,52,52,52,proved,52,52,52,55.05
+All35,EVS,36,EARS,1,35,30,35,35,35,proved,35,35,35,32.37
+All35,EVS,37,EARS,0,35,1,11,35,1,no_possible_gain,1,35,1,18.51
+All35,EVS,38,EARS,0,35,5,24,35,5,no_possible_gain,5,35,5,29.89
+All35,EVS,39,EARS,0,35,1,5,4,2,no_possible_gain,2,1,2,11.18
+All35,EVS,40,EARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.08
+All35,EVS,40.1,EARS,0,35,4,22,35,4,no_possible_gain,4,35,4,28.26
+All35,EVS,41,EARS,0,35,2,20,35,2,no_possible_gain,2,35,2,24.38
+All35,EVS,42,EARS,1,35,33,33,33,33,proved,33,33,33,33.36
+All35,EVS,43,EARS,0,35,1,4,35,1,no_possible_gain,1,35,1,17.32
+All35,EVS,44,EARS,0,35,5,24,35,5,no_possible_gain,5,35,5,29.94
+All35,EVS,45,EARS,0,70,1,8,8,6,no_possible_gain,6,30,6,31.17
+All35,EVS,46,EARS,0,35,3,30,35,3,no_possible_gain,3,35,3,26.91
+All35,EVS,47,EARS,0,35,8,22,35,8,no_possible_gain,8,35,8,32.16
+All35,EVS,48,EARS,0,35,4,22,35,4,no_possible_gain,4,35,4,28.51
+All35,EVS,49,EARS,0,35,1,7,6,6,no_possible_gain,6,15,6,16.85
+All35,EVS,50,EARS,0,35,5,31,35,5,no_possible_gain,5,35,5,30.21
+All35,EVS,51,EARS,0,35,6,31,35,6,no_possible_gain,6,35,6,30.66
+All35,EVS,52,EARS,1,35,28,29,29,29,proved,29,29,29,29.96
+All35,EVS,53,EARS,0,35,5,31,35,5,no_possible_gain,5,35,5,29.48
+All35,EVS,54,EARS,0,35,7,30,35,7,no_possible_gain,7,35,7,31.66
+All35,EVS,55,EARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.54
+All35,EVS,56,EARS,1,35,27,28,28,28,proved,28,28,28,27.73
+All35,EVS,57,EARS,0,35,4,20,35,4,no_possible_gain,4,35,4,28.71
+All35,EVS,58,EARS,0,35,1,11,11,2,no_possible_gain,2,13,2,15.22
+All35,EVS,59,EARS,0,35,1,18,16,18,loss,18,8,10,15.28
+All35,EVS,60,EARS,0,35,1,23,21,24,loss,24,12,15,18.91
+All35,EVS,61,EARS,0,35,1,23,21,24,loss,24,12,15,17.24
+All35,EVS,62,EARS,0,35,1,5,5,4,no_possible_gain,4,1,4,11.84
+All35,EVS,63,EARS,0,35,10,30,35,10,no_possible_gain,10,35,10,32.74
+All35,EVS,64,EARS,0,35,1,23,17,7,no_possible_gain,7,8,7,18.21
+All35,EVS,65,EARS,0,35,4,16,35,4,no_possible_gain,4,35,4,28.43
+All35,EVS,65.1,EARS,1,35,29,29,29,29,proved,29,29,29,32.07
+All35,EVS,65.2,EARS,0,35,1,4,4,5,loss,5,2,3,8.82
+All35,EVS,66,EARS,1,35,32,35,35,35,proved,35,35,35,33.51
+All35,EVS,67,EARS,0,35,1,11,9,12,loss,12,11,14,16.3
+All35,EVS,68,EARS,0,35,1,20,16,20,loss,20,10,14,17.43
+All35,EVS,69,EARS,0,35,9,24,35,9,no_possible_gain,9,35,9,32.49
+All35,EVS,70,EARS,0,35,4,24,35,4,no_possible_gain,4,35,4,30.03
+All35,EVS,71,EARS,0,35,5,25,35,5,no_possible_gain,5,35,5,29.71
+All35,EVS,72,EARS,0,35,1,25,21,26,loss,26,6,11,17.16
+All35,EVS,73,EARS,0,35,1,7,5,13,loss,13,8,16,11.08
+All35,EVS,74,EARS,0,35,3,22,35,3,no_possible_gain,3,35,3,26.07
+All35,EVS,75,EARS,1,35,27,28,28,28,proved,28,28,28,29.23
+All35,EVS,76,EARS,1,35,24,24,24,24,proved,24,24,24,24.19
+All35,EVS,77,EARS,0,35,1,21,19,21,loss,21,8,10,17.29
+All35,EVS,78,EARS,0,35,7,30,35,7,no_possible_gain,7,35,7,31.29
+All35,EVS,79,EARS,1,35,28,34,34,34,proved,34,34,34,31.66
+All35,EVS,80,EARS,0,35,5,16,35,5,no_possible_gain,5,35,5,29.3
+All35,EVS,81,EARS,0,70,1,9,8,5,no_possible_gain,5,2,5,17.43
+All35,EVS,82,EARS,0,35,1,22,28,7,no_possible_gain,7,8,7,16.77
+All35,EVS,83,EARS,0,35,1,30,29,30,loss,30,5,6,16.88
+All35,EVS,84,EARS,0,35,1,11,9,5,no_possible_gain,5,6,5,11.76
+All35,EVS,85,EARS,0,35,1,29,28,29,loss,29,7,8,15.86
+All35,EVS,86,EARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,1,MASTER,0,35,1,22,35,1,no_possible_gain,1,35,1,18.11
+All35,EVS,1.1,MASTER,1,35,33,34,34,34,proved,34,34,34,33.29
+All35,EVS,1.2,MASTER,0,35,3,11,35,3,no_possible_gain,3,35,3,26.25
+All35,EVS,1.3,MASTER,0,35,3,22,35,3,no_possible_gain,3,35,3,27
+All35,EVS,2,MASTER,1,35,33,34,34,34,proved,34,34,34,34.12
+All35,EVS,3,MASTER,1,35,33,33,33,33,proved,33,33,33,34.03
+All35,EVS,4,MASTER,0,35,1,23,20,23,loss,23,3,6,17.55
+All35,EVS,4.1,MASTER,1,35,34,35,35,35,proved,35,35,35,34.55
+All35,EVS,4.2,MASTER,1,35,34,35,35,35,proved,35,35,35,34.53
+All35,EVS,5,MASTER,1,105,69,69,69,69,proved,69,69,69,70.05
+All35,EVS,6,MASTER,0,35,1,5,5,1,no_possible_gain,1,1,1,8.9
+All35,EVS,7,MASTER,0,35,1,6,6,8,loss,8,2,4,10.46
+All35,EVS,8,MASTER,0,70,1,28,24,30,loss,30,12,18,29.97
+All35,EVS,9,MASTER,1,35,35,35,35,35,proved,35,35,35,35
+All35,EVS,10,MASTER,0,280,1,101,93,101,loss,101,109,117,123.6
+All35,EVS,11,MASTER,0,70,1,28,26,28,loss,28,34,36,33.92
+All35,EVS,12,MASTER,0,35,1,11,35,1,no_possible_gain,1,35,1,17.69
+All35,EVS,13,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,14,MASTER,0,35,4,30,35,4,no_possible_gain,4,35,4,29.83
+All35,EVS,15,MASTER,1,35,32,33,33,33,proved,33,33,33,32.67
+All35,EVS,16,MASTER,0,35,4,30,35,4,no_possible_gain,4,35,4,28.75
+All35,EVS,16.1,MASTER,0,35,1,10,9,10,loss,10,10,11,17.51
+All35,EVS,16.2,MASTER,1,35,34,35,35,35,proved,35,35,35,34.58
+All35,EVS,17,MASTER,0,35,2,30,35,2,no_possible_gain,2,35,2,25.39
+All35,EVS,17.1,MASTER,0,70,1,21,18,23,loss,23,26,31,36.25
+All35,EVS,17.2,MASTER,1,35,32,32,32,32,proved,32,32,32,32.15
+All35,EVS,18,MASTER,0,35,1,24,35,1,no_possible_gain,1,35,1,18.55
+All35,EVS,19,MASTER,0,35,1,9,8,9,loss,9,25,26,15.84
+All35,EVS,19.1,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,19.2,MASTER,1,35,30,30,30,30,proved,30,30,30,30.21
+All35,EVS,20,MASTER,1,35,31,33,33,33,proved,33,33,33,33.37
+All35,EVS,20.1,MASTER,1,35,26,32,32,32,proved,32,32,32,30.32
+All35,EVS,21,MASTER,0,35,4,31,35,4,no_possible_gain,4,35,4,29.35
+All35,EVS,22,MASTER,1,35,31,33,33,33,proved,33,33,33,32.9
+All35,EVS,22.1,MASTER,0,35,1,24,17,24,loss,24,3,10,16.14
+All35,EVS,23,MASTER,1,70,58,58,58,58,proved,58,58,58,58.43
+All35,EVS,24,MASTER,1,35,33,35,35,35,proved,35,35,35,33.97
+All35,EVS,25,MASTER,1,35,33,33,33,33,proved,33,33,33,34.05
+All35,EVS,25.1,MASTER,1,35,33,34,34,34,proved,34,34,34,34.06
+All35,EVS,25.2,MASTER,0,35,1,27,26,27,loss,27,29,30,14.92
+All35,EVS,26,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,27,MASTER,0,35,1,11,35,1,no_possible_gain,1,35,1,15.54
+All35,EVS,27.1,MASTER,1,35,31,32,32,32,proved,32,32,32,32.12
+All35,EVS,28,MASTER,0,105,1,8,8,15,loss,15,26,33,26.57
+All35,EVS,28.1,MASTER,1,175,155,162,162,162,proved,162,162,162,157.23
+All35,EVS,28.2,MASTER,1,35,31,34,34,34,proved,34,34,34,32.03
+All35,EVS,29,MASTER,1,35,33,33,33,33,proved,33,33,33,33.32
+All35,EVS,30,MASTER,0,35,1,13,35,1,no_possible_gain,1,35,1,17.56
+All35,EVS,30.1,MASTER,1,35,33,33,33,33,proved,33,33,33,33
+All35,EVS,30.2,MASTER,1,35,34,35,35,35,proved,35,35,35,34.43
+All35,EVS,31,MASTER,0,35,2,11,35,2,no_possible_gain,2,35,2,25.21
+All35,EVS,32,MASTER,1,35,31,31,31,31,proved,31,31,31,31
+All35,EVS,33,MASTER,1,35,30,32,32,32,proved,32,32,32,31.5
+All35,EVS,34,MASTER,1,35,27,27,27,27,proved,27,27,27,27.45
+All35,EVS,35,MASTER,1,35,26,26,26,26,proved,26,26,26,26.74
+All35,EVS,36,MASTER,1,35,30,30,30,30,proved,30,30,30,30.17
+All35,EVS,37,MASTER,1,35,35,35,35,35,proved,35,35,35,35
+All35,EVS,38,MASTER,1,35,31,34,34,34,proved,34,34,34,32.96
+All35,EVS,39,MASTER,0,35,1,5,4,5,loss,5,1,2,10.93
+All35,EVS,40,MASTER,1,35,33,33,33,33,proved,33,33,33,33
+All35,EVS,40.1,MASTER,1,35,32,35,35,35,proved,35,35,35,33.55
+All35,EVS,41,MASTER,0,35,2,20,35,2,no_possible_gain,2,35,2,24.78
+All35,EVS,42,MASTER,1,35,33,35,35,35,proved,35,35,35,34.09
+All35,EVS,43,MASTER,0,35,1,4,35,1,no_possible_gain,1,35,1,17.44
+All35,EVS,44,MASTER,1,35,31,33,33,33,proved,33,33,33,32.99
+All35,EVS,45,MASTER,0,70,1,8,8,13,loss,13,30,35,31.84
+All35,EVS,46,MASTER,1,35,33,33,33,33,proved,33,33,33,33.94
+All35,EVS,47,MASTER,1,35,28,28,28,28,proved,28,28,28,28.3
+All35,EVS,48,MASTER,1,35,32,35,35,35,proved,35,35,35,33.41
+All35,EVS,49,MASTER,1,35,30,30,30,30,proved,30,30,30,30.12
+All35,EVS,50,MASTER,0,35,5,31,35,5,no_possible_gain,5,35,5,28.77
+All35,EVS,51,MASTER,1,35,30,30,30,30,proved,30,30,30,31.4
+All35,EVS,52,MASTER,1,35,28,29,29,29,proved,29,29,29,30.16
+All35,EVS,53,MASTER,1,35,31,33,33,33,proved,33,33,33,33
+All35,EVS,54,MASTER,1,70,58,62,62,62,proved,62,62,62,61.06
+All35,EVS,55,MASTER,0,35,3,11,35,3,no_possible_gain,3,35,3,26.53
+All35,EVS,56,MASTER,1,35,27,28,28,28,proved,28,28,28,27.39
+All35,EVS,57,MASTER,1,105,96,99,99,99,proved,99,99,99,97.6
+All35,EVS,58,MASTER,1,35,34,34,34,34,proved,34,34,34,34
+All35,EVS,59,MASTER,0,35,1,5,4,5,loss,5,7,8,9.69
+All35,EVS,60,MASTER,0,35,1,22,21,22,loss,22,12,13,16.05
+All35,EVS,61,MASTER,0,35,1,6,6,7,loss,7,2,3,9.03
+All35,EVS,62,MASTER,0,35,1,22,19,22,loss,22,10,13,17.55
+All35,EVS,63,MASTER,0,35,1,14,12,14,loss,14,9,11,14.22
+All35,EVS,64,MASTER,0,35,1,11,9,11,loss,11,8,10,11.38
+All35,EVS,65,MASTER,1,35,32,32,32,32,proved,32,32,32,32
+All35,EVS,65.1,MASTER,1,35,29,29,29,29,proved,29,29,29,30.02
+All35,EVS,65.2,MASTER,0,35,1,4,4,5,loss,5,18,19,17.58
+All35,EVS,66,MASTER,1,35,32,35,35,35,proved,35,35,35,33.51
+All35,EVS,67,MASTER,0,35,1,11,9,12,loss,12,11,14,18.29
+All35,EVS,68,MASTER,0,35,1,13,10,13,loss,13,10,13,8.03
+All35,EVS,69,MASTER,0,35,1,17,15,17,loss,17,8,10,13.85
+All35,EVS,70,MASTER,1,70,64,66,66,66,proved,66,66,66,65.49
+All35,EVS,71,MASTER,1,70,62,62,62,62,proved,62,62,62,63.45
+All35,EVS,72,MASTER,1,70,62,62,62,62,proved,62,62,62,62.19
+All35,EVS,73,MASTER,0,35,1,16,14,16,loss,16,8,10,11.33
+All35,EVS,74,MASTER,0,35,1,22,20,3,no_possible_gain,3,6,3,11.63
+All35,EVS,75,MASTER,1,175,135,135,135,135,proved,135,135,135,138.26
+All35,EVS,76,MASTER,1,35,24,24,24,24,proved,24,24,24,24.42
+All35,EVS,77,MASTER,0,35,1,20,19,20,loss,20,8,9,15.77
+All35,EVS,78,MASTER,1,35,29,30,30,30,proved,30,30,30,30.7
+All35,EVS,79,MASTER,1,35,28,28,28,28,proved,28,28,28,28.25
+All35,EVS,80,MASTER,1,35,31,31,31,31,proved,31,31,31,31.5
+All35,EVS,81,MASTER,1,70,62,62,62,62,proved,62,62,62,62.22
+All35,EVS,82,MASTER,0,70,1,11,9,11,loss,11,3,5,20.14
+All35,EVS,83,MASTER,0,70,1,11,9,11,loss,11,13,15,33.46
+All35,EVS,84,MASTER,0,35,1,23,20,5,no_possible_gain,5,9,5,19.1
+All35,EVS,85,MASTER,0,35,1,6,5,6,loss,6,2,3,10
+All35,EVS,86,MASTER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,1,advEARS,0,35,1,33,32,33,loss,33,8,9,10.97
+All35,EVS,1.1,advEARS,1,70,66,69,69,69,proved,69,69,69,67.84
+All35,EVS,1.2,advEARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.72
+All35,EVS,1.3,advEARS,0,35,3,22,35,3,no_possible_gain,3,35,3,27.14
+All35,EVS,2,advEARS,0,35,3,31,35,3,no_possible_gain,3,35,3,26.99
+All35,EVS,3,advEARS,0,35,1,30,30,3,no_possible_gain,3,8,3,10.76
+All35,EVS,4,advEARS,0,35,1,22,29,4,no_possible_gain,4,7,4,11.4
+All35,EVS,4.1,advEARS,0,35,1,34,33,34,loss,34,8,9,18.45
+All35,EVS,4.2,advEARS,0,35,1,34,33,34,loss,34,8,9,17.53
+All35,EVS,5,advEARS,0,35,1,26,21,26,loss,26,6,11,14.91
+All35,EVS,6,advEARS,0,35,1,20,31,1,no_possible_gain,1,8,1,7.67
+All35,EVS,7,advEARS,1,35,32,33,33,33,proved,33,33,33,32.25
+All35,EVS,8,advEARS,0,35,6,32,35,6,no_possible_gain,6,35,6,31.22
+All35,EVS,9,advEARS,0,35,1,11,35,1,no_possible_gain,1,35,1,17.58
+All35,EVS,10,advEARS,0,35,8,32,35,8,no_possible_gain,8,35,8,31.61
+All35,EVS,11,advEARS,0,35,5,13,35,5,no_possible_gain,5,35,5,30.65
+All35,EVS,12,advEARS,0,35,1,11,35,1,no_possible_gain,1,35,1,18.25
+All35,EVS,13,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,14,advEARS,0,35,4,30,35,4,no_possible_gain,4,35,4,29.26
+All35,EVS,15,advEARS,0,35,1,22,28,4,no_possible_gain,4,8,4,11.55
+All35,EVS,16,advEARS,0,35,1,32,29,32,loss,32,5,8,7.97
+All35,EVS,16.1,advEARS,0,35,1,6,5,6,loss,6,5,6,8.39
+All35,EVS,16.2,advEARS,1,35,34,34,34,34,proved,34,34,34,34
+All35,EVS,17,advEARS,0,35,1,30,31,2,no_possible_gain,2,8,2,10.42
+All35,EVS,17.1,advEARS,1,35,33,33,33,33,proved,33,33,33,33.89
+All35,EVS,17.2,advEARS,0,35,1,30,29,30,loss,30,5,6,11.13
+All35,EVS,18,advEARS,0,35,1,24,32,1,no_possible_gain,1,7,1,8.32
+All35,EVS,19,advEARS,0,35,1,32,29,4,no_possible_gain,4,8,4,12.58
+All35,EVS,19.1,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,19.2,advEARS,0,35,1,28,27,28,loss,28,5,6,12.53
+All35,EVS,20,advEARS,0,35,1,29,28,29,loss,29,7,8,11.3
+All35,EVS,20.1,advEARS,0,35,1,29,22,29,loss,29,7,14,16.55
+All35,EVS,21,advEARS,0,35,1,31,31,4,no_possible_gain,4,8,4,15.91
+All35,EVS,22,advEARS,0,35,1,30,28,5,no_possible_gain,5,7,5,12.23
+All35,EVS,22.1,advEARS,0,35,1,24,17,24,loss,24,3,10,17.94
+All35,EVS,23,advEARS,0,35,1,29,28,29,loss,29,5,6,16.49
+All35,EVS,24,advEARS,0,35,1,22,32,3,no_possible_gain,3,8,3,16.99
+All35,EVS,25,advEARS,0,35,1,30,32,3,no_possible_gain,3,8,3,15.86
+All35,EVS,25.1,advEARS,0,35,1,32,30,32,loss,32,8,10,11.98
+All35,EVS,25.2,advEARS,0,35,5,24,35,5,no_possible_gain,5,35,5,30.8
+All35,EVS,26,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,27,advEARS,0,35,1,11,32,1,no_possible_gain,1,8,1,8.39
+All35,EVS,27.1,advEARS,0,35,1,18,15,5,no_possible_gain,5,12,5,15.74
+All35,EVS,28,advEARS,0,70,1,6,6,12,loss,12,2,8,20.06
+All35,EVS,28.1,advEARS,0,35,5,32,35,5,no_possible_gain,5,35,5,30.69
+All35,EVS,28.2,advEARS,0,35,5,21,35,5,no_possible_gain,5,35,5,30.09
+All35,EVS,29,advEARS,0,35,1,31,30,31,loss,31,8,9,10.84
+All35,EVS,30,advEARS,0,35,1,13,32,1,no_possible_gain,1,8,1,8.62
+All35,EVS,30.1,advEARS,1,35,33,33,33,33,proved,33,33,33,33
+All35,EVS,30.2,advEARS,0,35,2,22,35,2,no_possible_gain,2,35,2,24.1
+All35,EVS,31,advEARS,0,35,2,11,35,2,no_possible_gain,2,35,2,24.47
+All35,EVS,32,advEARS,1,35,31,31,31,31,proved,31,31,31,31
+All35,EVS,33,advEARS,1,35,30,31,31,31,proved,31,31,31,30.74
+All35,EVS,34,advEARS,1,35,27,27,27,27,proved,27,27,27,27.67
+All35,EVS,35,advEARS,1,70,52,52,52,52,proved,52,52,52,54.82
+All35,EVS,36,advEARS,1,35,30,35,35,35,proved,35,35,35,32.54
+All35,EVS,37,advEARS,0,35,1,11,32,1,no_possible_gain,1,8,1,8.84
+All35,EVS,38,advEARS,0,35,1,24,28,5,no_possible_gain,5,6,5,11.35
+All35,EVS,39,advEARS,0,35,1,5,4,5,loss,5,1,2,11.81
+All35,EVS,40,advEARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.14
+All35,EVS,40.1,advEARS,1,35,32,35,35,35,proved,35,35,35,33.43
+All35,EVS,41,advEARS,0,35,2,20,35,2,no_possible_gain,2,35,2,24.02
+All35,EVS,42,advEARS,1,35,33,33,33,33,proved,33,33,33,33.29
+All35,EVS,43,advEARS,0,35,1,4,35,1,no_possible_gain,1,35,1,18.96
+All35,EVS,44,advEARS,0,35,5,24,35,5,no_possible_gain,5,35,5,30.12
+All35,EVS,45,advEARS,0,70,1,57,55,57,loss,57,15,17,22.26
+All35,EVS,46,advEARS,1,35,33,33,33,33,proved,33,33,33,34.05
+All35,EVS,47,advEARS,1,35,28,29,29,29,proved,29,29,29,28.77
+All35,EVS,48,advEARS,0,35,1,22,29,4,no_possible_gain,4,7,4,11.9
+All35,EVS,49,advEARS,0,35,1,28,27,28,loss,28,6,7,11.17
+All35,EVS,50,advEARS,0,35,1,31,28,5,no_possible_gain,5,8,5,13.27
+All35,EVS,51,advEARS,0,35,6,31,35,6,no_possible_gain,6,35,6,30.09
+All35,EVS,52,advEARS,0,35,8,26,35,8,no_possible_gain,8,35,8,32.28
+All35,EVS,53,advEARS,0,35,1,31,30,5,no_possible_gain,5,8,5,14.87
+All35,EVS,54,advEARS,0,35,1,30,25,7,no_possible_gain,7,8,7,17.01
+All35,EVS,55,advEARS,0,35,3,11,35,3,no_possible_gain,3,35,3,27.09
+All35,EVS,56,advEARS,1,35,27,29,29,29,proved,29,29,29,27.87
+All35,EVS,57,advEARS,0,35,1,20,28,4,no_possible_gain,4,9,4,16.35
+All35,EVS,58,advEARS,1,35,34,34,34,34,proved,34,34,34,34
+All35,EVS,59,advEARS,0,70,1,9,7,9,loss,9,13,15,18.81
+All35,EVS,60,advEARS,0,35,1,22,21,22,loss,22,12,13,18.59
+All35,EVS,61,advEARS,0,35,1,22,21,22,loss,22,12,13,15.93
+All35,EVS,62,advEARS,0,35,1,22,19,22,loss,22,10,13,19.74
+All35,EVS,63,advEARS,1,35,26,26,26,26,proved,26,26,26,27.01
+All35,EVS,64,advEARS,0,35,1,18,17,18,loss,18,8,9,15.12
+All35,EVS,65,advEARS,1,35,32,32,32,32,proved,32,32,32,32
+All35,EVS,65.1,advEARS,1,35,29,31,31,31,proved,31,31,31,32.2
+All35,EVS,65.2,advEARS,0,35,1,4,4,5,loss,5,1,2,7.81
+All35,EVS,66,advEARS,1,35,32,35,35,35,proved,35,35,35,33.46
+All35,EVS,67,advEARS,0,35,1,11,9,12,loss,12,11,14,19.14
+All35,EVS,68,advEARS,0,35,1,15,12,16,loss,16,10,14,11.3
+All35,EVS,69,advEARS,0,35,1,17,15,17,loss,17,8,10,15.28
+All35,EVS,70,advEARS,0,35,4,24,35,4,no_possible_gain,4,35,4,28.99
+All35,EVS,71,advEARS,0,35,1,23,19,5,no_possible_gain,5,9,5,15.97
+All35,EVS,72,advEARS,0,35,1,25,21,25,loss,25,6,10,11.16
+All35,EVS,73,advEARS,0,70,1,31,28,31,loss,31,15,18,22.16
+All35,EVS,74,advEARS,0,35,3,22,35,3,no_possible_gain,3,35,3,28.25
+All35,EVS,75,advEARS,1,35,27,27,27,27,proved,27,27,27,28.57
+All35,EVS,76,advEARS,1,35,24,24,24,24,proved,24,24,24,24.42
+All35,EVS,77,advEARS,0,35,1,20,19,20,loss,20,8,9,16.79
+All35,EVS,78,advEARS,0,35,1,5,4,6,loss,6,1,3,11.45
+All35,EVS,79,advEARS,0,35,1,5,4,8,loss,8,1,5,15.1
+All35,EVS,80,advEARS,0,35,1,5,4,8,loss,8,1,5,17.33
+All35,EVS,81,advEARS,0,70,1,58,56,58,loss,58,14,16,22.5
+All35,EVS,82,advEARS,0,35,1,29,25,29,loss,29,8,12,11.88
+All35,EVS,83,advEARS,1,70,60,60,60,60,proved,60,60,60,60.74
+All35,EVS,84,advEARS,0,35,1,23,20,5,no_possible_gain,5,9,5,17.86
+All35,EVS,85,advEARS,0,35,1,6,5,6,loss,6,2,3,10.53
+All35,EVS,86,advEARS,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,1,boilerplates (DODT),0,35,1,16,16,17,loss,17,7,8,11.64
+All35,EVS,1.1,boilerplates (DODT),1,35,33,34,34,34,proved,34,34,34,33.32
+All35,EVS,1.2,boilerplates (DODT),0,35,3,11,35,3,no_possible_gain,3,35,3,26.31
+All35,EVS,1.3,boilerplates (DODT),1,35,33,34,34,34,proved,34,34,34,33.3
+All35,EVS,2,boilerplates (DODT),0,35,3,31,35,3,no_possible_gain,3,35,3,27.21
+All35,EVS,3,boilerplates (DODT),0,35,1,16,14,3,no_possible_gain,3,7,3,10.53
+All35,EVS,4,boilerplates (DODT),0,35,1,16,13,17,loss,17,6,10,7.93
+All35,EVS,4.1,boilerplates (DODT),0,35,2,18,35,2,no_possible_gain,2,35,2,24.39
+All35,EVS,4.2,boilerplates (DODT),0,35,2,18,35,2,no_possible_gain,2,35,2,24.32
+All35,EVS,5,boilerplates (DODT),0,35,1,13,12,13,loss,13,5,6,12.05
+All35,EVS,6,boilerplates (DODT),0,35,1,16,16,1,no_possible_gain,1,7,1,6.64
+All35,EVS,7,boilerplates (DODT),1,35,32,33,33,33,proved,33,33,33,32.21
+All35,EVS,8,boilerplates (DODT),0,35,6,32,35,6,no_possible_gain,6,35,6,30.96
+All35,EVS,9,boilerplates (DODT),0,35,1,4,4,1,no_possible_gain,1,13,1,8.56
+All35,EVS,10,boilerplates (DODT),0,35,1,13,12,13,loss,13,14,15,15.04
+All35,EVS,11,boilerplates (DODT),0,35,1,14,13,14,loss,14,17,18,17.77
+All35,EVS,12,boilerplates (DODT),0,35,1,11,35,1,no_possible_gain,1,35,1,16.57
+All35,EVS,13,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,14,boilerplates (DODT),0,35,4,30,35,4,no_possible_gain,4,35,4,28.23
+All35,EVS,15,boilerplates (DODT),0,70,1,30,29,35,loss,35,13,19,19.31
+All35,EVS,16,boilerplates (DODT),0,35,1,16,14,17,loss,17,4,7,13.08
+All35,EVS,16.1,boilerplates (DODT),0,35,1,10,9,10,loss,10,4,5,8.01
+All35,EVS,16.2,boilerplates (DODT),1,35,34,35,35,35,proved,35,35,35,34.55
+All35,EVS,17,boilerplates (DODT),0,35,1,16,15,2,no_possible_gain,2,7,2,10.56
+All35,EVS,17.1,boilerplates (DODT),0,70,1,12,10,12,loss,12,4,6,23.44
+All35,EVS,17.2,boilerplates (DODT),0,35,1,14,13,14,loss,14,4,5,11.25
+All35,EVS,18,boilerplates (DODT),0,35,1,16,16,1,no_possible_gain,1,6,1,8.68
+All35,EVS,19,boilerplates (DODT),0,70,1,30,27,32,loss,32,13,18,35.53
+All35,EVS,19.1,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,19.2,boilerplates (DODT),1,35,30,30,30,30,proved,30,30,30,30.34
+All35,EVS,20,boilerplates (DODT),0,35,1,16,15,18,loss,18,6,9,11.08
+All35,EVS,20.1,boilerplates (DODT),0,35,1,29,22,29,loss,29,7,14,15.95
+All35,EVS,21,boilerplates (DODT),0,35,1,16,14,4,no_possible_gain,4,7,4,12.55
+All35,EVS,22,boilerplates (DODT),0,35,1,16,15,18,loss,18,6,9,11.84
+All35,EVS,22.1,boilerplates (DODT),0,35,1,24,17,24,loss,24,3,10,16.12
+All35,EVS,23,boilerplates (DODT),1,35,29,29,29,29,proved,29,29,29,29.64
+All35,EVS,24,boilerplates (DODT),0,35,1,16,15,18,loss,18,7,10,12.62
+All35,EVS,25,boilerplates (DODT),0,35,1,16,14,3,no_possible_gain,3,7,3,10.84
+All35,EVS,25.1,boilerplates (DODT),0,35,1,11,32,3,no_possible_gain,3,8,3,16.43
+All35,EVS,25.2,boilerplates (DODT),0,35,1,6,5,6,loss,6,8,9,11.33
+All35,EVS,26,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,27,boilerplates (DODT),0,35,1,11,15,1,no_possible_gain,1,7,1,9.81
+All35,EVS,27.1,boilerplates (DODT),1,35,31,31,31,31,proved,31,31,31,31.2
+All35,EVS,28,boilerplates (DODT),0,70,1,6,6,12,loss,12,20,26,28.3
+All35,EVS,28.1,boilerplates (DODT),0,35,5,32,35,5,no_possible_gain,5,35,5,29.38
+All35,EVS,28.2,boilerplates (DODT),0,35,5,21,35,5,no_possible_gain,5,35,5,30.32
+All35,EVS,29,boilerplates (DODT),0,35,1,16,15,16,loss,16,7,8,11.59
+All35,EVS,30,boilerplates (DODT),0,35,1,7,7,1,no_possible_gain,1,2,1,6.81
+All35,EVS,30.1,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,33
+All35,EVS,30.2,boilerplates (DODT),0,35,2,22,35,2,no_possible_gain,2,35,2,25.58
+All35,EVS,31,boilerplates (DODT),0,35,2,11,35,2,no_possible_gain,2,35,2,22.92
+All35,EVS,32,boilerplates (DODT),1,35,31,31,31,31,proved,31,31,31,31
+All35,EVS,33,boilerplates (DODT),0,35,1,5,4,7,loss,7,1,4,10.14
+All35,EVS,34,boilerplates (DODT),0,35,9,32,35,9,no_possible_gain,9,35,9,32.29
+All35,EVS,35,boilerplates (DODT),0,35,1,14,13,14,loss,14,13,14,8.75
+All35,EVS,36,boilerplates (DODT),1,35,30,30,30,30,proved,30,30,30,30.78
+All35,EVS,37,boilerplates (DODT),0,35,1,11,15,1,no_possible_gain,1,7,1,8.99
+All35,EVS,38,boilerplates (DODT),0,35,1,16,12,5,no_possible_gain,5,5,5,17.99
+All35,EVS,39,boilerplates (DODT),0,35,1,5,4,5,loss,5,1,2,12.24
+All35,EVS,40,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,33.36
+All35,EVS,40.1,boilerplates (DODT),1,35,32,35,35,35,proved,35,35,35,33.59
+All35,EVS,41,boilerplates (DODT),0,35,2,20,35,2,no_possible_gain,2,35,2,25.19
+All35,EVS,42,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,33.37
+All35,EVS,43,boilerplates (DODT),0,35,1,4,35,1,no_possible_gain,1,35,1,16.44
+All35,EVS,44,boilerplates (DODT),1,35,31,31,31,31,proved,31,31,31,31.46
+All35,EVS,45,boilerplates (DODT),0,70,1,10,10,12,loss,12,2,4,13.35
+All35,EVS,46,boilerplates (DODT),1,35,33,33,33,33,proved,33,33,33,34.06
+All35,EVS,47,boilerplates (DODT),1,35,28,28,28,28,proved,28,28,28,28.14
+All35,EVS,48,boilerplates (DODT),0,35,1,16,13,4,no_possible_gain,4,6,4,11.75
+All35,EVS,49,boilerplates (DODT),0,35,1,14,13,14,loss,14,5,6,10.73
+All35,EVS,50,boilerplates (DODT),0,35,1,16,13,5,no_possible_gain,5,7,5,17.33
+All35,EVS,51,boilerplates (DODT),0,35,1,18,15,19,loss,19,17,21,17.14
+All35,EVS,52,boilerplates (DODT),1,35,28,34,34,34,proved,34,34,34,30.09
+All35,EVS,53,boilerplates (DODT),0,35,1,16,13,5,no_possible_gain,5,7,5,9.78
+All35,EVS,54,boilerplates (DODT),0,35,1,30,25,7,no_possible_gain,7,8,7,16.42
+All35,EVS,55,boilerplates (DODT),0,35,3,11,35,3,no_possible_gain,3,35,3,26.78
+All35,EVS,56,boilerplates (DODT),0,35,9,32,35,9,no_possible_gain,9,35,9,32.87
+All35,EVS,57,boilerplates (DODT),0,35,4,20,35,4,no_possible_gain,4,35,4,29.38
+All35,EVS,58,boilerplates (DODT),1,35,34,34,34,34,proved,34,34,34,34
+All35,EVS,59,boilerplates (DODT),0,35,1,18,16,18,loss,18,8,10,13.18
+All35,EVS,60,boilerplates (DODT),0,35,1,4,4,5,loss,5,12,13,11.34
+All35,EVS,61,boilerplates (DODT),0,35,1,4,4,5,loss,5,12,13,11.53
+All35,EVS,62,boilerplates (DODT),0,35,1,4,4,7,loss,7,5,8,8.56
+All35,EVS,63,boilerplates (DODT),0,35,1,13,12,13,loss,13,3,4,9.77
+All35,EVS,64,boilerplates (DODT),0,35,1,18,17,18,loss,18,8,9,15.97
+All35,EVS,65,boilerplates (DODT),1,35,32,32,32,32,proved,32,32,32,32
+All35,EVS,65.1,boilerplates (DODT),0,35,1,12,11,12,loss,12,5,6,9.95
+All35,EVS,65.2,boilerplates (DODT),0,35,1,4,4,5,loss,5,1,2,7.87
+All35,EVS,66,boilerplates (DODT),1,35,32,32,32,32,proved,32,32,32,32.25
+All35,EVS,67,boilerplates (DODT),0,35,1,10,9,10,loss,10,11,12,18.08
+All35,EVS,68,boilerplates (DODT),0,35,1,13,12,13,loss,13,10,11,11.03
+All35,EVS,69,boilerplates (DODT),1,35,27,28,28,28,proved,28,28,28,27.87
+All35,EVS,70,boilerplates (DODT),0,35,4,24,35,4,no_possible_gain,4,35,4,28.38
+All35,EVS,71,boilerplates (DODT),0,35,1,23,19,5,no_possible_gain,5,8,5,11.56
+All35,EVS,72,boilerplates (DODT),0,35,1,22,21,22,loss,22,6,7,12.06
+All35,EVS,73,boilerplates (DODT),0,35,1,19,17,19,loss,19,8,10,15.17
+All35,EVS,74,boilerplates (DODT),0,35,3,22,35,3,no_possible_gain,3,35,3,26.69
+All35,EVS,75,boilerplates (DODT),1,35,27,27,27,27,proved,27,27,27,27.81
+All35,EVS,76,boilerplates (DODT),0,35,1,16,15,16,loss,16,7,8,13.47
+All35,EVS,77,boilerplates (DODT),0,35,1,20,19,20,loss,20,8,9,16.76
+All35,EVS,78,boilerplates (DODT),1,35,29,30,30,30,proved,30,30,30,30.68
+All35,EVS,79,boilerplates (DODT),1,35,28,28,28,28,proved,28,28,28,28.48
+All35,EVS,80,boilerplates (DODT),1,35,31,31,31,31,proved,31,31,31,31.57
+All35,EVS,81,boilerplates (DODT),0,70,1,18,16,18,loss,18,32,34,22.38
+All35,EVS,82,boilerplates (DODT),0,35,1,27,25,27,loss,27,10,12,14.08
+All35,EVS,83,boilerplates (DODT),1,70,60,64,64,64,proved,64,64,64,61.21
+All35,EVS,84,boilerplates (DODT),0,35,1,5,5,5,no_possible_gain,5,1,5,17.85
+All35,EVS,85,boilerplates (DODT),1,35,29,29,29,29,proved,29,29,29,29
+All35,EVS,86,boilerplates (DODT),0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,1,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.31
+All35,EVS,1.1,SPIDER,0,35,1,1,1,3,loss,3,3,5,10.84
+All35,EVS,1.2,SPIDER,0,35,1,1,1,3,no_possible_gain,3,2,3,17.81
+All35,EVS,1.3,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,17.94
+All35,EVS,2,SPIDER,0,35,1,1,1,4,loss,4,3,6,8.54
+All35,EVS,3,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,7.36
+All35,EVS,4,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,11.15
+All35,EVS,4.1,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,5.69
+All35,EVS,4.2,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,5.95
+All35,EVS,5,SPIDER,0,35,1,1,1,4,loss,4,2,5,13.81
+All35,EVS,6,SPIDER,0,35,1,1,1,1,no_possible_gain,1,1,1,4.65
+All35,EVS,7,SPIDER,0,35,1,1,1,3,loss,3,2,4,6.08
+All35,EVS,8,SPIDER,0,35,1,1,1,6,no_possible_gain,6,2,6,8.69
+All35,EVS,9,SPIDER,0,35,1,1,1,2,loss,2,3,4,5.84
+All35,EVS,10,SPIDER,0,35,1,1,1,3,loss,3,1,3,5.78
+All35,EVS,11,SPIDER,0,35,1,1,1,3,loss,3,1,3,5.5
+All35,EVS,12,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,7.5
+All35,EVS,13,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,14,SPIDER,0,35,1,1,1,4,no_possible_gain,4,3,4,9.48
+All35,EVS,15,SPIDER,0,70,1,1,1,7,loss,7,5,11,12.65
+All35,EVS,16,SPIDER,0,35,1,1,1,5,loss,5,1,5,7.15
+All35,EVS,16.1,SPIDER,0,35,1,1,1,2,loss,2,1,2,10.83
+All35,EVS,16.2,SPIDER,0,35,1,1,1,2,loss,2,3,4,5.87
+All35,EVS,17,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,7.37
+All35,EVS,17.1,SPIDER,0,70,1,1,1,3,loss,3,4,6,9.62
+All35,EVS,17.2,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.36
+All35,EVS,18,SPIDER,0,35,1,1,1,1,no_possible_gain,1,2,1,5.2
+All35,EVS,19,SPIDER,0,70,1,1,1,6,loss,6,5,10,24.4
+All35,EVS,19.1,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,19.2,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.21
+All35,EVS,20,SPIDER,0,35,1,1,1,5,no_possible_gain,5,3,5,12.11
+All35,EVS,20.1,SPIDER,0,35,1,1,1,5,loss,5,2,6,11.49
+All35,EVS,21,SPIDER,0,35,1,1,1,4,no_possible_gain,4,3,4,6.8
+All35,EVS,22,SPIDER,0,35,1,1,1,5,no_possible_gain,5,3,5,8.27
+All35,EVS,22.1,SPIDER,0,35,1,1,1,5,loss,5,2,6,10.68
+All35,EVS,23,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.57
+All35,EVS,24,SPIDER,0,35,1,1,1,4,loss,4,3,6,7.05
+All35,EVS,25,SPIDER,0,35,1,1,1,3,no_possible_gain,3,2,3,7.36
+All35,EVS,25.1,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,7.87
+All35,EVS,25.2,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.77
+All35,EVS,26,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+All35,EVS,27,SPIDER,0,35,1,1,1,1,no_possible_gain,1,2,1,5.57
+All35,EVS,27.1,SPIDER,0,35,1,1,1,3,loss,3,1,3,7.31
+All35,EVS,28,SPIDER,0,70,1,1,1,7,loss,7,3,9,12.31
+All35,EVS,28.1,SPIDER,0,35,1,1,1,5,no_possible_gain,5,2,5,7.25
+All35,EVS,28.2,SPIDER,0,35,1,1,1,5,no_possible_gain,5,2,5,7.49
+All35,EVS,29,SPIDER,0,35,1,1,1,2,loss,2,3,4,10.05
+All35,EVS,30,SPIDER,0,35,1,1,1,2,loss,2,3,4,12.85
+All35,EVS,30.1,SPIDER,0,35,1,1,1,2,loss,2,3,4,6.71
+All35,EVS,30.2,SPIDER,0,35,1,1,1,3,loss,3,3,5,10.17
+All35,EVS,31,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,16.07
+All35,EVS,32,SPIDER,0,35,1,1,1,2,loss,2,3,4,8.32
+All35,EVS,33,SPIDER,0,35,1,1,1,4,loss,4,3,6,8.35
+All35,EVS,34,SPIDER,0,35,1,1,1,2,loss,2,3,4,8.78
+All35,EVS,35,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.35
+All35,EVS,36,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.62
+All35,EVS,37,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,9.98
+All35,EVS,38,SPIDER,0,35,1,1,1,5,loss,5,2,6,7.59
+All35,EVS,39,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.07
+All35,EVS,40,SPIDER,0,35,1,1,1,2,loss,2,1,2,8.73
+All35,EVS,40.1,SPIDER,0,35,1,1,1,5,loss,5,2,6,12.46
+All35,EVS,41,SPIDER,0,35,1,1,1,2,no_possible_gain,2,3,2,13.53
+All35,EVS,42,SPIDER,0,35,1,1,1,2,loss,2,1,2,18.2
+All35,EVS,43,SPIDER,0,35,1,1,1,1,no_possible_gain,1,3,1,12.83
+All35,EVS,44,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.16
+All35,EVS,45,SPIDER,0,70,1,1,1,6,loss,6,5,10,14.89
+All35,EVS,46,SPIDER,0,35,1,1,1,2,loss,2,3,4,10.89
+All35,EVS,47,SPIDER,0,35,1,1,1,2,loss,2,1,2,6.3
+All35,EVS,48,SPIDER,0,35,1,1,1,5,loss,5,2,6,13.09
+All35,EVS,49,SPIDER,0,35,1,1,1,2,loss,2,2,3,11.15
+All35,EVS,50,SPIDER,0,35,1,1,1,5,no_possible_gain,5,3,5,7.02
+All35,EVS,51,SPIDER,0,35,1,1,1,2,loss,2,1,2,9.02
+All35,EVS,52,SPIDER,0,35,1,1,1,3,loss,3,1,3,12.09
+All35,EVS,53,SPIDER,0,35,1,1,1,5,no_possible_gain,5,3,5,7.71
+All35,EVS,54,SPIDER,0,35,1,1,1,7,no_possible_gain,7,2,7,18.03
+All35,EVS,55,SPIDER,0,35,1,1,1,3,no_possible_gain,3,2,3,16.75
+All35,EVS,56,SPIDER,0,35,1,1,1,3,loss,3,2,4,7.9
+All35,EVS,57,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,17.53
+All35,EVS,58,SPIDER,0,35,1,1,1,2,loss,2,3,4,8.35
+All35,EVS,59,SPIDER,0,70,1,1,1,4,loss,4,1,4,11.73
+All35,EVS,60,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.66
+All35,EVS,61,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.2
+All35,EVS,62,SPIDER,0,35,1,1,1,2,loss,2,2,3,5.07
+All35,EVS,63,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.23
+All35,EVS,64,SPIDER,0,35,1,1,1,2,loss,2,1,2,11.22
+All35,EVS,65,SPIDER,0,35,1,1,1,2,loss,2,3,4,12.24
+All35,EVS,65.1,SPIDER,0,35,1,1,1,4,loss,4,1,4,10.84
+All35,EVS,65.2,SPIDER,0,35,1,1,1,2,loss,2,3,4,16.7
+All35,EVS,66,SPIDER,0,35,1,1,1,5,loss,5,1,5,18.07
+All35,EVS,67,SPIDER,0,35,1,1,1,4,loss,4,1,4,11.53
+All35,EVS,68,SPIDER,0,35,1,1,1,5,loss,5,1,5,11.64
+All35,EVS,69,SPIDER,0,35,1,1,1,3,loss,3,1,3,9.87
+All35,EVS,70,SPIDER,0,35,1,1,1,4,no_possible_gain,4,2,4,11.35
+All35,EVS,71,SPIDER,0,35,1,1,1,5,no_possible_gain,5,2,5,12.57
+All35,EVS,72,SPIDER,0,35,1,1,1,2,loss,2,3,4,9.05
+All35,EVS,73,SPIDER,0,35,1,1,1,5,loss,5,2,6,6
+All35,EVS,74,SPIDER,0,35,1,1,1,3,no_possible_gain,3,3,3,10.27
+All35,EVS,75,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.75
+All35,EVS,76,SPIDER,0,35,1,1,1,2,loss,2,2,3,9.55
+All35,EVS,77,SPIDER,0,35,1,1,1,2,loss,2,1,2,7.82
+All35,EVS,78,SPIDER,0,35,1,1,1,3,loss,3,3,5,8.19
+All35,EVS,79,SPIDER,0,35,1,1,1,5,loss,5,2,6,8.72
+All35,EVS,80,SPIDER,0,35,1,1,1,5,loss,5,2,6,7.12
+All35,EVS,81,SPIDER,0,70,1,1,1,6,loss,6,5,10,8.99
+All35,EVS,82,SPIDER,0,35,1,1,1,2,loss,2,2,3,6.69
+All35,EVS,83,SPIDER,0,70,1,1,1,3,loss,3,1,3,14.92
+All35,EVS,84,SPIDER,0,35,1,1,1,5,no_possible_gain,5,2,5,17.62
+All35,EVS,85,SPIDER,0,35,1,1,1,2,loss,2,3,4,7.33
+All35,EVS,86,SPIDER,0,35,0,0,0,0,no_possible_gain,0,0,0,0
+External,B,Requ_NonAmbiguit_Promise_P1_NF_1,rated,1,28,27,27,27,27,proved,27,,,27
+External,B,24,rated,1,28,24,24,24,24,proved,24,,,25.08
+External,B,37,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,R33_1,rated,1,28,27,27,27,27,proved,27,,,27
+External,B,55,rated,0,28,1,23,28,1,no_possible_gain,1,,,14.32
+External,B,19,rated,1,28,26,26,26,26,proved,26,,,26
+External,B,R11,rated,1,28,26,26,26,26,proved,26,,,26
+External,B,09,rated,0,28,5,27,28,5,no_possible_gain,5,,,24.63
+External,B,36,rated,1,28,24,24,24,24,proved,24,,,24.18
+External,B,33,rated,1,28,25,25,25,25,proved,25,,,25.23
+External,B,81_1,rated,1,28,26,26,26,26,proved,26,,,26.34
+External,B,04,rated,0,28,1,3,3,4,loss,4,,,16.2
+External,B,20,rated,1,28,27,27,27,27,proved,27,,,27.54
+External,B,28,rated,1,28,25,25,25,25,proved,25,,,25.64
+External,B,53,rated,0,28,1,13,12,13,loss,13,,,6.65
+External,B,42,rated,1,28,25,25,25,25,proved,25,,,25.21
+External,B,47,rated,1,28,27,27,27,27,proved,27,,,27
+External,B,R17_3,rated,0,28,1,21,20,21,loss,21,,,12.81
+External,B,30,rated,0,28,1,19,18,19,loss,19,,,9.59
+External,B,01,rated,1,28,24,24,24,24,proved,24,,,24
+External,B,51,rated,1,28,27,27,27,27,proved,27,,,27
+External,B,48,rated,0,28,1,21,20,21,loss,21,,,12.67
+External,B,06,rated,1,28,27,27,27,27,proved,27,,,27.48
+External,B,07,rated,1,28,24,24,24,24,proved,24,,,24.19
+External,B,25,rated,1,28,23,24,24,24,proved,24,,,23.46
+External,B,34,rated,1,28,24,24,24,24,proved,24,,,24.16
+External,B,21,rated,1,28,26,26,26,26,proved,26,,,26
+External,B,Requ_Accuracy_Promise_P1_NF_2,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,80,rated,1,28,22,22,22,22,proved,22,,,22.37
+External,B,82,rated,0,28,1,12,9,12,loss,12,,,13.05
+External,B,26,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,85,rated,0,28,1,6,28,1,no_possible_gain,1,,,14.16
+External,B,11,rated,1,28,27,28,28,28,proved,28,,,27.56
+External,B,64,rated,0,28,1,20,19,20,loss,20,,,12.35
+External,B,52,rated,1,28,27,27,27,27,proved,27,,,27
+External,B,R15_mod,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,08,rated,1,28,24,25,25,25,proved,25,,,24.44
+External,B,39,rated,0,28,1,11,8,11,loss,11,,,14.49
+External,B,50,rated,1,28,25,26,26,26,proved,26,,,25.22
+External,B,38,rated,1,28,21,21,21,21,proved,21,,,21.65
+External,B,29,rated,1,28,26,27,27,27,proved,27,,,26.97
+External,B,65,rated,0,28,1,11,10,11,loss,11,,,13.88
+External,B,17,rated,1,28,26,26,26,26,proved,26,,,26
+External,B,31,rated,0,28,1,22,21,22,loss,22,,,12.15
+External,B,R28,rated,1,28,25,28,28,28,proved,28,,,26.6
+External,B,03,rated,1,28,23,23,23,23,proved,23,,,23.44
+External,B,35,rated,1,28,24,24,24,24,proved,24,,,24.2
+External,B,05,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,R33_3,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,78,rated,0,28,1,14,14,15,loss,15,,,9.44
+External,B,14,rated,1,28,20,20,20,20,proved,20,,,20.31
+External,B,R33_2,rated,1,28,26,26,26,26,proved,26,,,26
+External,B,54,rated,0,28,1,18,17,18,loss,18,,,14.47
+External,B,40,rated,1,28,27,27,27,27,proved,27,,,27.51
+External,B,02,rated,1,28,23,23,23,23,proved,23,,,23
+External,B,13,rated,0,28,1,24,23,24,loss,24,,,14.95
+External,B,27,rated,0,28,1,9,7,9,loss,9,,,12.71
+External,B,R20,rated,0,28,1,24,22,24,loss,24,,,14.85
+External,B,41,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,66,rated,1,28,26,26,26,26,proved,26,,,26.94
+External,B,R17_1,rated,1,28,26,27,27,27,proved,27,,,26.41
+External,B,15,rated,0,28,1,6,5,6,loss,6,,,14.26
+External,B,43,rated,0,28,1,12,28,1,no_possible_gain,1,,,14.68
+External,B,12,rated,0,28,1,4,4,5,loss,5,,,13.11
+External,B,10,rated,0,28,1,13,9,13,loss,13,,,13.41
+External,B,32,rated,0,28,1,1,1,2,loss,2,,,8.67
+External,B,56,rated,0,28,1,2,1,3,loss,3,,,8.39
+External,B,63,rated,0,28,1,6,5,6,loss,6,,,6.7
+External,B,58,rated,0,28,1,22,21,22,loss,22,,,13.07
+External,B,23,rated,1,28,28,28,28,28,proved,28,,,28
+External,B,22,rated,0,28,1,8,7,8,loss,8,,,8.79

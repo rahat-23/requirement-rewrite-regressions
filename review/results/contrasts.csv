@@ -1,0 +1,4 @@
+stage,delta,positive,negative,tied,p,adjusted
+A,0.3766081871345029,6,0,10,0.03125,0.0625
+B,0.10526315789473684,3,0,13,0.25,0.5
+author,0.06081871345029239,2,0,14,0.5,exploratory

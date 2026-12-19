@@ -1,0 +1,49 @@
+id,module,marker,rank,source
+cES1019.1,cES,1,04fd974194445d0df78f616cd89f5156051c7f34bbaf613de0e70ec7deec065a,"If a file is not specified, the cFE shall use the `<PLATFORM_DEFINED>` filename."
+cES1522,cES,1,15f251837fe31d39564014af4f4afa1fde5df0453637f239da5e58e16dc2a4bf,"Upon a Processor Reset, the cFE shall set the System Log Mode to `<PLATFORM_DEFINED>` default mode."
+cES1008.2,cES,1,2db2c05cc1f1ea2580f43912c9b92fc25ad5cd0efa7ac9c43e7fe05e072fabc7,"If the specified cFE Application file does not exist then the cFE shall reject the command, increment the invalid Command counter, and generate an event message."
+cES1022,cES,0,053ddd17c2c7b9ee7b60227435e50aadb1f67740e89303cb578845af7e624b2a,"Upon receipt of a Request, the cFE shall record the specified Logic Analyzer Capture Tag in the Logic Analyzer Capture Log."
+cES1003,cES,0,0898cf8c33d41191a9b9cd69ed17e37052ced05ac20fbf34086810c521453e4e,"Upon receipt of an invalid Command, the cFE shall increment the invalid Command counter and generate an event message."
+cES1005.4,cES,0,0a164dc800d3d7ce8537e60d48665d7521bbd23c1823ba52c3dbcea2aeb5b749,"If the Command specified Application is already defined and executing, then the cFE shall reject the Command, increment the invalid Command counter and generate an event message."
+cES1332,cES,0,0e0714333ee42f3373cae452d2ca93facb96d6de2d744eff255cfc5c30943c65,Upon receipt of a Request the cFE shall reload the requested application.
+cES1301,cES,0,0ef68e597512f93722ea083466b032c9bb8c65ccd6d91be40afaef5f33e5d83e,"Upon receipt of a Request, the cFE shall provide the type of last reset performed by the processor."
+cES1320,cES,0,142db0145c194823a2700feb3c4dea60aaf80d0c03d077b89f948d03af743ced,"Upon receipt of a Request, the cFE shall prepare a Memory Pool for run time memory allocation/de-allocation."
+cES1516,cES,0,1532c5e63c2f73d60c17d334bce2f28db137061fba0b9326203cbf813cd59566,"Upon a Processor Reset, the cFE shall mount the non-volatile file system."
+cES1506,cES,0,18720b42f36551176bc3ee4f18d838fd66199e40c9e4c694f4dd8b42c6cf6c69,"Upon a Power-on Reset, the cFE shall mount the non-volatile file system."
+cES1031,cES,0,1c9aa2bc7473d72e023a1449f7ef927c6ecd3e5cd2a33386169f120f1d162322,"Upon receipt of a Command, the cFE shall set the Analyzer Log trigger mask."
+cSB4339.1,cSB,1,147a1fb268778769709ca3926051e725f64174c68bc7bf9a4246966bea2aaa99,"If the Request to get a pipe ID by name fails (e.g., null arguments, or the requested name is not found), the cFE shall increment the Get Pipe ID By Name error counter and issue an event message."
+cSB4335,cSB,1,1b66086a2e04fc798797435462a499ddc17031388ebc01397bb2865b34ad3942,"Upon receipt of a Request, the cFE shall provide the result of comparing the requested message IDs as equal or not equal."
+cSB4334,cSB,1,28ee8e42d91dd40d5b43baa5cf8ae853e834c14931dabad09c5d1ae1cd4a4eea,"Upon receipt of a Request, the cFE shall route the requested message to all subscribed pipes without updating the sequence count."
+cSB4314,cSB,0,058e1c5d416cdbc1f56ed0fa0d812d5616ebe5b4fa48a98978aa8a6358af6b4f,"Upon receipt of a Request, the cFE shall set the requested message with the requested string."
+cSB4307,cSB,0,06bc5b5e659d00219b6333a8d97ac07bf2c7be30da1f805a469c482f48448033,"Upon receipt of a Request to receive a SB Message from a Pipe with a pending timeout, the cFE shall suspend execution of the Application until a SB Message is present on the Pipe or the timeout has expired."
+cSB4351,cSB,0,072581688e35f254527d624e3a9c74109141a50fe2cf8ce4b917e3d828cffdd8,"Upon receipt of a Request, the cFE shall provide the next message sequence count."
+cSB4012,cSB,0,08c78ee7dc621360b148690f91d41c53ca99507a07776e8c750e769a8415adbe,"Upon receipt of a Message, the cFE shall disable generation of a message when a subscription is received."
+cSB4324,cSB,0,0cd2a9841900de9a2e8b6012c388b47e1f7a8921973b74f75db6c309e8a057b8,"Upon receipt of a Request, the cFE shall provide the command code from the requested message."
+cSB4312,cSB,0,0ef582bd0d0d291bf7d6fc008089a73bd51d707b27867308af2a6aecb844c55a,"Upon receipt of a Request, the cFE shall set the received message with the received message ID."
+cSB4304,cSB,0,10c7d53698fd57b7199d7eb0cd6fcdaef2c93ec6ec3c3b5334e49884ef69608a,"Upon receipt of a Request to Unsubscribe to an SB Message, the cFE shall remove the route corresponding to the Request-specified Message Id and the Request-specified Pipe Id from the Routing Information."
+cSB4313,cSB,0,1185f38ae9b3a8337064df2d784d268b9190407c5d474f49364fb168e94e0b65,"Upon receipt of a Request, the cFE shall provide the requested string from the requested message."
+cSB4327,cSB,0,133237d682ffb6a14fa25a29ddbdf2902c06ef28eabffc7067c75709179074e2,"Upon receipt of a Request, the cFE shall set the requested message with the current checksum."
+cTBL6300.1,cTBL,1,331b3d9d7de2b484b2caf4444d3df238afc79718829671776d39c470728608f8,The cFE shall allow an Application to specify an address as the one and only buffer for a dump-only Table.
+cTBL6000.1,cTBL,1,36959928436fd87c631afb77a164a112983411aa41ddeb232b81c9cac8dee788,"If the Command specified file contains only a portion of the Table, the cFE shall first load an Inactive Table Image with the contents of the Active Table Image and then load the contents of the Command specified File."
+cTBL6003.1,cTBL,1,5cbac188f85b885c4b30d0a6870a6a4468df33ae1e1fb25ec240d01bd0a269ed,The cFE shall reject an activate table command for a table that has a validation function but has not been validated.
+cTBL6310,cTBL,0,040a6cf42a9c356177b394e812296be2464941c2cac70058e4bae55b79e84cfb,"Upon receipt of Request the cFE shall indicate if the specified table has a validation, update, or dump pending."
+cTBL6304,cTBL,0,2ad44f3023c2af80e6a3c9c0e406ee401950765d11fcb86a65270c0b8133a982,"Upon receipt of Request, the cFE shall free resources allocated for the Request specified Table."
+cTBL6003,cTBL,0,3ea0a6b69862180be53c36699240c3b3797607189d1f969703f37b352ce0e369,Upon receipt of Command the cFE shall make an Inactive Table Image of the Command specified Table the Active Table Image.
+cTBL6311.2,cTBL,0,4c0d703d386bb969b6ac3fce6def53fec21f0646ca325111042d35b635849626,"If at least one Table has been modified since the last Table addresses request, the cFE shall notify the calling Application that a Table has been modified."
+cTBL6000,cTBL,0,523dc2c85a1e8e35b8b840bee0977b408d539c2d8672c8b296ea41c1b80c4424,Upon receipt of Command the cFE shall load an Inactive Table Image with the contents of the Command specified File.
+cTBL6314,cTBL,0,55b9aaf4c0998770fc24cbdd4966250d6a7c4f05145093d3ba2c1ddcb4d4c3a7,Upon receipt of a Request the cFE shall dump the requested Table to a buffer if a dump request is pending.
+cTBL6306,cTBL,0,5ab011774f03e3b92464ac30d740326be6a6b48a0794c89b39a3b1cb442913d2,"Upon receipt of Request, the cFE shall unlock the contents of the Request specified Table."
+cTBL6013,cTBL,0,6114452a1b4c48e01c4cb9e936beffb35c812a21b5987bc37555edac2a44ea2b,Upon receipt of a Command the cFE shall delete the requested table CDS data.
+cTBL6313,cTBL,0,6d7b32a1afe57bc42cb09e48522321080f4085713facf2d97848dc85de7ccc61,Upon receipt of a Request the cFE shall determine the validity of the contents of either the Active or Inactive Table Image of the requested Table if a validation request is pending.
+cTIME2322,cTIME,1,8b473ce53fc7cb707f6eeb3edc7b4912d18c8aceff5dd93067285538b5f7a8cd,"Upon receipt of a Request, the cFE shall trigger the 1 Hz processing cycle."
+cTIME2009,cTIME,1,9103cc49956d37bfe17193404ba9dac540420584da1f206a08f28f1e633c05ed,Upon receipt of Command the cFE shall make a continuous 1Hz delta adjustment to the STCF by the Command-specified value.
+cTIME2018,cTIME,1,b8a4aa362ff9a916592fa8d74ea75541911bca3987f2050cbcbccba22df002ad,"Upon receipt of a Message, the cFE shall trigger the 1 Hz processing cycle."
+cTIME2321,cTIME,0,09458877949861f67cf28456bb633898c069ec88def7ed738ebf4db211fbffaf,"Upon receipt of a Request, the cFE shall convert the provided MET to spacecraft time."
+cTIME2318,cTIME,0,0ff71adbe156bf83567affbc07c65c960029e1807e7eca1559af89fa8ce0486a,"Upon receipt of a Request, the cFE shall register the requested function for callback upon receipt of Tone Signal."
+cTIME2320,cTIME,0,11d24acaeefc913f7d4bdd8e20073d8f29604cf84f7055cd61e7910a3156cc12,"Upon receipt of a Request, the cFE shall provide the clock state flags."
+cTIME2005,cTIME,0,1cb24100e1f3f02281b618d379749be3dd76d4772049947ac0dcfc9bb5fd71bc,Upon receipt of Command the cFE shall set the number of Leap Seconds to the Command-specified value.
+cTIME2309,cTIME,0,27a96b46b9b6e77e59c0868fab134baeeb54c1c64dbe1d5faad62b01077ea0bb,"Upon receipt of a Request, the cFE shall provide the result of adding the two requested time values."
+cTIME2316,cTIME,0,28892fe953c0678d32f51d0e2ab1943a5a155ae4ad752c8bb7a3e17435838be4,"Upon receipt of a Request, the cFE shall update timekeeping based on the requested time and leap seconds and provide a corresponding Tone Data message."
+cTIME2307,cTIME,0,2ed498c47d47cfb84573955134a3eeea0f3fcc3270958d9fa62ed3bfa9f8f0b0,"Upon receipt of a Request, the cFE shall provide the Leap Seconds."
+cTIME2015,cTIME,0,44e4d416caf95d8b369b6f7c4ba051aaf7b3d5c17a98ad32541a3d0539461e2d,"Upon receipt of a Message, the cFE shall generate a message that contains Tone Data."
+cTIME2317,cTIME,0,4921eb1e9911b5a336c607b20c47a0fd7fde5f4e478f85e3a09da92419c8ad6b,"Upon receipt of a Request, the cFE shall update timekeeping based on the requested Time and provide a corresponding Tone Data message."

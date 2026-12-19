@@ -1,0 +1,7 @@
+model,condition,n,equal_text,equal_joint,joint_first,joint_repeat
+q05,brief,48,46,48,7,7
+q05,explicit,48,45,45,8,7
+q15,brief,48,40,46,9,9
+q15,explicit,48,46,46,19,17
+s17,brief,48,42,47,4,5
+s17,explicit,48,45,47,2,3

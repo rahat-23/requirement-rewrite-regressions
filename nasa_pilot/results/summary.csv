@@ -1,0 +1,9 @@
+model,condition,n,copy,shorter,retains,joint,shorter_flagged,line_fail,actor_fail,modal_fail,trigger_fail,polarity_fail,numbers_fail,placeholders_fail,all_P,all_C,all_U,shorter_P,shorter_C,shorter_U,joint_P,joint_C,joint_U
+q05,brief,48,30,10,44,7,3,0,2,2,0,2,0,1,40,4,4,4,3,3,3,1,3
+q05,explicit,48,33,9,46,8,1,0,1,0,0,1,0,0,44,0,4,6,0,3,5,0,3
+q15,brief,48,1,43,12,9,34,0,36,36,0,2,0,0,6,33,9,5,32,6,5,1,3
+q15,explicit,48,20,22,45,19,3,0,2,2,0,1,0,0,36,6,6,14,6,2,14,3,2
+s17,brief,48,22,5,46,4,1,0,0,0,1,1,0,1,44,2,2,3,2,0,3,1,0
+s17,explicit,48,27,6,42,2,4,5,0,0,0,0,0,1,45,1,2,4,1,1,1,1,0
+copy,control,48,48,0,48,0,0,0,0,0,0,0,0,0,,,,,,,,,
+rule,control,48,11,37,48,37,0,0,0,0,0,0,0,0,,,,,,,,,

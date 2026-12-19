@@ -1,0 +1,11 @@
+project,source,template,workbook_rows,gains,losses,missing_gain,six,row,rule,observed_pass,flipped_pass,new_gains,new_losses,new_missing_gain
+CS_E 50,18,EARS,36,7 8 20 21,,,1,36,8,1,0,7 20 21,,SOPHIST
+CS_E 50,18,MASTER,55,7 8 20 21,,,1,55,8,1,0,7 20 21,,SOPHIST
+CS_E 50,7,advEARS,22,7 8,,,1,22,8,1,0,7,,SOPHIST
+CS_E 50,9,advEARS,24,7 8 20 21,,,1,24,8,1,0,7 20 21,,SOPHIST
+CS_E 50,18,advEARS,36,7 8 20 21,,,1,36,8,1,0,7 20 21,,SOPHIST
+CS_E 50,7,boilerplates (DODT),22,7 8,,,1,22,8,1,0,7,,SOPHIST
+CS_E 50,18,boilerplates (DODT),35,7 8 20 21,,,1,35,8,1,0,7 20 21,,SOPHIST
+EVS,60,MASTER,120,19 26 35,27,SOPHIST,0,120,27,0,1,19 26 35,,SOPHIST
+EVS,60,advEARS,103,19 26 35,27,SOPHIST,0,103,27,0,1,19 26 35,,SOPHIST
+EVS,61,advEARS,104,19 26 35,27,SOPHIST,0,104,27,0,1,19 26 35,,SOPHIST

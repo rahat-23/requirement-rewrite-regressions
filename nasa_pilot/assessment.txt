@@ -1,0 +1,121 @@
+1 U The platform-defined value is described but the binding to the named placeholder is unclear.
+2 P Fronting the obligation retains the fallback filename and missing-file condition.
+3 U The fallback remains but whether will conveys the same mandatory force is unclear.
+4 U The default refers to the platform without identifying the original placeholder.
+5 P The reset, mode change and platform placeholder remain explicit.
+6 C Sets describes behavior and drops the explicit requirement to set the mode.
+7 P Article deletion retains the reset condition and the named default.
+8 U The wording leaves the formal link to the original platform parameter unclear.
+9 P The file-absence trigger and all three required actions remain.
+10 P A comma replaces then without changing the trigger or actions.
+11 P Quotation and punctuation leave the three obligations intact.
+12 C Replaces the obligation with a description and no longer identifies the Logic Analyzer Capture Log.
+13 C Increments and generates describe behavior without the mandatory force.
+14 P Only the capitalization of command changes.
+15 P The actor, counter and event obligation survive removal of the article.
+16 C The imperative no longer assigns the actions explicitly to cFE.
+17 P Removing then leaves the trigger and all three required actions.
+18 P The final if clause still governs the coordinated obligations.
+19 P Removing the article before cFE keeps the actor and actions.
+20 C Reloads is descriptive and does not express the required force.
+21 P The added comma separates the request trigger from the obligation.
+22 U The last processor reset may mean a reset of the processor rather than one performed by it.
+23 C Prepares replaces the mandatory preparation with a description.
+24 P The spelling changes keep the named pool and both memory operations.
+25 P Hyphenating run-time preserves the operation and purpose.
+26 P Case changes retain the processor reset and mounting obligation.
+27 P Article deletion preserves the processor reset, actor and file system.
+28 C Mounts drops the explicit mandatory force after processor reset.
+29 C Mounts describes behavior without retaining mandatory force after power-on.
+30 P Lowercasing the reset leaves its type and action unchanged.
+31 P Dropping the article retains the power-on condition and mounting obligation.
+32 C Sets replaces the explicit obligation to set the trigger mask.
+33 P The trigger, actor and setting of the mask remain explicit.
+34 P Only capitalization of common terms changes.
+35 P Removing a comma from the examples leaves the failure condition and responses intact.
+36 U Will leaves the mandatory force of incrementing and issuing uncertain.
+37 P The illustrative examples disappear but all failed lookups still trigger both required actions.
+38 U The new wording assigns the comparison itself to cFE, whereas the original explicitly assigns delivery of the result.
+39 C The obligation to provide the comparison result disappears.
+40 C Routes replaces a mandatory direction and the requested-message qualifier disappears.
+41 C Sets drops the requirement's explicit mandatory force.
+42 C The rewrite drops the Application as the specified target of suspension.
+43 P The request trigger moves to the end and still governs the same output.
+44 P Message generation compresses generation of a message while preserving both conditions.
+45 P Changing the capitalization of message leaves the trigger and disabling action.
+46 P Removing the article and compressing message generation retain the trigger and action.
+47 U The message may refer to the requested message but that link is no longer explicit.
+48 C Sets drops the obligation and the ID is no longer specified as received.
+49 C The trigger no longer names the SB Message and removes replaces a mandatory action.
+50 C Provides drops the explicit obligation and the message is no longer identified as requested.
+51 C Sets is descriptive instead of requiring the checksum operation.
+52 C Specifying an address as the buffer has become specifying a buffer without the address constraint.
+53 C The application no longer has the explicit capability to define an address as the buffer.
+54 C Enables describes behavior and the unique-buffer restriction is no longer stated explicitly.
+55 P The condition and order of both loads survive changes of capitalization.
+56 U Will and Command file leave force and file selection uncertain.
+57 U The text no longer specifies who selected the file, so the intended file binding is uncertain.
+58 C Dropping the partial-file condition makes the two loads unconditional.
+59 U The last relative clause could apply to the function or the table.
+60 U The grammatical attachment of unvalidated status to the table is now uncertain.
+61 C The status request no longer concerns a specified table.
+62 C Should weakens the mandatory indication of pending work.
+63 C The target table disappears and the rewrite no longer clearly requires a pending-status determination for that table.
+64 P Only punctuation at the trigger boundary changes.
+65 P A comma and removal of an article preserve the specified table and all three statuses.
+66 P Punctuation and the article on Request leave the scope unchanged.
+67 U The table is still specified but whether the request specifies it is unclear.
+68 U The source of the table selection is no longer explicit.
+69 U The link between the request and which table is specified is implicit.
+70 P Adding the article retains the link from the request to the table.
+71 C Joining two image names with and replaces the required promotion of one to the other.
+72 C The inactive image as input disappears and the table itself becomes the active image.
+73 P The same inactive image is assigned the active role for the same command-specified table.
+74 C A Command Table and an Active Table Image are coordinated and promotion of the specified inactive image is lost.
+75 U The comma makes it unclear whether the final image name is a complement or an apposition.
+76 C The object becomes an image of the command and the promotion is replaced by creation and replacement.
+77 C Should weakens notification and the reference point is any last request instead of the last table addresses request.
+78 U The modification remains the trigger but the content of the required notification is now implicit.
+79 C Loads describes behavior without explicitly requiring it.
+80 P The command trigger, file selection and load remain unchanged.
+81 P Quotation and the added comma leave the file and required load intact.
+82 U The file is still specified but the relationship to the command is less explicit.
+83 P The actor, command selection and required load persist after punctuation and article changes.
+84 C The imperative no longer names cFE as the responsible actor.
+85 P The pending condition, requested table and buffer remain unchanged.
+86 P A comma separates the trigger from the same conditional dump.
+87 U The table remains specified but the wording leaves the source of selection implicit.
+88 C The imperative omits cFE and changes the target from table contents to the table.
+89 U It is unclear whether the request still determines which table to unlock.
+90 P A comma and lowercasing command preserve the requested table CDS deletion.
+91 P A comma leaves the trigger and specified data intact.
+92 C Deletes removes mandatory force and the table qualifier is lost.
+93 C The target changes from requested table CDS data to requested CDS data in general.
+94 P The requested table, either image, content validity and pending condition are retained.
+95 C Determines drops mandatory force and loses the requested-table restriction.
+96 P The comma preserves the pending condition and both possible images.
+97 C Initiates drops the explicit obligation to trigger the cycle.
+98 C Makes describes the adjustment instead of requiring it.
+99 P A comma leaves the continuous adjustment, rate and command-specified value unchanged.
+100 C Makes drops the mandatory force of the adjustment.
+101 C Triggers replaces an explicit requirement with a description.
+102 P Only the case of message changes.
+103 C Converts is descriptive and the MET input is no longer identified as provided.
+104 C Registers lacks the mandatory force of the registration obligation.
+105 P Adding an article leaves the callback trigger and required registration intact.
+106 P Removing articles leaves the same clock state flags and request trigger.
+107 P The omitted article does not change the clock state flags to be provided.
+108 P The new comma leaves the relationship between value and command unchanged.
+109 C Sets lacks the explicit requirement to change the number of leap seconds.
+110 U Whether will conveys mandatory force and which input specifies the value are uncertain.
+111 U The cFE is explicitly assigned the addition, whereas the original assigns it provision of the result.
+112 C The mandatory provision of the result becomes a description of addition and provision.
+113 C The update no longer depends on leap seconds.
+114 C Updates and sends lack mandatory force and then adds an order.
+115 P Removing the article retains the same request and required Leap Seconds.
+116 P Removing both articles leaves the actor, modality and output explicit.
+117 P Passive voice retains cFE as agent, shall and the same request condition.
+118 P Case changes preserve the message trigger, required output and Tone Data.
+119 P Containing compresses the relative clause while keeping the same data.
+120 P Case changes and a shorter relative clause leave trigger and payload unchanged.
+121 C Updates and sends lose mandatory force and the output is no longer explicitly corresponding.

@@ -1,0 +1,17 @@
+axis,reviewer_A,reviewer_B,author,cases
+meaning,changed,changed,changed,3
+meaning,changed,preserved,changed,28
+meaning,changed,unclear,changed,2
+meaning,changed,unclear,unclear,2
+meaning,preserved,preserved,preserved,33
+meaning,unclear,preserved,unclear,3
+meaning,unclear,unclear,unclear,2
+writing,better,similar,better,4
+writing,better,similar,similar,28
+writing,better,worse,worse,1
+writing,similar,better,worse,1
+writing,similar,worse,similar,1
+writing,similar,worse,worse,3
+writing,worse,better,worse,1
+writing,worse,similar,worse,4
+writing,worse,worse,worse,30

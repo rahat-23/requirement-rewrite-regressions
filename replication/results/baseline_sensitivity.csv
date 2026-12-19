@@ -1,0 +1,11 @@
+baseline,sample,n,source,rated,fixed,added,with_loss,lower_total,same_total,higher_total,lower_with_loss,same_with_loss,higher_with_loss,clear,clear_flag,zero_code,net_flag,minimum,number,gain,loss,bottleneck
+binary,all_rated,75,275,112,195,32,23,67,7,1,19,3,1,48,3,69,5,,,,,
+binary,single,71,258,111,179,32,23,63,7,1,19,3,1,44,2,66,4,1157,1507,1452,1523,1452
+binary,strict,67,238,102,166,30,22,60,6,1,18,3,1,42,2,62,4,1102,1429,1395,1445,1395
+binary,with_input,41,184,82,131,29,20,40,0,1,19,0,1,21,1,37,3,541,778,782,753,782
+binary,without_input,30,74,29,48,3,3,23,7,0,0,3,0,23,1,29,1,616,729,670,770,670
+issues,all_rated,75,274,112,194,32,23,67,7,1,19,3,1,48,3,69,5,,,,,
+issues,single,71,257,111,178,32,23,63,7,1,19,3,1,44,2,66,4,1158,1509,1454,1525,1454
+issues,strict,67,236,102,164,30,22,60,6,1,18,3,1,42,2,62,4,1104,1432,1398,1448,1398
+issues,with_input,41,184,82,131,29,20,40,0,1,19,0,1,21,1,37,3,541,779,783,754,783
+issues,without_input,30,73,29,47,3,3,23,7,0,0,3,0,23,1,29,1,617,730,671,771,671

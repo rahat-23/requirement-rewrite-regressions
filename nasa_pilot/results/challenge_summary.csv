@@ -1,0 +1,9 @@
+model,condition,pairs,sources,copied,shorter,retains,joint,both_copied,collapsed,both_retain_collapsed,reduced
+q05,brief,106,93,54,9,89,8,57,0,0,1
+q05,explicit,106,93,65,16,93,16,73,0,0,0
+q15,brief,106,93,1,87,42,38,0,0,0,2
+q15,explicit,106,93,32,48,90,45,44,0,0,0
+s17,brief,106,93,25,19,92,18,22,0,0,0
+s17,explicit,106,93,64,3,92,3,72,0,0,0
+copy,control,106,93,93,0,93,0,106,0,0,0
+rule,control,106,93,22,71,93,71,17,0,0,0

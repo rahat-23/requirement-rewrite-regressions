@@ -1,0 +1,13 @@
+group,meaning,writing,n
+flagged,changed,worse,39
+flagged,preserved,better,2
+flagged,preserved,similar,1
+flagged,preserved,worse,1
+flagged,unclear,worse,2
+pass,changed,similar,1
+pass,changed,worse,6
+pass,preserved,better,4
+pass,preserved,similar,22
+pass,unclear,worse,5
+prefix,preserved,better,1
+prefix,preserved,similar,36

@@ -1,0 +1,4 @@
+source,uuid,rule,original_violation,issue_present,rated_violation
+33,24e2ac56-e6da-42f5-88cd-747a64011592,R12-14,1,0,0
+01,54125dc3-2e28-4f9f-bee6-97118e6271c2,R03,1,0,0
+21,6a12dc57-f406-410b-b5ba-a1226e449bc0,R12-14,0,1,0

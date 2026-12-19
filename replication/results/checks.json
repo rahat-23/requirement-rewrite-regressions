@@ -1,0 +1,23 @@
+{
+  "six_histogram": {
+    "0": 630,
+    "1": 125,
+    "2": 94,
+    "3": 55,
+    "4": 50,
+    "5": 89,
+    "6": 187
+  },
+  "headroom_losses": 61,
+  "core_count": 164,
+  "extra_rule_count": 23,
+  "relaxed": 220,
+  "relabeling_quantiles": [
+    102.0,
+    161.0,
+    214.0
+  ],
+  "relabeling_at_least_observed": 953,
+  "no_query": 395,
+  "split_any_loss": 115
+}

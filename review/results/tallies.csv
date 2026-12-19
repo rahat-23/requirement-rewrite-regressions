@@ -1,0 +1,16 @@
+group,stage,n,meaning_preserved,meaning_changed,meaning_unclear,writing_better,writing_similar,writing_worse,writing_unclear,joint
+pass,A,38,26,7,5,16,13,9,0,16
+pass,B,38,29,7,2,5,27,6,0,4
+pass,final,38,26,7,5,4,23,11,0,4
+flagged,A,45,4,41,0,3,3,39,0,2
+flagged,B,45,32,9,4,0,3,42,0,0
+flagged,final,45,4,39,2,2,1,42,0,2
+prefix,A,37,37,0,0,17,20,0,0,17
+prefix,B,37,37,0,0,0,37,0,0,0
+prefix,final,37,37,0,0,1,36,0,0,1
+model,A,83,30,48,5,19,16,48,0,18
+model,B,83,61,16,6,5,30,48,0,4
+model,final,83,30,46,7,6,24,53,0,6
+all,A,120,67,48,5,36,36,48,0,35
+all,B,120,98,16,6,5,67,48,0,4
+all,final,120,67,46,7,7,60,53,0,7

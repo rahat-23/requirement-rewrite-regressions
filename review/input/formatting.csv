@@ -1,0 +1,7 @@
+setting,group,n,joint
+literal,pass,38,4
+literal,flagged,45,2
+ignore_quotes,pass,42,5
+ignore_quotes,flagged,41,1
+ignore_quotes_deduplicate,pass,41,4
+ignore_quotes_deduplicate,flagged,41,1

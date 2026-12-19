@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the replication package version you used and the original datasets that support your analysis."
+type: software
+title: "Replication package for Detecting regressions in software requirement rewrites across writing guidelines"
+version: "1.0.0"
+authors:
+  - family-names: Izhar
+    given-names: Rahat
+    affiliation: "British International College, Krirk University"
+  - family-names: Bhatti
+    given-names: Shahid Nazir
+    affiliation: "Department of Software Engineering, College of Computer Science and Engineering, University of Jeddah"
+  - family-names: Janisar
+    given-names: Aftab Alam
+    affiliation: "British International College, Krirk University"
+keywords:
+  - requirements engineering
+  - software quality
+  - requirements refactoring
+  - reproducibility
